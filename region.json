@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "kind": "region-source",
+  "id": "earth/sg",
+  "name": "Singapore",
+  "countryCode": "SG",
+  "repository": "https://github.com/abird-ai/alaya-world-sg",
+  "path": ".",
+  "branch": "main",
+  "stage": "planned",
+  "coordinateSystem": "WGS84"
+}

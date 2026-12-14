@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "kind": "candidate-sources",
+  "sources": [
+    {
+      "id": "osm",
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Roads, paths and footprints; inspect local coverage and database/attribution obligations before import.",
+      "status": "candidate",
+      "imported": false,
+      "licenseReview": "pending"
+    },
+    {
+      "id": "overture",
+      "name": "Overture Maps",
+      "url": "https://docs.overturemaps.org/attribution/",
+      "notes": "Supplementary geographic inputs; verify theme and per-source licensing and local quality.",
+      "status": "candidate",
+      "imported": false,
+      "licenseReview": "pending"
+    },
+    {
+      "id": "singapore-open-data",
+      "name": "Singapore open data",
+      "url": "https://data.gov.sg/",
+      "notes": "Research HDB attributes, planning areas and park connectors; pin exact datasets and terms before use.",
+      "status": "candidate",
+      "imported": false,
+      "licenseReview": "pending"
+    },
+    {
+      "id": "onemap",
+      "name": "OneMap",
+      "url": "https://www.onemap.gov.sg/apidocs/",
+      "notes": "Official reference/API candidate. Viewer/API access does not establish redistribution rights for its data or 3D assets.",
+      "status": "candidate",
+      "imported": false,
+      "licenseReview": "pending"
+    },
+    {
+      "id": "hdb-research",
+      "name": "NUS Urban Analytics Lab HDB model",
+      "url": "https://github.com/ualsg/hdb3d-data",
+      "notes": "Research the massing approach; inspect age, provenance and licenses before considering reuse.",
+      "status": "candidate",
+      "imported": false,
+      "licenseReview": "pending"
+    }
+  ]
+}
