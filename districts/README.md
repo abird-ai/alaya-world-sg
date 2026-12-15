@@ -12,4 +12,7 @@ Use real geographic identity for observed features; record any deliberate
 fictional additions separately. A model's artistic fidelity and confidence in
 its factual reconstruction are distinct.
 
-No selected district geometry or playable area is present in this seed.
+[Rain Court](rain-court/court.json) is an original, fictional design exercise
+(MIT, Ālaya contributors). The 32 × 16 m two-tone courtyard, paired piers
+and stepped screen test repetition and a walk to a quiet seat. Local metres
+only, no surveyed features, imported data, selected district or Earth anchor.

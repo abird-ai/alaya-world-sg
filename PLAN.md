@@ -48,5 +48,8 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
-Only source metadata and planning exist. There is no imported geographic
-coverage, rendered pilot, measured density budget or live endpoint yet.
+The original [Rain Court](districts/rain-court/court.json) exercise compiled
+with the standalone development CLI and MCP tools. The local app loaded an
+uncommitted replacement, walked 20 m across the seam and reached the seat.
+This is not the geographic pilot or an HDB sample. Source review, measured
+coverage, device budgets and hosted preview remain open.

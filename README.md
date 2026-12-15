@@ -3,8 +3,10 @@
 Community-authored world source for Singapore, part of
 [Ālaya World](https://github.com/abird-ai/alaya-world).
 
-**Status: planned seed.** No geographic data, Blender models, playable
-coverage, runtime catalogs or automatic arrivals are included or enabled.
+**Status: planned geography.** [Rain Court](districts/rain-court/court.json)
+is an original fictional layout for testing the authoring tools, not a
+Singapore reconstruction. No geographic imports, published coverage or
+automatic arrivals.
 
 ## Contents
 
@@ -17,9 +19,20 @@ coverage, runtime catalogs or automatic arrivals are included or enabled.
 
 ## Development
 
-Edit metadata and planning files directly. Blender sources will live here in
-ordinary Git as independent assets. Generated runtime packs belong in build
-output and published artifact storage.
+With the local development tool `@alaya/world` 0.1.0-dev.1 and Bun 1.4.5,
+set `tool` to the trusted standalone `alaya-world.js` and `region` to this
+checkout's absolute path. No package has been published.
+
+```sh
+bun --no-install --no-env-file "$tool" --workspace "$region" inspect rain-court
+bun --no-install --no-env-file "$tool" --workspace "$region" build rain-court
+```
+
+Edit the paving or screen rhythm in the layout and rebuild. The returned
+`exports/<root>.court` is an application preview input; keep it out of Git.
+Its two local tiles share one walking lane. There is no hosted upload or
+browser-control command. See the [layout and tool contract](https://github.com/abird-ai/alaya-world/blob/main/docs/COURTS.md)
+in the central tools source.
 
 The current central metadata checker can validate this checkout when its
 source is available:
@@ -28,11 +41,8 @@ source is available:
 bun /path/to/alaya-world/tools/check.ts .
 ```
 
-This is an optional seed check, not a distributed SDK or world compiler.
-The later SDK will be pinned to an actual released revision so regional
-authors can obtain it without the private application source. No fictitious
-package, floating remote executable or sibling dependency is required to
-edit this seed.
+This optional metadata check is separate from compilation. Do not add a
+floating package or sibling dependency to the regional checkout.
 
 The private Ālaya application remains independently runnable with its built-in
 sanctuary. It will read compiled published content, not this Git repository.

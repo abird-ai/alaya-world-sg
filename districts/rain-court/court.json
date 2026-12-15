@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "kind": "court-layout",
+  "region": "earth/sg",
+  "destination": "sg-rain-court",
+  "frame": {"id": "rain-court-local", "kind": "local", "axes": "east-up-south", "units": "metres"},
+  "provenance": {
+    "origin": "original",
+    "representation": "fictional",
+    "license": "MIT",
+    "credit": "Alaya contributors"
+  },
+  "bounds": [-16, 16, -8, 8],
+  "seam": 0,
+  "level": 1,
+  "paving": ["#aebeb0", "#dec5a7"],
+  "arrival": {"x": -10, "z": 0},
+  "seat": {"id": "alcove", "point": {"x": 10, "z": 0}},
+  "screens": [
+    {"id": "north-verge", "rect": [-16,16,-8,-7], "height": 1.5, "color": "#507261"},
+    {"id": "south-verge", "rect": [-16,16,7,8], "height": 1.5, "color": "#507261"},
+    {"id": "north-piers", "rect": [-10.125,-9.875,-4,-3.625], "height": 3, "color": "#995e49",
+      "repeat": {"count": 6, "step": {"x": 4, "z": 0}}},
+    {"id": "south-piers", "rect": [-10.125,-9.875,3.625,4], "height": 3, "color": "#995e49",
+      "repeat": {"count": 6, "step": {"x": 4, "z": 0}}},
+    {"id": "north-beds", "rect": [-11.5,-8.5,-6,-4.75], "height": 1.125, "color": "#6e8e52",
+      "repeat": {"count": 6, "step": {"x": 4, "z": 0}}},
+    {"id": "south-beds", "rect": [-11.5,-8.5,4.75,6], "height": 1.125, "color": "#6e8e52",
+      "repeat": {"count": 6, "step": {"x": 4, "z": 0}}},
+    {"id": "west-wall", "rect": [-16,-15.5,-7,7], "height": 1.25, "color": "#af7049"},
+    {"id": "east-wall", "rect": [15.5,16,-7,7], "height": 1.25, "color": "#af7049"},
+    {"id": "outer-leaves", "rect": [12.375,12.875,-3.5,-2.6875], "height": 1.5, "color": "#548c79",
+      "repeat": {"count": 2, "step": {"x": 0, "z": 6.1875}}},
+    {"id": "rain-wings", "rect": [13,13.5,-2.625,-1.875], "height": 2.25, "color": "#397369",
+      "repeat": {"count": 2, "step": {"x": 0, "z": 4.5}}},
+    {"id": "rain-fins", "rect": [13.375,13.875,-1.8125,-1.1875], "height": 2.875, "color": "#28525a",
+      "repeat": {"count": 2, "step": {"x": 0, "z": 3}}},
+    {"id": "amber-edges", "rect": [13.5,13.875,-1.0625,-0.75], "height": 3.375, "color": "#d69750",
+      "repeat": {"count": 2, "step": {"x": 0, "z": 1.8125}}},
+    {"id": "rest-screen", "rect": [13.75,14.25,-0.625,0.625], "height": 3.75, "color": "#286363"}
+  ]
+}
