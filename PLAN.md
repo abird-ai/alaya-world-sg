@@ -1,18 +1,16 @@
 # Singapore plan
 
 Owner: Ālaya maintainers and future regional contributors.
-Date: 2026-12-14. Stage: planned source seed.
+Stage: planned geography, first map inputs selected.
 
 ## Scope and priority
 
-Singapore is the first real-world implementation. Begin with one bounded
-outdoor pedestrian area. Evaluate a Marina Bay waterfront loop for recognition
-and a park loop for walkable support; select the actual polygon only after
-source coverage and device budgets are measured.
-
-A separate small HDB/neighborhood sample (for example Toa Payoh) should test
-reusable residential architecture. Broader island massing may be generated
-early, but it is not automatically traversable or eligible for arrivals.
+Start with [The Promontory, Marina Bay](districts/GEOGRAPHY.md#the-promontory-marina-bay).
+Build the east walk to the viewpoint first, then close the loop along
+Olympic Walk. Keep the water and skyline out of navigation. Use [Toa Payoh
+Apex](districts/GEOGRAPHY.md#toa-payoh-apex) for a separate modular building
+family. Final physical bounds and entry points must follow support and device
+checks; mapped extent is not playable or eligible for arrivals.
 
 Later expansion can include Little India, Bishan, park connectors and other
 neighborhoods. Multi-level bridges, underpasses, interiors and transit need
@@ -22,10 +20,12 @@ physical qualification.
 ## Ordered work
 
 - [x] Seed region identity, candidate sources and Git-first asset conventions.
-- [ ] Complete the application destination/optional-region foundation.
-- [ ] Choose the pilot polygon, coordinate frame and public entry anchors.
-- [ ] Review exact source licenses, attribution, coverage, dates and confidence.
-- [ ] Import a pinned minimal geographic sample and preserve its provenance.
+- [x] Exercise isolated local court entry and revision replacement.
+- [x] Compare mapped routes and select two study windows and metric frames.
+- [x] Record [input rights, dates and confidence](districts/GEOGRAPHY.md#sources-and-rights).
+- [x] Select two minimal ODbL layers from one pinned Singapore extract.
+- [ ] Establish geographic preview support and verify the waterfront walk.
+- [ ] Confirm physical bounds and public entry anchors after qualification.
 - [ ] Author one original modular asset and a text-composed local layout.
 - [ ] Compile render, compact support/collision/navigation and semantic data
   from one source of physical truth.
@@ -48,8 +48,14 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+The [source review](districts/GEOGRAPHY.md) covers 15 features at the bay and
+four residential outlines. Checked all 297 distinct nodes against the pinned
+extract, polygon validity, the projected loop against the full reservoir
+outline, and the four independent HDB matches. A mapped centreline does not
+establish surface heights, real-world access or runtime support.
+
 The original [Rain Court](districts/rain-court/court.json) exercise compiled
 with the standalone development CLI and MCP tools. The local app loaded an
 uncommitted replacement, walked 20 m across the seam and reached the seat.
-This is not the geographic pilot or an HDB sample. Source review, measured
-coverage, device budgets and hosted preview remain open.
+This is not the geographic pilot or an HDB sample. Geographic compilation,
+device budgets and hosted preview remain open.

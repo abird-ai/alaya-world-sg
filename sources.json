@@ -3,15 +3,6 @@
   "kind": "candidate-sources",
   "sources": [
     {
-      "id": "osm",
-      "name": "OpenStreetMap",
-      "url": "https://www.openstreetmap.org/copyright",
-      "notes": "Roads, paths and footprints; inspect local coverage and database/attribution obligations before import.",
-      "status": "candidate",
-      "imported": false,
-      "licenseReview": "pending"
-    },
-    {
       "id": "overture",
       "name": "Overture Maps",
       "url": "https://docs.overturemaps.org/attribution/",
@@ -24,7 +15,7 @@
       "id": "singapore-open-data",
       "name": "Singapore open data",
       "url": "https://data.gov.sg/",
-      "notes": "Research HDB attributes, planning areas and park connectors; pin exact datasets and terms before use.",
+      "notes": "HDB Property Information checked separately for comparison only. Review exact datasets, versions and terms before importing attributes, planning areas or park connectors.",
       "status": "candidate",
       "imported": false,
       "licenseReview": "pending"
