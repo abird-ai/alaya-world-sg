@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "kind": "residential-family",
+  "id": "monsoon",
+  "credit": "Ālaya contributors",
+  "license": "MIT",
+  "baseHeight": 4.2,
+  "pitch": 2.9,
+  "bayWidth": 3.2,
+  "parapet": 1.35,
+  "ribbonEvery": 6,
+  "bays": ["shade", "window", "window", "screen", "window", "shade"],
+  "palette": {
+    "plaster": "#f7efde",
+    "trim": "#fcf7ea",
+    "glass": "#537580",
+    "recess": "#334c59",
+    "plinth": "#b3a391",
+    "accents": ["#d48761", "#49918b", "#e4ab5d"]
+  }
+}

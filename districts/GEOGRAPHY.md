@@ -1,9 +1,10 @@
 # Singapore · first outdoor studies
 
-**Source only.** These are authoring windows, not public destinations,
-surveyed boundaries or real-world walking directions. Keep the two places
-independent. No route joins them. Review the footprint again after measuring
-rendering, physical support and replacement on target devices.
+These are independent authoring windows, not surveyed boundaries or
+real-world walking directions. The Solo island places both in the same
+[street frame](../streets/README.md#binary-layout). Neither layout defines
+a route between them. Review the footprint again after measuring rendering,
+physical support and replacement on target devices.
 
 ## The Promontory, Marina Bay
 
@@ -28,11 +29,16 @@ without needing a bridge, interior or road crossing.
   ring of Marina Reservoir `relation/9542146` and grass `way/116801285`.
   The retained shoreline is only one outer member, **not** a closed water
   polygon.
-- A trial 1.5 m offset on each side clears those two outlines. This is an
-  authored width, not measured paving. Bin `node/13605391148` lies just
-  **0.83 m** from the return line: check furniture footprints and swept
-  clearance before placing solids. Neither a missing barrier tag nor an
-  unobstructed centreline proves safety. Verify edges, support and sightlines.
+- The [preview layout](promontory/court.json) offsets the route by 1.5 m
+  on each side. This is an authored width, not measured paving. Bin
+  `node/13605391148` lies **0.83 m** from the return line. The local
+  preview keeps it solid and clears the centreline with a 0.36 m body
+  radius. This is not a real-world safety or accessibility assessment.
+- The guided walk follows the paving. Free walking also uses the lawn and
+  open bank, excluding railings, furniture, trunks and planting beds.
+  The two backland points close the design surface, not an observed coast
+  or reservoir boundary. Planting, railings, furniture dimensions, facades,
+  far quay and surrounding city massing are illustrative.
 - Keep the underground mall, adjacent roads, pier, extra paths and open water
   out of the walk. Three hotel footprints and the elevated SkyPark are
   **distant visual references only**. Their height tags are not surveyed;
@@ -55,18 +61,32 @@ is under redevelopment, not a shortcut to the residential study.
 **© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**
 
-Use blocks **261–264, Toa Payoh East** to test one reusable residential
-family. Fit a shared floor rhythm to four distinct outlines (476–563 m²),
-not four copies of one tower. Blocks 262 and 263 share a 4.50 m edge at
+The [layout](toa-payoh-apex/court.json) uses **261–264, Toa Payoh East**.
+One family fits four distinct outlines (476–563 m²), not four copies of
+one tower. Blocks 262 and 263 share a 4.50 m edge at
 nodes `5254667628` and `5254667629`; the footprints do not overlap in area.
-Keep the common edge coincident. Exclude carpark 261A, paths and interiors.
+Keep the common edge coincident and omit both facing façades there.
+Exclude carpark 261A, mapped access paths and interiors.
 No building is a destination or an assertion of residential access.
 
 All four OSM `building:levels=36` values agree with the unique residential
 HDB matches on **both** block number and uppercased street. No fuzzy or
-postal-code matches. No metre heights are supplied. Floor pitch, podium,
-void decks, balconies, colour and roof treatment need separate evidence or
-an explicit artistic assumption. Do not derive 3D rights from address data.
+postal-code matches. No metre heights are supplied. Do not derive 3D
+rights from address data.
+
+**Original design, not a reconstruction:**
+
+- [Monsoon](../library/monsoon/family.json) assumes a 4.2 m ground storey,
+  35 × 2.9 m upper pitches and a 1.35 m parapet: **107.05 m** to the cap.
+  Fit whole bays around a 3.2 m target. Alternate shaded windows, glazing
+  and screens with six-storey bands and terracotta, teal and ochre accents.
+  Sign locations, plinth and roof details are authored. Solid ground floors;
+  no inferred void decks, podium access or residential entrances.
+- The outdoor garden occupies [−48, 48] × [−78, 78] m minus the four
+  footprints and 24 planting beds, with clearance for the visitor. The
+  **181 m** paved walk from (22, 60) to (0, −53), its rest point, planting
+  and distant neighbourhood silhouettes are invented. No connection to
+  Marina Bay or evidence of real pedestrian access.
 
 ## Working frames
 

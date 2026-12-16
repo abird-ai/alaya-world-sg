@@ -13,5 +13,9 @@ Prefer one reusable building family plus text parameters over thousands of
 nearly identical Blender files. Promote cross-region components into the
 central library only when reuse justifies it.
 
-No model assets are present yet. The exact asset metadata schema will be
-qualified with the first compiler slice.
+[Monsoon](monsoon/family.json) is the first text-defined family (original
+design, Ālaya contributors, MIT). Edit its floor pitch, bay sequence or
+palette and rebuild [Toa Payoh Apex](../districts/toa-payoh-apex/court.json).
+All four blocks use this source. Keep node references, site layout and
+mapped evidence in the district, not in the family. See the
+[limits of the interpretation](../districts/GEOGRAPHY.md#toa-payoh-apex).

@@ -1,13 +1,13 @@
 # Singapore plan
 
 Owner: Ālaya maintainers and future regional contributors.
-Stage: planned geography, first map inputs selected.
+Stage: waterfront and residential walks integrated into one Solo island.
+Explicit visits only; no automatic arrivals or shared geography.
 
 ## Scope and priority
 
 Start with [The Promontory, Marina Bay](districts/GEOGRAPHY.md#the-promontory-marina-bay).
-Build the east walk to the viewpoint first, then close the loop along
-Olympic Walk. Keep the water and skyline out of navigation. Use [Toa Payoh
+The east walk to the viewpoint returns along Olympic Walk. Keep the water and skyline out of navigation. Use [Toa Payoh
 Apex](districts/GEOGRAPHY.md#toa-payoh-apex) for a separate modular building
 family. Final physical bounds and entry points must follow support and device
 checks; mapped extent is not playable or eligible for arrivals.
@@ -24,11 +24,16 @@ physical qualification.
 - [x] Compare mapped routes and select two study windows and metric frames.
 - [x] Record [input rights, dates and confidence](districts/GEOGRAPHY.md#sources-and-rights).
 - [x] Select two minimal ODbL layers from one pinned Singapore extract.
-- [ ] Establish geographic preview support and verify the waterfront walk.
+- [x] Compile the [street network](streets/README.md) from that same extract:
+  253,337 sections, 17,335.84 km, 124,529 building exteriors. Independent
+  reader reproduced network length and checked the Promontory alignment.
+- [ ] Qualify multi-level access, missing paths, lane and junction geometry,
+  turn restrictions and signal phases before claiming navigation fidelity.
+- [x] Establish geographic preview support and verify the waterfront walk.
 - [ ] Confirm physical bounds and public entry anchors after qualification.
-- [ ] Author one original modular asset and a text-composed local layout.
-- [ ] Compile render, compact support/collision/navigation and semantic data
-  from one source of physical truth.
+- [x] Author one original modular asset and a text-composed local layout.
+- [x] Derive rendering, compact support/collision/navigation and semantic data
+  from the same projected outlines in the local reader.
 - [ ] Validate with the public preview and the application reader.
 - [ ] Qualify device budgets, offline recovery, missing data and safe transitions.
 - [ ] Complete an isolated PR preview and trusted content publication.
@@ -57,5 +62,17 @@ establish surface heights, real-world access or runtime support.
 The original [Rain Court](districts/rain-court/court.json) exercise compiled
 with the standalone development CLI and MCP tools. The local app loaded an
 uncommitted replacement, walked 20 m across the seam and reached the seat.
-This is not the geographic pilot or an HDB sample. Geographic compilation,
-device budgets and hosted preview remain open.
+This is not the geographic pilot or an HDB sample.
+
+The [Promontory layout](districts/promontory/court.json) compiled with
+dev.3 and ran in a local Solo browser. Walked the 154.15 m east leg, returned
+via the western bend (460.96 m total), checked the solid bin and replaced
+paving without moving the visitor. Device budgets and hosted preview remain
+open.
+
+The [Apex layout](districts/toa-payoh-apex/court.json) compiled with dev.4.
+Checked projected areas, shared wall and storeys; walked the 181 m garden,
+tested façade contact, and changed the family palette without moving the
+visitor. The [design assumptions](districts/GEOGRAPHY.md#toa-payoh-apex)
+do not imply surveyed heights or residential access. Next: qualify the
+contributor workflow and review public bounds and device costs.

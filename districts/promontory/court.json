@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "kind": "waterfront-layout",
+  "region": "earth/sg",
+  "destination": "sg-promontory",
+  "name": "The Promontory · Marina Bay",
+  "frame": {"id": "sg-promontory-v1", "east": 30320, "north": 29330},
+  "mapSha256": "d7840dfe9d2d4b4f0bca361acb53f85705a4bd736bc3357192a293a4dbf4c37e",
+  "walk": ["way/251795074", "way/528509256"],
+  "viewpoint": 2579686126,
+  "width": 3,
+  "paving": "#d6c5a9",
+  "lawn": "way/116801285",
+  "shore": {"way": "way/1313321632", "from": 1315969180, "to": 137352627},
+  "backland": [[-225, 160], [80, 240]],
+  "furniture": ["node/11098904279", "node/11098904280", "node/3980001232", "node/3980001226", "node/13605391147", "node/13605391148"],
+  "skyline": ["way/116801004", "way/172307472", "way/172307471", "way/116800998"]
+}
