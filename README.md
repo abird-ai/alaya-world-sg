@@ -15,7 +15,7 @@ fictional exercise for testing the authoring tools.
 - [region.json](region.json): logical source identity and development owner.
 - [sources.json](sources.json): remaining research candidates only.
 - [Geography](districts/GEOGRAPHY.md): map inputs, local frames, rights and limits.
-- [Street network](streets/README.md): national OSM source selection, compiler, coverage and binary layout.
+- [Street network](streets/README.md): national OSM transport, building and tree selections, compiler and binary layout.
 - [PLAN.md](PLAN.md): ordered regional work and qualification.
 - [library/](library/README.md): reusable model-source conventions.
 - [districts/](districts/README.md): place and layout conventions.
@@ -63,7 +63,7 @@ databases for download.
 
 New scaffold code, documentation and original metadata are MIT licensed.
 The [Promontory](districts/promontory/osm.geojson) and
-[Toa Payoh Apex](districts/toa-payoh-apex/osm.geojson) layers, and both
+[Toa Payoh Apex](districts/toa-payoh-apex/osm.geojson) layers, and the three
 [compiled street databases](streets/README.md), are
 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.

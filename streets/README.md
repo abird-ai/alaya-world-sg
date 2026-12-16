@@ -6,8 +6,8 @@ access map. Independent of the three small court readers.
 ## Input and rights
 
 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
-The two derivative databases are **[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**,
-not MIT. Keep attribution visible, link the licence and offer both databases
+The three derivative databases are **[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**,
+not MIT. Keep attribution visible, link the licence and offer all three databases
 in machine-readable form on the same terms. The compiler is original code.
 No map tiles, imagery, traffic feed, addresses of residents or user tracks.
 
@@ -38,17 +38,35 @@ No proof of completeness on the ground.
   5,066 bridge and 2,320 tunnel. Shared node IDs, not visual crossings,
   define graph joins. No turn relations, time-dependent restrictions,
   measured signal phases, surveyed lane boundaries or traffic volumes.
+- Detail: 49,130 sections with directional turn-lane strings, 2,876 with
+  a left bus lane, 1,888 with destinations, 17,090 selected surface tags;
+  5,381 named bus stops with five-digit codes (2,894 tagged shelters).
+  Counts describe the source selection, not signs observed on site. The
+  same input reproduced both original databases byte for byte.
 - Orientation context: 64 coastline exteriors, 1,591 water, 2,468 green
   and 124,529 building exterior rings. Outer rings only; no courtyards,
   openings, interiors or certified ground heights. Mapped building height
   where numeric, else levels × 3.1 m if available; zero means unknown.
   No other source combined with the OSM database.
+- SGC2: 36,590 rings with positive numeric height or level-derived height;
+  35,561 with positive rounded levels. 2,954 roof shapes, 4,242 roof
+  colours, 1,156 wall materials and 1,710 wall colours. Preserve OSM ways
+  231917869 (ION Orchard), 45098520 (Lau Pa Sat) and 47298635 (Buddha
+  Tooth Relic Temple) for site-specific interpretation.
+- 283 additional upper rings: non-underground building parts without a
+  building tag, numeric height ≥35 m and >3 m above the parent height
+  field. Require complete containment in the smallest eligible building
+  and a compatible base (min_height ≤ parent height, or ≤6 m when unknown).
+  Not a complete solid model. Upper parts add no walkable floors.
+- 5,257 in-boundary natural=tree nodes; 90 palm and 11 Samanea hints.
+  Sparse inventory, not a census. Decorative planting, dimensions without
+  tags, storefronts, roof forms and colour choices are authored separately.
 
 ## Binary layout
 
 Little endian. Four ASCII magic bytes, uint32 padded header length, UTF-8
 JSON padded with spaces to a four-byte boundary, then packed rows without
-padding. Both headers identify the same input, rights, origin and frame.
+padding. All headers identify the same input, rights, origin and frame.
 `sg-streets-v1`: SVY21 / Singapore TM (EPSG:3414), always XY, east/south
 centimetres: `x=round(100*(E−28000))`, `z=round(100*(38000−N))`.
 Centimetre quantization is not survey accuracy.
@@ -61,6 +79,21 @@ Centimetre quantization is not survey accuracy.
   Then `refs` × uint32 node index; `nodes` × `<iiIBB`: x, z, OSM ID low
   32 bits, high 8 bits, signal/crossing/barrier bits. Numeric tags are
   bounded by the fields; zero indicates missing/unparsed where applicable.
-- `SGC1` context.bin: `features` × `<IIBBH`: first point, count, kind
-  (0 land, 1 water, 2 green, 3 building), reserved zero, height dm.
-  Then `points` × `<ii`: x, z. Rings close implicitly.
+- `SGC2` context.bin: `features` × `<IHBBHH`: first point, count, kind
+  (0 land, 1 water, 2 green, 3 building), rounded levels, form index,
+  height dm. Header `forms` deduplicate use, material, wall/roof colours,
+  roof shape and selected way IDs. Header `towers`: parent feature index,
+  osmium area ID (2 × way ID or 2 × relation ID + 1), levels, height and
+  low in dm, exterior points [x,z]. Then `points` × `<ii`: x, z. Rings
+  close implicitly. Finally `trees` × `<iiQBH`: x, z, OSM node ID, form
+  hint (0 unspecified, 1 palm, 2 Samanea), height dm. Zero height or levels
+  means unknown. Not interchangeable with SGC1.
+- `SGD1` detail.bin: binds to the exact `roads.bin` digest. One uint16
+  index into header `styles` per way, then one byte per node, both in SGR1
+  order. Node values: unknown 0, unmarked/informal 8, zebra 16,
+  dots/dashes/lines 32, crossing=no 64. Remaining UTF-8 JSON: stop rows
+  `[OSM node id, x, z, ref, name, shelter=yes]`, same centimetre frame.
+  Styles retain directional lane strings in driver order, explicit
+  lane_markings=no, selected surfaces, forward one-way destinations and
+  first-order bus lane data (count; full-day pattern from tagged hours).
+  No live schedule, sign coordinates or guaranteed shelter geometry.

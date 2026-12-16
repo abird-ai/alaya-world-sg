@@ -27,6 +27,13 @@ physical qualification.
 - [x] Compile the [street network](streets/README.md) from that same extract:
   253,337 sections, 17,335.84 km, 124,529 building exteriors. Independent
   reader reproduced network length and checked the Promontory alignment.
+- [x] Select lane turns, left bus lanes, crossing paint, surfaces,
+  destination text and named bus stops from the identical PBF. Reproduced
+  the original roads and context; the app checks the supplemental digest.
+- [x] Extend context to SGC2 using the same ODbL source. Matched all
+  earlier ring vertices and heights, roads and street detail. Added tagged
+  building forms, 283 upper rings and 5,257 tree sites. No HDB or TreesSG
+  data merged. No claim of survey accuracy or real-world access.
 - [ ] Qualify multi-level access, missing paths, lane and junction geometry,
   turn restrictions and signal phases before claiming navigation fidelity.
 - [x] Establish geographic preview support and verify the waterfront walk.

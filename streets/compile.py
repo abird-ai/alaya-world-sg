@@ -63,16 +63,53 @@ def active(tag):
     return tag not in (None, 'no', '0', 'false')
 
 
+def markings(t, forward, reverse):
+    # Keep lane order as seen by the driver. An unqualified turn:lanes
+    # on a two-way road doesn't tell us which approach to paint.
+    result = {}
+    for direction, one in [('forward', forward), ('backward', reverse)]:
+        turns = t.get('turn:lanes:' + direction, t.get('turn:lanes') if one else None)
+        if turns:
+            result[direction] = turns
+    if t.get('lane_markings') == 'no':
+        result['unlined'] = True
+    if t.get('surface') in ('paving_stones', 'sett', 'concrete', 'wood', 'gravel', 'unpaved', 'dirt', 'sand'):
+        result['surface'] = t['surface']
+    if forward and t.get('busway:left') == 'lane':
+        result['bus'] = 2 if t.get('lanes:bus') == '2' else 1
+        if '07:30-23:00' in t.get('lanes:bus:conditional', ''):
+            result['full'] = True
+    if forward and t.get('destination'):
+        result['destination'] = t['destination']
+        if t.get('destination:ref'):
+            result['route'] = t['destination:ref']
+    return tuple(result.items())
+
+
 def roads(pbf, country, dest):
     ids, names, marks = {}, {'': 0}, {}
     nodes, ways, refs = bytearray(), bytearray(), bytearray()
     classes, omitted, lengths, counts = Counter(), Counter(), Counter(), Counter()
+    styles, crossings, stops, paint = {}, {}, [], bytearray()
     for n in osm.FileProcessor(pbf, osm.osm.NODE).with_filter(osm.filter.KeyFilter('highway', 'barrier')):
         hw = n.tags.get('highway')
         flags = (hw == 'traffic_signals' or n.tags.get('crossing') == 'traffic_signals') | (
             (hw == 'crossing') << 1) | (active(n.tags.get('barrier')) << 2)
         if flags:
             marks[n.id] = flags
+        if hw == 'bus_stop':
+            ref, name = n.tags.get('ref', ''), n.tags.get('name')
+            if name and len(ref) == 5 and ref.isdecimal() and geom.intersects_xy(country, n.lon, n.lat):
+                stops.append([n.id, *project(n.lon, n.lat), ref, name, n.tags.get('shelter') == 'yes'])
+        crossing, pattern = n.tags.get('crossing'), n.tags.get('crossing:markings')
+        if crossing == 'no':
+            crossings[n.id] = 64
+        elif crossing in ('unmarked', 'informal') or pattern == 'no':
+            crossings[n.id] = 8
+        elif crossing == 'zebra' or pattern in ('zebra', 'zebra:piano'):
+            crossings[n.id] = 16
+        elif pattern in ('dots', 'dashes', 'lines'):
+            crossings[n.id] = 32
     for w in osm.FileProcessor(pbf).with_locations().with_filter(osm.filter.EntityFilter(osm.osm.WAY)).with_filter(osm.filter.KeyFilter('highway')):
         t = dict(w.tags)
         kind = t['highway']
@@ -126,6 +163,8 @@ def roads(pbf, country, dest):
                     ways.extend(struct.pack('<IIHHHBBbBBB', w.id, start, end-start, w.version,
                                 names.setdefault(name, len(names)), KINDS.index(kind), flags,
                                 grade, lanes, speed, width))
+                    style = markings(t, forward, reverse)
+                    paint.extend(struct.pack('<H', styles.setdefault(style, len(styles))))
                     classes[kind] += 1
                     counts['bridge'] += bridge
                     counts['tunnel'] += tunnel
@@ -140,16 +179,77 @@ def roads(pbf, country, dest):
     print('nodes', len(ids), 'refs', len(refs)//4, 'ways', len(ways)//20, 'names', len(names))
     save(dest/'roads.bin', b'SGR1', dict(names=list(names), kinds=KINDS, nodes=len(ids), ways=len(ways)//20,
          refs=len(refs)//4, metres=round(sum(lengths.values()))), ways, refs, nodes)
+    patterns = bytes(crossings.get(node, 0) for node in ids)
+    info = dict(roads=sha256((dest/'roads.bin').read_bytes()).hexdigest(), ways=len(ways)//20,
+                nodes=len(ids), styles=[dict(s) for s in styles], stops=len(stops))
+    print('styles', len(styles), 'crossings', Counter(patterns), 'bus stops', len(stops))
+    save(dest/'detail.bin', b'SGD1', info, paint, patterns,
+         json.dumps(stops, separators=(',', ':'), ensure_ascii=False).encode())
+
+
+def building(tags, way):
+    # Descriptive attributes only, not address, tenant or contact tags.
+    result = {'use': tags['building']}
+    for key, prop in [('building:material', 'material'), ('building:colour', 'colour'),
+                      ('roof:shape', 'roof'), ('roof:colour', 'tile')]:
+        if tags.get(key):
+            result[prop] = tags[key]
+    if way in (231917869, 45098520, 47298635):
+        result['way'] = way
+    return tuple(result.items())
+
+
+def towers(footprints, parts):
+    # Select upper volumes, never a second ground footprint. Prefer the
+    # smallest enclosing building where mapping includes a larger podium.
+    spatial = geom.STRtree([part[0] for part in parts])
+    selected = {}
+    for index, points, base in footprints:
+        ring = geom.Polygon(points)
+        candidates = spatial.query(ring)
+        if not len(candidates) or not ring.is_valid:
+            continue
+        for i in candidates:
+            poly, data = parts[i]
+            if data['height'] <= base + 30 or data['low'] > (base or 60):
+                continue
+            if i in selected and selected[i][0] <= ring.area:
+                continue
+            if ring.covers(poly):
+                selected[i] = (ring.area, dict(data, parent=index))
+    return [selected[i][1] for i in sorted(selected)]
+
+
+def plants(pbf, country):
+    trees, counts = bytearray(), Counter()
+    for n in osm.FileProcessor(pbf).with_filter(osm.filter.EntityFilter(osm.osm.NODE)).with_filter(
+            osm.filter.TagFilter(('natural', 'tree'))):
+        if not geom.intersects_xy(country, n.lon, n.lat):
+            continue
+        t = n.tags
+        genus = (t.get('genus') or t.get('species') or '').lower().split(' ')[0]
+        palm = t.get('leaf_type') == 'palm' or genus in ('areca', 'cocos', 'phoenix', 'roystonea')
+        form = 1 if palm else 2 if genus == 'samanea' else 0
+        height = number(t.get('height', ''), 10, 600)
+        trees.extend(struct.pack('<iiQBH', *project(n.lon, n.lat), n.id, form, height))
+        counts[form] += 1
+    print('trees', counts)
+    return trees
 
 
 def context(pbf, country, dest):
     # Exterior massing for orientation only. No address/occupant data.
     index, vertices, counts = bytearray(), bytearray(), Counter()
 
-    def add(kind, points, height=0):
+    forms, footprints, parts = {(): 0}, [], []
+
+    def add(kind, points, height=0, levels=0, form=()):
         if len(points) < 3:
             return
-        index.extend(struct.pack('<IIBBH', len(vertices)//8, len(points), kind, 0, height))
+        if kind == 3:
+            footprints.append((len(index)//12, points, height))
+        index.extend(struct.pack('<IHBBHH', len(vertices)//8, len(points), kind, levels,
+                                 forms.setdefault(form, len(forms)), height))
         for x, z in points:
             vertices.extend(struct.pack('<ii', x, z))
         counts[kind] += 1
@@ -164,8 +264,18 @@ def context(pbf, country, dest):
 
     for area in osm.FileProcessor(pbf).with_locations().with_areas().with_filter(
             osm.filter.EntityFilter(osm.osm.AREA)).with_filter(
-                osm.filter.KeyFilter('building', 'natural', 'landuse', 'leisure')):
+                osm.filter.KeyFilter('building', 'building:part', 'natural', 'landuse', 'leisure')):
         tags = area.tags
+        if active(tags.get('building:part')) and 'building' not in tags:
+            high = number(tags.get('height', ''), 10, 4000)
+            low = number(tags.get('min_height', ''), 10, 4000)
+            if high >= 350 and low < high and tags.get('location') != 'underground':
+                for ring in area.outer_rings():
+                    points = [project(n.lon, n.lat) for n in ring][:-1]
+                    polygon = geom.Polygon(points)
+                    if polygon.is_valid:
+                        parts.append((polygon, dict(id=area.id, points=points, height=high, low=low,
+                                                   levels=number(tags.get('building:levels', '')))))
         if tags.get('natural') == 'water' or tags.get('landuse') in ('reservoir', 'basin'):
             kind = 1
         elif tags.get('natural') == 'wood' or tags.get('landuse') == 'forest' or tags.get('leisure') in ('park', 'garden'):
@@ -178,9 +288,18 @@ def context(pbf, country, dest):
         for ring in area.outer_rings():
             if not geom.intersects_xy(country, ring[0].lon, ring[0].lat):
                 continue
-            add(kind, [project(n.lon, n.lat) for n in ring][:-1], height if kind == 3 else 0)
-    print('context', counts)
-    save(dest/'context.bin', b'SGC1', dict(features=len(index)//12, points=len(vertices)//8), index, vertices)
+            points = [project(n.lon, n.lat) for n in ring][:-1]
+            if kind == 3:
+                add(kind, points, height, number(tags.get('building:levels', '')),
+                    building(tags, area.orig_id() if area.from_way() else None))
+            else:
+                add(kind, points)
+    raised = towers(footprints, parts)
+    trees = plants(pbf, country)
+    print('context', counts, 'forms', len(forms), 'towers', len(raised))
+    info = dict(features=len(index)//12, points=len(vertices)//8, forms=[dict(s) for s in forms],
+                towers=raised, trees=len(trees)//19)
+    save(dest/'context.bin', b'SGC2', info, index, vertices, trees)
 
 
 if __name__ == '__main__':
