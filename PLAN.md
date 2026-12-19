@@ -70,6 +70,11 @@ extract, polygon validity, the projected loop against the full reservoir
 outline, and the four independent HDB matches. A mapped centreline does not
 establish surface heights, real-world access or runtime support.
 
+The [city layout](districts/singapore/README.md) compiled locally with
+SDK dev.14. All 13,000 sampled boat centres stayed inside the mapped
+reservoir. Both shores and MacRitchie reopened offline in the local app.
+The scenic paths do not establish real navigation or access.
+
 The original [Rain Court](districts/rain-court/court.json) exercise compiled
 with the standalone development CLI and MCP tools. The local app loaded an
 uncommitted replacement, walked 20 m across the seam and reached the seat.
