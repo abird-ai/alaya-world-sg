@@ -26,11 +26,14 @@
 - `botanic`: match the gardens and five lakes before placing the stage,
   bandstand, Burkill Hall, Tanglin Gate, sundial and lake details. Leave
   Palm Valley, the orchid arches and wetland approach open.
-  Keep node offsets and building cuts paired with the selected street packs.
+- `marina`: review Olympic Walk, the Merlion, Sands, Bay South, the Barrage
+  and Kallang together. Match shoreline marks, Shoppes and Riverside
+  frames to SGC2. The bridge follows SGR1 except inside the hotel. Keep
+  the roof landing, garden stairs and exterior door edges aligned.
 - [Places](places.json): 68 named entrances including the city. Keep the
   waterfront and estate walk sources in their own districts.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.11). Review the returned JSON; do not commit exports here.
+  (local SDK dev.12). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
