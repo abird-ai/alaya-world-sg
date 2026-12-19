@@ -113,6 +113,52 @@
       "offsets": []
     }
   },
+  "bandstand": {"center":{"x":-172.63,"z":2021.13},"spur":{"x":-175.34,"z":2013.69}},
+  "customs": {"x":2206,"z":8411.61,"count":23,"first":4,"last":18},
+  "coast": {
+    "start": {"x":5800,"z":7310},
+    "end": {"x":14436,"z":4910},
+    "land": {"x":10792.07,"z":-4374.88,"count":4557},
+    "park": {"x":5799.81,"z":7194.43,"count":697},
+    "name": "East Coast Park",
+    "axis": {"x":0.96,"z":-0.28},
+    "lawn": {"center":{"x":8014,"z":6865},"radius":15},
+    "playground": {"center":{"x":9016,"z":6502},"radius":9,"axis":{"x":0.97,"z":-0.243}},
+    "picnic": {"x":8044,"z":6867},
+    "signs": [
+      {"at":{"x":8019,"z":6850.6},"title":"East Coast Park","sub":"Parkland Green"},
+      {"at":{"x":8985,"z":6526},"title":"Marine Cove","sub":"East Coast Park"},
+      {"at":{"x":11982,"z":5682},"title":"Bedok Jetty","sub":"East Coast Park"}
+    ],
+    "shelters": [
+      {"foot":{"x":8031.66,"z":6866.31,"count":4},"center":{"x":8035,"z":6863.4}},
+      {"foot":{"x":8061.41,"z":6863.61,"count":19},"center":{"x":8065.35,"z":6863.61}}
+    ],
+    "shade": [
+      {"x":7996,"z":6879,"scale":0.94},{"x":7999,"z":6883,"scale":1.21},{"x":8027,"z":6878,"scale":1.12},
+      {"x":8032,"z":6876,"scale":0.83},{"x":8044,"z":6856,"scale":1.23},{"x":8059,"z":6871,"scale":1.06}
+    ],
+    "jetty": {"half":3,"head":5,"reach":28,"rods":[-23,-21,8,14,15,23]},
+    "terraces": [
+      {"foot":{"x":8047.26,"z":6794.85,"count":27},"open":[0,2,4,5,7,9,10,11,12,13],"height":6.11,
+       "roofs":[[1,4,5.72],[5,7,6.06],[10,11,6.06],[12,13,5.72]],"signs":[[2,56],[7,10.8],[10,34],[23,32]]},
+      {"foot":{"x":8182.11,"z":6643.13,"count":4},"open":[],"height":4.16,"roofs":[],"signs":[]}
+    ],
+    "markets": [
+      {"foot":{"x":11296.01,"z":5862.26,"count":32},"open":[2,4,7,9,12,14,16],"signs":[[7,8.4],[14,5.14]],
+       "roofs":[{"a":2,"b":7,"from":0.16,"width":27.55,"hall":true},{"a":4,"b":5,"width":6.5},
+        {"a":14,"b":15,"width":10.2},{"a":28,"b":29,"width":5.32},{"a":31,"b":0,"width":4.4},{"a":21,"b":22,"width":3.45}]},
+      {"foot":{"x":11276.6,"z":5874.89,"count":17},"open":[0,3,5,14],"signs":[[0,10]],
+       "roofs":[{"a":0,"b":1,"width":11.3},{"a":3,"b":4,"width":8.05},{"a":14,"b":15,"to":0.9,"width":5.94}]},
+      {"foot":{"x":11281.8,"z":5842.3,"count":5},"open":[0,3],"signs":[],"roofs":[{"a":0,"b":2,"width":4.84}]},
+      {"foot":{"x":11297.62,"z":5847.92,"count":6},"open":[0,5],"signs":[],"roofs":[{"a":0,"b":1,"width":8.76}]},
+      {"foot":{"x":11302.49,"z":5839.97,"count":4},"open":[2],"signs":[],"roofs":[]},
+      {"foot":{"x":11287.82,"z":5870.86,"count":4},"open":[2],"signs":[],"roofs":[]},
+      {"foot":{"x":11346.31,"z":5891.12,"count":4},"open":[0,2],"signs":[],"roofs":[]},
+      {"foot":{"x":11301.1,"z":5900.01,"count":4},"open":[0,2],"signs":[],"roofs":[]},
+      {"foot":{"x":11321.2,"z":5911.14,"count":4},"open":[],"signs":[],"roofs":[]}
+    ]
+  },
   "shores": [
     {"way":416026985,"bank":"east","inland":1,"shade":[]},
     {"way":174718078,"bank":"east","inland":-1,"shade":[216,864]},
