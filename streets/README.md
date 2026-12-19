@@ -6,8 +6,8 @@ access map. Independent of the three small court readers.
 ## Input and rights
 
 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
-The three derivative databases are **[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**,
-not MIT. Keep attribution visible, link the licence and offer all three databases
+The street databases and derived bus candidates are **[ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/)**,
+not MIT. Keep attribution visible, link the licence and offer the databases
 in machine-readable form on the same terms. The compiler is original code.
 No map tiles, imagery, traffic feed, addresses of residents or user tracks.
 
@@ -21,6 +21,32 @@ No map tiles, imagery, traffic feed, addresses of residents or user tracks.
 ```sh
 python -I streets/compile.py "$pbf" exports/streets
 ```
+
+## Bus candidates
+
+After compiling the streets, run [buses.py](buses.py) here with the same
+PBF and fresh output. No application checkout, SDK or network required.
+
+```sh
+python -I streets/buses.py "$pbf" exports/streets exports/bus-candidates.json
+```
+
+- Use the [selected roads](../districts/singapore/city.json) and matching
+  SGD1 platforms. Keep LTA relation order, one-way and reverse travel,
+  platform entry/exit roles and left kerbs. Missing ways, ambiguous border
+  cuts, barriers and unmatched stops break a run. No live timetable.
+- SGBC1 is an **authoring input**, not a playable route database. Bind
+  `digest` to the PBF, `roads` to SGR1 and `platforms` to the ordered
+  SGD1 `[node,x,z]` rows (SHA-256 of compact JSON, centimetres). Kerb
+  and access refinements do not change these rows.
+- `paths`: `[fromNode,toNode,x0,z0,…]` in street centimetres.
+  `runs`: `[relation,service,choices]`. For each consecutive platform pair,
+  keep up to three zero-based path indices in preference order: outside
+  lane first, then inboard alternatives with the same berths. An empty
+  list is a break, never permission to bridge a gap.
+- Replication 7406991: 801 relations, 14,314 distinct candidates. The
+  consumer must still qualify swept lanes, fixtures and both door landings.
+  Keep generated files out of Git.
 
 ## Coverage
 

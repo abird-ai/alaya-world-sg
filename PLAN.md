@@ -34,6 +34,10 @@ physical qualification.
   earlier ring vertices and heights, roads and street detail. Added tagged
   building forms, 283 upper rings and 5,257 tree sites. No HDB or TreesSG
   data merged. No claim of survey accuracy or real-world access.
+- [x] Prepare [bus candidates](streets/README.md#bus-candidates) from the
+  same PBF and selected street graph. Reproduced all 14,314 alternatives
+  and the platform order and breaks of 801 relations. Physical checks
+  and selection remain with the consumer.
 - [ ] Qualify multi-level access, missing paths, lane and junction geometry,
   turn restrictions and signal phases before claiming navigation fidelity.
 - [x] Establish geographic preview support and verify the waterfront walk.

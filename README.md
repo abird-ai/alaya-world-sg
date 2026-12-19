@@ -17,6 +17,7 @@ fictional exercise for testing the authoring tools.
 - [Geography](districts/GEOGRAPHY.md): map inputs, local frames, rights and limits.
 - [City selection](districts/singapore/README.md): places, guide, map and landmark inputs.
 - [Street network](streets/README.md): national OSM transport, building and tree selections, compiler and binary layout.
+- [Bus candidates](streets/README.md#bus-candidates): ordered platforms and lane alternatives for physical review.
 - [PLAN.md](PLAN.md): ordered regional work and qualification.
 - [library/](library/README.md): reusable model-source conventions.
 - [districts/](districts/README.md): place and layout conventions.
@@ -64,8 +65,8 @@ databases for download.
 
 New scaffold code, documentation and original metadata are MIT licensed.
 The [Promontory](districts/promontory/osm.geojson) and
-[Toa Payoh Apex](districts/toa-payoh-apex/osm.geojson) layers, and the three
-[compiled street databases](streets/README.md), are
+[Toa Payoh Apex](districts/toa-payoh-apex/osm.geojson) layers and the
+[compiled street databases and bus candidates](streets/README.md) are
 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
 [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
 See [sources and rights](districts/GEOGRAPHY.md#sources-and-rights)
