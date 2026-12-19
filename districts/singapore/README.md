@@ -9,11 +9,18 @@
   playground, dog lawn and shade, and sizes Bedok Jetty. Review Parkland
   Green and Lagoon Food Village edges, roof spans and signs together.
   The reservoir spur and Customs House arcade affect through paths.
+- `hill`: estimated Fort Canning terraces above the surrounding streets,
+  not a surveyed elevation model. Keep the Tree Tunnel on a level bench,
+  the reservoir summit enclosed and the two greens clear of planting.
+- `reservoir`: MacRitchie shoreline and park keys, woods and planting
+  areas. Dam endpoints follow the mapped way; ramps, cross-section,
+  spillway and rest stops are estimates. Check both approaches and the
+  bandstand turn on the Zig-Zag Bridge after changing these inputs.
   Keep node offsets and building cuts paired with the selected street packs.
 - [Places](places.json): 68 named entrances including the city. Keep the
   waterfront and estate walk sources in their own districts.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.9). Review the returned JSON; do not commit exports here.
+  (local SDK dev.10). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
