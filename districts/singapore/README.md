@@ -16,11 +16,21 @@
   areas. Dam endpoints follow the mapped way; ramps, cross-section,
   spillway and rest stops are estimates. Check both approaches and the
   bandstand turn on the Zig-Zag Bridge after changing these inputs.
+- `lakeside`: illustrative Bukit fairways, trail signs, draw-off tower,
+  Paddle Lodge, sheds, planting, launch and boats. Keep the greens in
+  the course clearing and the bridge approach free of lilies. The jetty
+  and boats are scenery, not new accessible decks.
+- `fort`: match the historic buildings to their original footprints.
+  Review Fort Canning Green, the Gothic Gates, the reflecting pools
+  and the Raffles Garden landmarks together with the hill and paths.
+- `botanic`: match the gardens and five lakes before placing the stage,
+  bandstand, Burkill Hall, Tanglin Gate, sundial and lake details. Leave
+  Palm Valley, the orchid arches and wetland approach open.
   Keep node offsets and building cuts paired with the selected street packs.
 - [Places](places.json): 68 named entrances including the city. Keep the
   waterfront and estate walk sources in their own districts.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.10). Review the returned JSON; do not commit exports here.
+  (local SDK dev.11). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
