@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "singapore",
+  "region": "earth/sg",
+  "key": "sg",
+  "walkFrame": "sg/svy21-28000-38000-walk-v25",
+  "timeZone": "Asia/Singapore",
+  "arrival": "marina-bay",
+  "chart": {"x":1600,"z":2800,"width":61000,"height":40100,"shore":"marina-bay"},
+  "canonical": "/sg/sg",
+  "center": {
+    "lat": 1.3,
+    "lon": 103.8
+  },
+  "bounds": {
+    "south": 1.1,
+    "north": 1.5,
+    "west": 103.55,
+    "east": 104.45
+  },
+  "grid": {
+    "frame": "sg-streets-v1",
+    "projection": "svy21",
+    "x": 28000,
+    "z": 38000
+  },
+  "traffic": "left",
+  "speed": "km/h",
+  "packs": {
+    "roads": {
+      "bytes": 20734550,
+      "sha256": "d89516ffc06f3208d03f3ec2f9b7fda650f44f943f85bc12f367bec8274244f9"
+    },
+    "context": {
+      "bytes": 13740363,
+      "sha256": "f1d8215da4923d8d0def2c6a27e487e411748ef600ac8844d199256a3fd2735e"
+    },
+    "detail": {
+      "bytes": 1746540,
+      "sha256": "ca39c86c3a63cae44204f544cc922e3c10ac86e760266130a1367227586eb03f"
+    },
+    "buses": {
+      "bytes": 1398875,
+      "sha256": "e448ba5258fdcc5e55a430d4aaff94d4432e56133ffa76bbe3c4cd543bc316a0"
+    }
+  },
+  "highlights": [
+    "botanic-gardens",
+    "east-coast-park",
+    "merlion-park",
+    "marina-bay",
+    "gardens-by-the-bay",
+    "orchard",
+    "apex",
+    "marina-loop",
+    "the-shoppes",
+    "helix-bridge",
+    "fullerton",
+    "fort-canning-park",
+    "changi-airport",
+    "macritchie-reservoir",
+    "red-dot-design-museum",
+    "marina-bay-boardwalk",
+    "kallang-riverside"
+  ],
+  "prominent": [
+    "botanic-gardens",
+    "macritchie-reservoir",
+    "jewel-changi-airport",
+    "east-coast-park",
+    "merlion-park",
+    "gardens-by-the-bay",
+    "helix-bridge",
+    "apex"
+  ],
+  "featured": [
+    "orchard",
+    "marina-bay",
+    "apex",
+    "marina-loop",
+    "the-shoppes",
+    "gardens-by-the-bay",
+    "east-coast-park",
+    "helix-bridge",
+    "merlion-park",
+    "fullerton",
+    "botanic-gardens",
+    "fort-canning-park",
+    "changi-airport",
+    "macritchie-reservoir",
+    "red-dot-design-museum",
+    "marina-bay-boardwalk",
+    "kallang-riverside"
+  ],
+  "labelScale": 0.09,
+  "roadLabels": [
+    [
+      "Orchard",
+      "Orchard Road"
+    ],
+    [
+      "Changi",
+      "Changi Coast Road"
+    ],
+    [
+      "Tuas",
+      "Tuas South Avenue 1"
+    ],
+    [
+      "Jurong",
+      "Jurong Town Hall Road"
+    ],
+    [
+      "Woodlands",
+      "Woodlands Avenue 2"
+    ],
+    [
+      "Tampines",
+      "Tampines Avenue 10"
+    ],
+    [
+      "Ang Mo Kio",
+      "Ang Mo Kio Avenue 3"
+    ]
+  ],
+  "walks": [
+    "promontory",
+    "apex"
+  ],
+  "ways": {
+    "riverDeck": [315739150,688879267,688879268],
+    "gardenDeck": [142709441,164775324,164777397],
+    "wetlandDeck": [485669220,485669222,485669225,485669229,977378929,977378930],
+    "bayPier": [821764693,172013193,687912602],
+    "baySteps": [172206380],
+    "lakeLanding": [149899214],
+    "reservoirDeck": [149899189,149899195,149899238,149899194,149899215,842398482,239866008,392573691,790404383,790404382,51815883,842398481,51815880,1137817429,1137817430,1137836616,1138039123,1138039124,1138039125,1138039126,51815881,397207175,149899175,51815886,327066032,327061505],
+    "reservoirWalk": [97161822,149899173,149899204,327062596],
+    "marinaDeck": [528496411,528254415,528526111,925782762,531570283,1002496270,1002496272,528254413,172299356,172297359,172297351,245015483,692842830,882656870,179072472,160588656,184297026],
+    "upperDeck": [171142596,687861971,687861972,687912612],
+    "cycleLanding": [245015484],
+    "footLanding": [1160850806,395113918],
+    "coastalDeck": [166806237,174718045,532371320,116687149,166853249,181554930,159359176,1477357740,614939410],
+    "jetty": [174718033,693944486,693944487,693944488],
+    "jettyHead": [181555650],
+    "walkWidth": [620580650,314564061,314564062,528496407],
+    "narrowPromenade": [358462369]
+  },
+  "landings": {"baySteps":{"from":63862,"to":73172},"lakeLanding":{"to":56418}},
+  "deckCorrections": [
+    {
+      "way": 160588656,
+      "width": 4
+    },
+    {
+      "way": 245015483,
+      "width": 6,
+      "name": "Marina Barrage"
+    },
+    {
+      "way": 692842830,
+      "width": 4
+    },
+    {
+      "way": 882656870,
+      "name": "Geylang Road Bridge"
+    }
+  ],
+  "promenades": [
+    "Gardens by the Bay",
+    "Tanjong Rhu Promenade",
+    "Stadium Park Connector",
+    "Kallang Riverside Park",
+    "Marina Promenade"
+  ],
+  "art": {
+    "skypark": {
+      "pearl": "#f5f1e2",
+      "steel": "#516675",
+      "bronze": "#93704d",
+      "aluminium": "#c2ccce",
+      "towers": [
+        {
+          "start": 4,
+          "end": 2,
+          "depth": 52,
+          "bend": 12
+        },
+        {
+          "start": 1,
+          "end": 0,
+          "depth": 50.5,
+          "bend": 14
+        },
+        {
+          "start": 6,
+          "end": 5,
+          "depth": 31,
+          "bend": 7
+        }
+      ],
+      "curve": 3.4,
+      "crownDepth": 26,
+      "roomWidth": 3.6,
+      "lookouts": [
+        {
+          "point": 3,
+          "height": 9
+        },
+        {
+          "point": 6,
+          "height": 12
+        },
+        {
+          "point": 9,
+          "height": 9
+        }
+      ]
+    }
+  }
+}

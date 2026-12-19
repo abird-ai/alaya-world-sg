@@ -15,6 +15,7 @@ fictional exercise for testing the authoring tools.
 - [region.json](region.json): logical source identity and development owner.
 - [sources.json](sources.json): remaining research candidates only.
 - [Geography](districts/GEOGRAPHY.md): map inputs, local frames, rights and limits.
+- [City selection](districts/singapore/README.md): places, guide, map and landmark inputs.
 - [Street network](streets/README.md): national OSM transport, building and tree selections, compiler and binary layout.
 - [PLAN.md](PLAN.md): ordered regional work and qualification.
 - [library/](library/README.md): reusable model-source conventions.
@@ -55,7 +56,7 @@ bun /path/to/alaya-world/tools/check.ts .
 This optional metadata check is separate from compilation. Do not add a
 floating package or sibling dependency to the regional checkout.
 
-The application opens in Sanctuary by default. It reads compiled data, not
+The application reads compiled data, not
 this Git repository. The island map offers the selected walk and street
 databases for download.
 
