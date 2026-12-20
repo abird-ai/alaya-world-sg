@@ -38,6 +38,13 @@
   ION’s screen follows
   its podium, not its tower. Chinatown shutters are an interpretation
   for low frontages, not a survey of shops.
+- [Inland](inland.json): keep the six park and six water rings, 25
+  building outlines and six ways in [pack order](../../streets/README.md)
+  (ODbL). The reservoir circuit and both banks use original SGR1 positions
+  before walking offsets, without the repeated closing vertex. Node 56427
+  joins the Zig-Zag Bridge and pavilion spur. Preserve the fork and both
+  Fort Gate portal vertices. Planting, species and the nine course profiles
+  are illustrative; never infer access from them.
 - `hill`: estimated Fort Canning terraces above the surrounding streets,
   not a surveyed elevation model. Keep the Tree Tunnel on a level bench,
   the reservoir summit enclosed and the two greens clear of planting.
@@ -149,7 +156,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.33). Review the returned JSON; do not commit exports here.
+  (local SDK dev.34). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

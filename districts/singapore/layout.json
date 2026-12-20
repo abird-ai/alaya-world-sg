@@ -15,6 +15,7 @@
     "rhuBridge": 692842830,
     "dam": 149899236,
     "zigzag": 149899189,
+    "spur": 149899195,
     "golfLink": 51815886,
     "jettyStub": 693944489,
     "olympic": 528509256,
@@ -145,6 +146,7 @@
       {"x":1459,"z":7365},{"x":1411,"z":7334},{"x":1408,"z":7294}
     ],
     "well": {
+      "treads": 30, "sides": 64,
       "x":1447, "z":6926, "outer":4.7, "inner":1.94, "walk":3.1, "landing":1.37,
       "tree":{"x":1440.45,"z":6925.1}, "exit":{"x":1447.72,"z":6918.98}
     },
@@ -326,6 +328,7 @@
     "chinatown": {"west":1000,"north":8300,"east":1500,"south":8910,"below":17}
   },
   "coast": "coast.json",
+  "inland": "inland.json",
   "marina": {
     "water": {
       "launches": {
