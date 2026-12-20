@@ -8,15 +8,20 @@
 - [Layout](layout.json): ordered Marina, reservoir and coast paths, shore
   furniture, flyovers, gardens, Helix and MRT exits,
   Changi concourses and simulated bus timing (not a timetable).
-  The coast section pairs open shelters with mapped roofs, locates the
-  playground, dog lawn and shade, and sizes Bedok Jetty. Review Parkland
-  Green and Lagoon Food Village edges, roof spans and signs together.
   The reservoir spur and Customs House arcade affect through paths.
+- [Coast](coast.json): the layout names this adjacent survey explicitly.
+  Keep the 638 mainland vertices from index 906, all 697 park vertices
+  and the trimmed 271-point walk in pack order. Pair open shelters with
+  their original rings; reserve the dog lawn and Marine Cove slides.
+  Review Parkland Green and Lagoon Food Village outlines, serving edges,
+  signs and roof spans together. Menu lettering is illustrative.
 - Use way IDs, not street names, for `groups.scenic` (waterfront walks),
   `promenade` (Marina cycleways) and `coastTrack` (East Coast cycleways).
   A way can also carry a separate deck role. `trails.coast.ends` starts
   beyond the western bollard and stops before the eastern building.
-  Leave the jetty path intact.
+  Bedok Jetty follows four directed footways. Keep the approach joins
+  at indices 3, 4 and 6, the last node at the centre of the head, and
+  the short cycleway stub at its original end. No access via the stub.
 - `airport.aisle`: front and rear setbacks in the east and west halls.
   The north and south lines continue to opposite sides of the Rain Vortex.
   Check `marina.shoppes.bridge.groundFrom` at the garden steps so the
@@ -144,7 +149,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.32). Review the returned JSON; do not commit exports here.
+  (local SDK dev.33). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

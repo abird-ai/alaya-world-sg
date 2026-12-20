@@ -64,6 +64,14 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.33 binds [East Coast](districts/singapore/coast.json) from
+Parkland Green and Marine Cove through Lagoon Food Village to Bedok
+Jetty. The walk and pier still clear 8.5 km and 370 m respectively.
+All 68 destinations and 61 extra windows matched prior meshes, contacts
+and camera samples. Rejected 1 cm shifts to the shore, an open shelter
+and the jetty head. Indexed waterfront forms leave 26,799 bytes free
+in City 1. Keep earlier layouts with their matching compiler and shell.
+
 SDK dev.32 binds the 448-point reservoir, both timber piers, museum,
 Merlion Park, Olympic Walk and outer banks. All 68 destinations and 42
 extra windows matched prior meshes, contacts and camera samples. The
