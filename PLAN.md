@@ -64,6 +64,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.21 selects bay views, activities and gallery cues.
+Local browser: Marina Bay opened with only its own city body;
+the two-city journey and offline address return passed.
+
 SDK dev.20 compiled the Helix to Deck 1. The local client matched
 meshes and sampled walking and camera checks at all 68 entries.
 
