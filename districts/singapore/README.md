@@ -109,11 +109,22 @@
   colonnade indices aligned. The crowns, lantern, glazed entries and
   shop details are interpretations, not new floors or entrances.
   Review the Link Mall approach and camera under the retail awnings.
+- `art.skypark`: match the three tower outlines and 35-point SkyPark
+  to the Promontory walk. Each `first` is the zero-based SGC2 index
+  of the walk ring’s first vertex. Keep the 193 m bearing and 207 m
+  roof separate. The deck does not obstruct the paths between towers.
+- `art.waterfront.pavilions`: preserve the entry axes, six crown
+  points, vault pairs and the Flower Dome and Cloud Forest arch cuts.
+  Review both sides of each conservatory from the water and at its sill.
+- `art.waterfront.grove`: keep the 23 SGC2 rings in 15 groups. The
+  other three Supertrees sit inside the Golden Garden path loops.
+  Match all three loops and the Skyway to SGR1 in travel order.
+  The 22 m Skyway is scenic; keep the ground paths below open.
 - `city.json` → `art.waterfront` contains the illustrative sections,
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.29). Review the returned JSON; do not commit exports here.
+  (local SDK dev.30). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

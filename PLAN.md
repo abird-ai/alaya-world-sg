@@ -64,6 +64,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.30 binds the three Sands towers and SkyPark, 14 waterfront
+and garden frontages, 18 Supertrees and the scenic Skyway. All 68
+destinations and 30 extra windows matched prior meshes, fixtures,
+planting, sampled movement and camera clearance. A 1 cm bearing
+change failed binding. No route, level, base pack or access change.
+
 SDK dev.29 selects 17 Marina Bay frontages (271 SGC2 vertices) and
 compacts Riverside’s repeating forms. All 68 destinations and 25 extra
 windows matched prior meshes, trees, fixtures, sampled movement and
