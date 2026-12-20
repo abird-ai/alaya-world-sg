@@ -64,6 +64,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.22 compiled Lau Pa Sat and the Chinatown temple to Structure 1.
+Local meshes and sampled walking and camera results matched all 68
+entrances and both close views. No publication or access change.
+
 SDK dev.21 selects bay views, activities and gallery cues.
 Local browser: Marina Bay opened with only its own city body;
 the two-city journey and offline address return passed.

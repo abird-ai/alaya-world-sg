@@ -2,7 +2,7 @@
 
 - `city.json → art.palettes`: 32 named groups, including the promenade,
   terminals, gardens, stalls and Shoppes. Edit `#RRGGBB` values in place;
-  keep swatch order and lengths. Model construction stays in the client.
+  keep swatch order and lengths.
 - [City](city.json): street and bus selections, SVY21 grid, map labels,
   reviewed way groups and original curved hotel / roof design parameters.
 - [Layout](layout.json): ordered Marina, reservoir and coast paths, shore
@@ -26,7 +26,11 @@
   Jetty. `coast.anchorage` places illustrative ships and sailing boats;
   keep the rows outside the jetty channel. No shipping or navigation data.
 - `downtown`: match Lau Pa Sat’s roof spokes and the Buddha Tooth Relic
-  Temple’s first edge to the selected footprints. ION’s screen follows
+  Temple’s first edge to the selected SGC2 footprints. Keep the eight
+  spoke indices and positions together in ring order. These ODbL anchors
+  bind two Structure 1 models. Review the market ridge and finial against
+  their camera clearance, and hall setbacks against the eaves.
+  ION’s screen follows
   its podium, not its tower. Chinatown shutters are an interpretation
   for low frontages, not a survey of shops.
 - `hill`: estimated Fort Canning terraces above the surrounding streets,
@@ -69,7 +73,7 @@
 - The Helix walk binds 18 ordered nodes. Check the raised profile,
   lookout extension and camera opening against the same path.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.21). Review the returned JSON; do not commit exports here.
+  (local SDK dev.22). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
