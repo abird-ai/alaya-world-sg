@@ -64,6 +64,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.31 selects The Shoppes, six entrances, four levels and
+Garden Bay Bridge together. All 68 destinations and 34 extra windows
+matched prior meshes, fixtures, movement and camera samples. A reversed
+landing and a 1 cm change to the Rain Oculus failed binding. The route
+still crosses the hotel only at roof level. No new access or publication.
+
 SDK dev.30 binds the three Sands towers and SkyPark, 14 waterfront
 and garden frontages, 18 Supertrees and the scenic Skyway. All 68
 destinations and 30 extra windows matched prior meshes, fixtures,

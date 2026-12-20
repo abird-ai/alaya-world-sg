@@ -54,9 +54,18 @@
   and Kallang together. Match shoreline marks, Shoppes and Riverside
   frames to SGC2. The bridge follows SGR1 except inside the hotel. Keep
   the roof landing, garden stairs and exterior door edges aligned.
-- `marina.shoppes.gallery` supplies the spine, portals, hall connections,
-  crossing spans, escalators, lift and level names. Treat the interior as
-  an estimate. Check the landing on every level and the route to the roof.
+- `marina.shoppes`: preserve all 65 shell, 11 podium, 76 Rain Oculus and
+  six atrium vertices in [SGC2 order](../../streets/README.md) (ODbL).
+  The reversed Event Plaza edge fixes the station and inland axes.
+- `gallery`: keep the straight 14 m escalators between crossings
+  with 2 m flat approaches. Check both stacked flights, the lift on all
+  four floors and the 32 m roof escalator. The interior is an estimate.
+- `design`: vault, shop spacing, display, boats and signs are illustrative.
+  Keep boats on straight wet reaches. In `transfer.lobby` the first point
+  is relative to the frontage; the rest follow the curved aisle.
+- `bridge`: follow eight directed SGR1 links and the indoor gap (leg 2).
+  Check the roof overlap, hotel opening, 17 steps and level landing. The
+  last footway has grade 1 but no bridge flag. Keep the route below open.
 - `marina.riverfront.merlion` supplies the plinth, mirrored sculpture parts,
   palette and jet. Local metres run along the jet, across the face, then up.
   `marina.terrace.stages` places performers and their audience on the quay.
@@ -124,7 +133,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.30). Review the returned JSON; do not commit exports here.
+  (local SDK dev.31). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

@@ -752,8 +752,7 @@
       "museum": {
         "radius":10,"sides":40,"waist":16,"angle":0.24,"heights":[32,36,43,49,56,62,51,42,37,30],
         "steps":9,"half":4,"outer":"#fffdf2","inner":"#e0e3de","light":"#497688","edge":"#dedbd4"
-      },
-      "gallery": {"base":15,"rise":8,"steps":12,"bay":4}
+      }
     }
   }
 }
