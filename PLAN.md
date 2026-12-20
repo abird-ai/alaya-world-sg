@@ -64,6 +64,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.20 compiled the Helix to Deck 1. The local client matched
+meshes and sampled walking and camera checks at all 68 entries.
+
 SDK dev.19 compiled 162 colors in 32 site palettes into a standalone City 1
 body. The local client matched the previous meshes, including colors,
 at all 68 directory entries. No public selection changed.

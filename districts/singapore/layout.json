@@ -468,6 +468,8 @@
       "south": {"west":3181,"east":3983}
     },
     "helix": {
+      "walk":{"ends":[{"x":3004.62,"z":7851.27},{"x":2997.63,"z":8143.3}],"count":18,"margin":0.2,"lip":0.25},
+      "lookouts":{"extend":2.25,"inset":0.5},"clearance":{"entry":9,"exit":6,"lift":3.65,"opening":3.45,"outer":0.2,"inner":0.32},
       "center": {"x":3038,"z":7983}, "deckHalf": 3, "viewHalf": 3.6, "spurLimit": 3040,
       "spiral": {"length":280,"inner":4.67,"outer":5.62,"axis":1.92,"north":45,"south":276},
       "deck": {"west":2998,"north":7884,"east":3043,"south":8117,"ramp":75,"height":4.8},

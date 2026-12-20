@@ -65,8 +65,10 @@
 - [Places](places.json): 68 named entrances including the city. Put alternate
   spellings and terminal abbreviations in `search`, old URLs in `aliases`. Keep the
   waterfront and estate walk sources in their own districts.
+- The Helix walk binds 18 ordered nodes. Check the raised profile,
+  lookout extension and camera opening against the same path.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.19). Review the returned JSON; do not commit exports here.
+  (local SDK dev.20). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
