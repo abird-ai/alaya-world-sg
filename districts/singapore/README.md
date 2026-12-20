@@ -6,7 +6,7 @@
 - [City](city.json): street and bus selections, SVY21 grid, map labels,
   reviewed way groups and original curved hotel / roof design parameters.
 - [Layout](layout.json): ordered Marina, reservoir and coast paths, shore
-  furniture, flyovers, gardens, Helix, downtown towers and MRT exits,
+  furniture, flyovers, gardens, Helix and MRT exits,
   Changi concourses and simulated bus timing (not a timetable).
   The coast section pairs open shelters with mapped roofs, locates the
   playground, dog lawn and shade, and sizes Bedok Jetty. Review Parkland
@@ -95,19 +95,25 @@
   and finishes are illustrative. Keep the waterfront arcade and cycleway
   clear beneath the roofs. Check the gallery wall and columns at ground
   level; the planted roof is not a new route.
-- `marina.crossings` and `marina.barrage.gates`: keep the directed SGR1
+- `city.json` → `art.waterfront.survey`: keep the directed SGR1
   paths and all eight SGC2 room outlines. The nine spillways share one
   continuous station sequence. Keep both Tanjong Rhu portals outside
   the footway. Do not widen access onto the water.
-- `marina.kallang`: check both stadiums, including the indoor hall’s
+- `survey.kallang`: check both stadiums, including the indoor hall’s
   3.1 m base and 47 m upper volume. The Riverside podium’s reversed
   rear edge locates the entrance, beds, sign and planting. Keep the
   turning loop, park footway and views from the other bank clear.
+- `art.waterfront.bay`: 17 directed [SGC2 outlines](../../streets/README.md)
+  (ODbL), including the two overlapping podiums and both Esplanade
+  shells. Keep the Sail heights, Flyer's long edge and Fullerton
+  colonnade indices aligned. The crowns, lantern, glazed entries and
+  shop details are interpretations, not new floors or entrances.
+  Review the Link Mall approach and camera under the retail awnings.
 - `city.json` → `art.waterfront` contains the illustrative sections,
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.28). Review the returned JSON; do not commit exports here.
+  (local SDK dev.29). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
