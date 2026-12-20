@@ -89,8 +89,14 @@
   bend stays above the Ophir slips. Channel supports use z stations; basin
   and Merdeka supports use x. Keep shore walks clear and check both decks
   from across the water, not just from the nearest approach.
+- Marina Barrage: preserve all 86 lawn and 30 shade-roof vertices in
+  [SGC2 order](../../streets/README.md). Bearing and rail indices refer
+  to those outlines. The heights, fascia, column sizes, gallery setback
+  and finishes are illustrative. Keep the waterfront arcade and cycleway
+  clear beneath the roofs. Check the gallery wall and columns at ground
+  level; the planted roof is not a new route.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.26). Review the returned JSON; do not commit exports here.
+  (local SDK dev.27). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

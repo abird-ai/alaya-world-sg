@@ -64,6 +64,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.27 binds both Marina Barrage roofs to Canopy 1. The gallery
+and 13 columns remain solid. The path stays open under both roofs.
+All 68 directory views and ten extra windows matched earlier meshes,
+fixtures and sampled movement and camera clearance. No new level or release.
+
 SDK dev.26 compiles the Parkway and Ophir profiles and Merdeka crossing.
 All 68 directory views and 14 extra windows matched earlier mesh, fixture,
 movement and camera checks locally. The distant ECP and lower slip remain
