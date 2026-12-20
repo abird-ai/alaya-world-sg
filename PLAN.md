@@ -64,6 +64,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.24 binds the Helix spine and four lookout branches to Sweep 1.
+The two landings, four platforms, six range probes and all 68 directory
+views matched prior mesh, fixture, walking and camera checks locally.
+The eastern cycleway spur remains separate. No new access or publication.
+
 SDK dev.22 compiled Lau Pa Sat and the Chinatown temple to Structure 1.
 Local meshes and sampled walking and camera results matched all 68
 entrances and both close views. No publication or access change.

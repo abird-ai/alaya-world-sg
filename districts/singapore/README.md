@@ -70,10 +70,15 @@
   spellings and terminal abbreviations in `search`, old URLs in `aliases`. Keep the
   waterfront and estate walk sources in their own districts.
 - `city.json` → `visit`: bay panorama and water, scenic loop,\n  coast, bridge framing and public gallery entrance. Put floor cues\n  and connector captions beside the corresponding layout measurements.
-- The Helix walk binds 18 ordered nodes. Check the raised profile,
-  lookout extension and camera opening against the same path.
+- Helix: 18 ordered SGR1 positions and four lookout ways, joints and
+  far endpoints from the [street source](../../streets/README.md).
+  Way 162525603 continues to the adjacent cycleway. Use only its
+  bay-facing segment. Change all joins together if replacing the pack.
+  The raised grade uses z; rail limits and winding frames follow the
+  path. Check headroom, platform insets and camera openings at both
+  landings and all four lookouts.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.22). Review the returned JSON; do not commit exports here.
+  (local SDK dev.24). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
