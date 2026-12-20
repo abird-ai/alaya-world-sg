@@ -79,6 +79,11 @@ SDK dev.15 adds 33 East Coast beach sections, the anchorage and downtown
 footprints. The local app matched the previous meshes and clearance in
 39 windows. Bedok Jetty, downtown, Chinatown and Orchard reopened offline.
 
+SDK dev.16 replaces street names with reviewed waterfront ways. The local
+app matched the previous street records, including all 86 cycleways with
+route roles. Wander and Pause followed the selected paths offline at
+nine stops from Bedok Jetty to Jewel.
+
 The original [Rain Court](districts/rain-court/court.json) exercise compiled
 with the standalone development CLI and MCP tools. The local app loaded an
 uncommitted replacement, walked 20 m across the seam and reached the seat.

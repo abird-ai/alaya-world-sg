@@ -9,6 +9,15 @@
   playground, dog lawn and shade, and sizes Bedok Jetty. Review Parkland
   Green and Lagoon Food Village edges, roof spans and signs together.
   The reservoir spur and Customs House arcade affect through paths.
+- Use way IDs, not street names, for `groups.scenic` (waterfront walks),
+  `promenade` (Marina cycleways) and `coastTrack` (East Coast cycleways).
+  A way can also carry a separate deck role. `trails.coast.ends` starts
+  beyond the western bollard and stops before the eastern building.
+  Leave the jetty path intact.
+- `airport.aisle`: front and rear setbacks in the east and west halls.
+  The north and south lines continue to opposite sides of the Rain Vortex.
+  Check `marina.shoppes.bridge.groundFrom` at the garden steps so the
+  ground-floor walk never picks up the roof above it.
 - `coast.beach`: sand and granite spans on the original mainland ring.
   Check both axis marks, the lagoon gaps and the approach to Bedok
   Jetty. `coast.anchorage` places illustrative ships and sailing boats;
@@ -47,7 +56,7 @@
 - [Places](places.json): 68 named entrances including the city. Keep the
   waterfront and estate walk sources in their own districts.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.15). Review the returned JSON; do not commit exports here.
+  (local SDK dev.16). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
