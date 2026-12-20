@@ -95,8 +95,19 @@
   and finishes are illustrative. Keep the waterfront arcade and cycleway
   clear beneath the roofs. Check the gallery wall and columns at ground
   level; the planted roof is not a new route.
+- `marina.crossings` and `marina.barrage.gates`: keep the directed SGR1
+  paths and all eight SGC2 room outlines. The nine spillways share one
+  continuous station sequence. Keep both Tanjong Rhu portals outside
+  the footway. Do not widen access onto the water.
+- `marina.kallang`: check both stadiums, including the indoor hall’s
+  3.1 m base and 47 m upper volume. The Riverside podium’s reversed
+  rear edge locates the entrance, beds, sign and planting. Keep the
+  turning loop, park footway and views from the other bank clear.
+- `city.json` → `art.waterfront` contains the illustrative sections,
+  finishes, balcony rhythm, planting and lighting. Check pole contact
+  beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.27). Review the returned JSON; do not commit exports here.
+  (local SDK dev.28). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

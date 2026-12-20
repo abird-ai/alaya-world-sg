@@ -64,6 +64,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.28 selects the Barrage and Tanjong Rhu crossings, eight hoist
+rooms, both stadiums, Kallang Riverside and shared path lighting. All 68
+destinations and 22 additional windows matched prior mesh, fixtures,
+trees, sampled movement and camera clearance. A changed crossing vertex
+and a moved indoor roof vertex were rejected. No new access or release.
+
 SDK dev.27 binds both Marina Barrage roofs to Canopy 1. The gallery
 and 13 columns remain solid. The path stays open under both roofs.
 All 68 directory views and ten extra windows matched earlier meshes,

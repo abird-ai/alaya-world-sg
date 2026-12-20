@@ -170,6 +170,37 @@
     }
   ],
   "art": {
+    "waterfront": {
+      "barrage": {
+        "half":3,"outer":5.2,"cheek":7.8,"start":1.5,"pitch":33.52,"bays":9,"pier":1.5,"light":4.15,
+        "room":4.6,"overhang":1.12,"deck":"#c2baa7"
+      },
+      "suspension": {
+        "half":2,"toe":0.19,"post":2.64,"radius":0.54,"cable":2.33,"high":15,"low":3,"steps":32,"wire":"#516872"
+      },
+      "arena": {
+        "base":17,"rise":57,"outer":161,"opening":54,"sides":80,"bands":[0,0.07,0.17,0.29,0.42,0.56,0.7,0.84,1],
+        "rim":"#9bafb0","shell":"#e4e7e3","rib":"#c2ccca"
+      },
+      "hall": {"base":3.1,"peak":47,"eave":13,"tip":18,"steps":12,"fold":"#abbec4","panel":"#b6c8ca"},
+      "residence": {
+        "name":"KALLANG RIVERSIDE","address":"51   KAMPONG BUGIS",
+        "terrace":18.75,"pitch":3.15,"lower":18,"garden":4.85,"upper":5,
+        "blades":7,"bladePitch":1.65,"pool":"#64cede","hood":"#eeeadd",
+        "beds":[
+          {"height":0.76,"points":[[-25,1.2],[-15,4.1],[-11,4],[-14,10],[-20,5.5]]},
+          {"height":0.87,"points":[[7,18],[21,12],[23,15],[17,21],[7,22]]}
+        ],
+        "palms":[[16,5],[21,6],[28,3],[27,20],[34,12],[37,-6],[16,17],[11,19]],
+        "shade":[[31,33],[48,24],[52,9],[43,-42],[31,-55],[17,-61],[59,35],[81,29],[89,43],[102,25],
+          [12,52],[42,50],[32,76],[51,83],[61,74],[79,88],[70,53],[86,62],[108,56],[44,106],[17,116],[2,140]]
+      },
+      "promenade": {
+        "paving":"#d6c6ac","border":"#727d77","guide":"#e7b363","joint":"#9d9481","detail":160,
+        "pitch":8,"lampEvery":4,"lightRange":195,"glow":"#ffe4ad","pole":0.094,"height":4.12,
+        "board":{"range":350,"width":2.35,"height":0.59,"bottom":2.05}
+      }
+    },
     "palettes": {
       "apron": {"enamel":"#faf9ee","alloy":"#b1c1cc","dark":"#172e42","gold":"#f4b657","iron":"#506475"},
       "bayWalk": {"steel":"#50636a","cap":"#a16a41","stone":"#ddd4bd"},
