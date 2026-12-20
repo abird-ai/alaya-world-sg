@@ -64,12 +64,18 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.36 selects [Sands, Bay South and the Helix](districts/singapore/layout.json)
+including directed planting ways, the garden court and both pads. All
+68 starts and 71 more windows matched the previous mesh and movement
+and camera samples. Four GPU visits, three offline. City 1: 377,635
+bytes; 15,581 free. No new walking surface or publication.
+
 SDK dev.35 binds [Changi and Jewel](districts/singapore/airport.json),
 three downtown exteriors, ION’s upper volume, the Customs House arcade
 and five MRT portals. All 68 destinations and 65 extra windows matched
 previous meshes, contacts and camera samples. Overlapping T1 walls,
 pool approaches and both stations passed. No new walking level.
-Structure 3 leaves 16,787 bytes free in City 1. Keep previous layouts
+Structure 3 left 16,787 bytes free in City 1. Keep previous layouts
 with their matching compiler and shell.
 
 SDK dev.34 binds [Fort Canning, the Botanic Gardens, MacRitchie and

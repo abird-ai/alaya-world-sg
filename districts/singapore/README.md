@@ -72,6 +72,12 @@
   and Kallang together. Match shoreline marks, Shoppes and Riverside
   frames to SGC2. The bridge follows SGR1 except inside the hotel. Keep
   the roof landing, garden stairs and exterior door edges aligned.
+- `marina.sands.rows`: complete directed palms and garden ways from
+  [SGR1](../../streets/README.md) (ODbL). Timber reuses the first quay
+  run. Keep station order, planting setbacks and the open boulevard axis.
+  In `gardens`, review canopy and sign orientation, event court inlays
+  and the low planting belt. `helix.approach` sets the waterside rails,
+  paving width and both end pads; no extra paths or platforms.
 - `marina.quay`: keep the eight museum corners, timber bends and both
   piers in [street-pack order](../../streets/README.md) (ODbL). The first
   pier leaves timber vertex 8 directly. The other uses only the last
@@ -162,7 +168,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.35). Review the returned JSON; do not commit exports here.
+  (local SDK dev.36). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
