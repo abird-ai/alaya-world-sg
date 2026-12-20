@@ -3,6 +3,7 @@
   "frame": "sg-streets-v1",
   "estuary": {
     "walks": {"promontory":"sg-promontory","apex":"sg-toa-payoh-apex"},
+    "guides": {"promontory":"promontory","apex":"apex"},
     "labels": {"bridge":"helix-bridge","grove":"gardens-by-the-bay","garden":"botanic-gardens","hill":"fort-canning-park",
       "coast":"east-coast-park","dam":"macritchie-dam","lake":"macritchie-reservoir","fork":"zig-zag-bridge",
       "course":"golf-link","quay":"marina-bay"},

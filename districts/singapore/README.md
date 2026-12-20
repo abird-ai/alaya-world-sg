@@ -18,6 +18,8 @@
 - `scene: estuary`: [Estuary 1](layout.json) pairs local stop IDs and
   both reviewed walk destinations with window ranges, path widths, road
   finishes, cycling lanes, audience offsets and telescope limits.
+  `walks` selects court destinations; `guides` selects the local place
+  shown on the map and shared for each walk, not the area entrance.
   Keep the trail suffix decorative and never infer access from paint.
 - Use way IDs, not street names, for `groups.scenic` (waterfront walks),
   `promenade` (Marina cycleways) and `coastTrack` (East Coast cycleways).
@@ -146,7 +148,8 @@
 - `city.json` → `art.waterfront.survey`: keep the directed SGR1
   paths and all eight SGC2 room outlines. The nine spillways share one
   continuous station sequence. Keep both Tanjong Rhu portals outside
-  the footway. Do not widen access onto the water.
+  the footway. Preserve the Barrage (6 m) and Tanjong Rhu (4 m) deck
+  corrections for the selected pack. Do not widen access onto the water.
 - `survey.kallang`: check both stadiums, including the indoor hall’s
   3.1 m base and 47 m upper volume. The Riverside podium’s reversed
   rear edge locates the entrance, beds, sign and planting. Keep the
@@ -172,7 +175,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.37). Review the returned JSON; do not commit exports here.
+  (local SDK dev.38). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
