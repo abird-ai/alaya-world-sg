@@ -84,6 +84,10 @@ app matched the previous street records, including all 86 cycleways with
 route roles. Wander and Pause followed the selected paths offline at
 nine stops from Bedok Jetty to Jewel.
 
+SDK dev.17 selects search terms, gallery circulation, Merlion details and
+performance positions. All 68 starts matched the previous meshes and
+sampled walking checks. The lift served the roof, canal and bay in Solo.
+
 The original [Rain Court](districts/rain-court/court.json) exercise compiled
 with the standalone development CLI and MCP tools. The local app loaded an
 uncommitted replacement, walked 20 m across the seam and reached the seat.

@@ -1,5 +1,6 @@
 {
   "schema": 1,
+  "scene": "singapore",
   "layout": "layout.json",
   "id": "singapore",
   "region": "earth/sg",

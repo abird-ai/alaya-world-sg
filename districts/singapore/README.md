@@ -47,16 +47,23 @@
   and Kallang together. Match shoreline marks, Shoppes and Riverside
   frames to SGC2. The bridge follows SGR1 except inside the hotel. Keep
   the roof landing, garden stairs and exterior door edges aligned.
+- `marina.shoppes.gallery` supplies the spine, portals, hall connections,
+  crossing spans, escalators, lift and level names. Treat the interior as
+  an estimate. Check the landing on every level and the route to the roof.
+- `marina.riverfront.merlion` supplies the plinth, mirrored sculpture parts,
+  palette and jet. Local metres run along the jet, across the face, then up.
+  `marina.terrace.stages` places performers and their audience on the quay.
 - `marina.water`: illustrative launch, dragon boat and sailing circuits;
   not navigation lanes. Keep the crews between Merdeka and Sheares,
   the sails east of the Flyer channel and the launches inside the bay.
   Check the Sands and western skyline reflections from opposite banks.
   The basin bounds and MacRitchie `reservoir.view` line are sight
   controls, not shorelines or walkable limits.
-- [Places](places.json): 68 named entrances including the city. Keep the
+- [Places](places.json): 68 named entrances including the city. Put alternate
+  spellings and terminal abbreviations in `search`, old URLs in `aliases`. Keep the
   waterfront and estate walk sources in their own districts.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.16). Review the returned JSON; do not commit exports here.
+  (local SDK dev.17). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
