@@ -64,13 +64,21 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.35 binds [Changi and Jewel](districts/singapore/airport.json),
+three downtown exteriors, ION’s upper volume, the Customs House arcade
+and five MRT portals. All 68 destinations and 65 extra windows matched
+previous meshes, contacts and camera samples. Overlapping T1 walls,
+pool approaches and both stations passed. No new walking level.
+Structure 3 leaves 16,787 bytes free in City 1. Keep previous layouts
+with their matching compiler and shell.
+
 SDK dev.34 binds [Fort Canning, the Botanic Gardens, MacRitchie and
 Bukit](districts/singapore/inland.json). All 68 destinations and 63
 extra windows matched prior meshes, contacts and camera samples. The
 dam, Tree Tunnel, pavilion spur and fairway exclusions passed. Rejected
 1 cm changes to the lake or circuit and a wrong spur junction. Coast 2
 uses adjacent centimetre steps; the original positions are unchanged.
-Singapore has 10,592 bytes left in City 1.
+Singapore had 10,592 bytes left in City 1.
 
 SDK dev.33 binds [East Coast](districts/singapore/coast.json) from
 Parkland Green and Marine Cove through Lagoon Food Village to Bedok

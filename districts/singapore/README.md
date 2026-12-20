@@ -6,9 +6,9 @@
 - [City](city.json): street and bus selections, SVY21 grid, map labels,
   reviewed way groups and original curved hotel / roof design parameters.
 - [Layout](layout.json): ordered Marina, reservoir and coast paths, shore
-  furniture, flyovers, gardens, Helix and MRT exits,
-  Changi concourses and simulated bus timing (not a timetable).
-  The reservoir spur and Customs House arcade affect through paths.
+  furniture, flyovers, gardens, Helix, MRT exits and simulated bus timing
+  (not a timetable). The reservoir spur and Customs House arcade affect
+  through paths.
 - [Coast](coast.json): the layout names this adjacent survey explicitly.
   Keep the 638 mainland vertices from index 906, all 697 park vertices
   and the trimmed 271-point walk in pack order. Pair open shelters with
@@ -22,22 +22,28 @@
   Bedok Jetty follows four directed footways. Keep the approach joins
   at indices 3, 4 and 6, the last node at the centre of the head, and
   the short cycleway stub at its original end. No access via the stub.
-- `airport.aisle`: front and rear setbacks in the east and west halls.
-  The north and south lines continue to opposite sides of the Rain Vortex.
-  Check `marina.shoppes.bridge.groundFrom` at the garden steps so the
+- [Changi](airport.json): preserve all 11 directed SGC2 walls and source
+  heights. Keep both T1 cuts, one public floor and the closed gallery glass.
+  Hall widths are half spans. `aisle` selects setbacks and furniture pitch.
+  The north and south walks end on opposite sides of the Rain Vortex.
+  Review the 23 roof courses with the pool, stepped gardens and Skytrain
+  clearance. Aircraft, interiors and waterfall are illustrative, not
+  surveyed plans, live data or real-world directions.
+- Check `marina.shoppes.bridge.groundFrom` at the garden steps so the
   ground-floor walk never picks up the roof above it.
 - `coast.beach`: sand and granite spans on the original mainland ring.
   Check both axis marks, the lagoon gaps and the approach to Bedok
   Jetty. `coast.anchorage` places illustrative ships and sailing boats;
   keep the rows outside the jetty channel. No shipping or navigation data.
 - `downtown`: match Lau Pa Sat’s roof spokes and the Buddha Tooth Relic
-  Temple’s first edge to the selected SGC2 footprints. Keep the eight
-  spoke indices and positions together in ring order. These ODbL anchors
+  Temple’s first edge to the selected SGC2 outlines. Keep the eight
+  spoke indices in ring order. These ODbL anchors
   bind two Structure 1 models. Review the market ridge and finial against
   their camera clearance, and hall setbacks against the eaves.
-  ION’s screen follows
-  its podium, not its tower. Chinatown shutters are an interpretation
-  for low frontages, not a survey of shops.
+  Match the full ION podium and upper volume; the screen follows the
+  podium. Check both Customs House arcade ends and the five MRT exits
+  against their pavement. Raffles Place I uses the narrow side opening.
+  No stair access. Chinatown shutters interpret low frontages.
 - [Inland](inland.json): keep the six park and six water rings, 25
   building outlines and six ways in [pack order](../../streets/README.md)
   (ODbL). The reservoir circuit and both banks use original SGR1 positions
@@ -156,7 +162,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.34). Review the returned JSON; do not commit exports here.
+  (local SDK dev.35). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
