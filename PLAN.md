@@ -75,6 +75,10 @@ SDK dev.14. All 13,000 sampled boat centres stayed inside the mapped
 reservoir. Both shores and MacRitchie reopened offline in the local app.
 The scenic paths do not establish real navigation or access.
 
+SDK dev.15 adds 33 East Coast beach sections, the anchorage and downtown
+footprints. The local app matched the previous meshes and clearance in
+39 windows. Bedok Jetty, downtown, Chinatown and Orchard reopened offline.
+
 The original [Rain Court](districts/rain-court/court.json) exercise compiled
 with the standalone development CLI and MCP tools. The local app loaded an
 uncommitted replacement, walked 20 m across the seam and reached the seat.

@@ -9,6 +9,14 @@
   playground, dog lawn and shade, and sizes Bedok Jetty. Review Parkland
   Green and Lagoon Food Village edges, roof spans and signs together.
   The reservoir spur and Customs House arcade affect through paths.
+- `coast.beach`: sand and granite spans on the original mainland ring.
+  Check both axis marks, the lagoon gaps and the approach to Bedok
+  Jetty. `coast.anchorage` places illustrative ships and sailing boats;
+  keep the rows outside the jetty channel. No shipping or navigation data.
+- `downtown`: match Lau Pa Sat’s roof spokes and the Buddha Tooth Relic
+  Temple’s first edge to the selected footprints. ION’s screen follows
+  its podium, not its tower. Chinatown shutters are an interpretation
+  for low frontages, not a survey of shops.
 - `hill`: estimated Fort Canning terraces above the surrounding streets,
   not a surveyed elevation model. Keep the Tree Tunnel on a level bench,
   the reservoir summit enclosed and the two greens clear of planting.
@@ -39,7 +47,7 @@
 - [Places](places.json): 68 named entrances including the city. Keep the
   waterfront and estate walk sources in their own districts.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.14). Review the returned JSON; do not commit exports here.
+  (local SDK dev.15). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
