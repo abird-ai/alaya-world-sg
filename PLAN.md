@@ -47,7 +47,11 @@ physical qualification.
   from the same projected outlines in the local reader.
 - [ ] Validate with the public preview and the application reader.
 - [ ] Qualify device budgets, offline recovery, missing data and safe transitions.
-- [ ] Complete an isolated PR preview and trusted content publication.
+- [x] Prepare the opt-in metadata-only Promontory PR and merge request.
+  Workflow lint and local rehearsal with real source and simulated GitHub
+  metadata passed. No hosted job or publication enabled.
+- [ ] Qualify branch protections, hosted PR review, merge admission and
+  independent trusted publication.
 - [ ] Qualify shared physical presence before shared public activation.
 - [ ] Separately approve automatic arrivals and their catchments, if appropriate.
 

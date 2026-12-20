@@ -25,7 +25,7 @@ fictional exercise for testing the authoring tools.
 
 ## Development
 
-With the local development tool `@alaya/world` 0.1.0-dev.4 and Bun 1.4.5,
+With the local development tool `@alaya/world` 0.1.0-dev.38 and Bun 1.4.5,
 set `tool` to the trusted standalone `alaya-world.js` and `region` to this
 checkout's absolute path. No package has been published.
 
@@ -43,7 +43,8 @@ rebuild. The returned `exports/<root>.court` is an application preview
 input; keep it out of Git. Readers 2 (waterfront) and 3 (residential)
 use pinned local OSM layers, not live queries. Rain Court uses reader 1. Optional browser
 control requires a matching local Solo app and explicit approval in the
-preview tab. No automatic upload.
+preview tab. No automatic upload. See [Promontory review](CONTRIBUTING.md#promontory-review)
+for the separate, opt-in PR workflow.
 See the [layout and tool contract](https://github.com/abird-ai/alaya-world/blob/main/docs/COURTS.md)
 in the central tools source.
 

@@ -1,0 +1,38 @@
+name: Request Promontory review
+
+# Metadata only. Never check out a contributor's tree or run a regional script.
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review, closed]
+    paths:
+      - region.json
+      - districts/promontory/court.json
+      - districts/promontory/osm.geojson
+      - LICENSE
+
+permissions: {}
+
+jobs:
+  request:
+    if: >-
+      github.repository == 'abird-ai/alaya-world-sg' &&
+      github.ref == 'refs/heads/main' && github.ref_protected &&
+      vars.PROMONTORY_REQUESTS == 'enabled' &&
+      !github.event.pull_request.draft &&
+      (github.event.action != 'closed' || github.event.pull_request.merged)
+    environment: promontory-request
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Notify the trusted builder on its main branch
+        env:
+          GH_TOKEN: ${{ secrets.PROMONTORY_DISPATCH }}
+          PR: ${{ github.event.number }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          MERGED_SHA: ${{ github.event.pull_request.merged && github.event.pull_request.merge_commit_sha || '' }}
+        run: |
+          [[ $PR =~ ^[1-9][0-9]{0,8}$ && $HEAD_SHA =~ ^[0-9a-f]{40}$ ]]
+          [[ -z $MERGED_SHA || $MERGED_SHA =~ ^[0-9a-f]{40}$ ]]
+          gh workflow run promontory.yml --repo abird-ai/alaya --ref main \
+            -f "pr=$PR" -f "head=$HEAD_SHA" -f "merged=$MERGED_SHA"
