@@ -1,6 +1,25 @@
 {
   "schema": 1,
   "frame": "sg-streets-v1",
+  "estuary": {
+    "walks": {"promontory":"sg-promontory","apex":"sg-toa-payoh-apex"},
+    "labels": {"bridge":"helix-bridge","grove":"gardens-by-the-bay","garden":"botanic-gardens","hill":"fort-canning-park",
+      "coast":"east-coast-park","dam":"macritchie-dam","lake":"macritchie-reservoir","fork":"zig-zag-bridge",
+      "course":"golf-link","quay":"marina-bay"},
+    "windows": {"waterfront":3000,"court":600,"coast":410,"channel":1250,"grove":1350,"skyline":1300,"fixtures":240},
+    "roads": {
+      "promenade":2.12,"narrow":1.5,"walk":2,
+      "paint":{"track":"#9c5749","trail":"#b77d4f","green":"#b87257","brick":"#b66b49","timber":"#996748"},
+      "dashes":{"pitch":4,"length":1.7},"joints":3,"roots":0.74,"planks":0.2,
+      "woodPosts":1.55,"steelPosts":1.85,"opening":1.44,"trailSuffix":"Trail"
+    },
+    "activity": {
+      "pace":{"cycle":5.5,"shared":2.75,"raised":2.2},
+      "riders":{"loop":0.82,"track":0.6,"lanes":[{"step":93,"speed":4.3},{"step":112,"speed":5.1}]},
+      "audience":[[0,0],[-1.94,1.77],[1.61,2.12],[-0.82,2.91],[0.72,3.04]],
+      "scope":{"reach":0.4,"height":1.59,"pan":[-125,65],"tilt":[-16,62],"zoom":24}
+    }
+  },
   "ways": {
     "skyway": 687915906,
     "orchid": 528905428,

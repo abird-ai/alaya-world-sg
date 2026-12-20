@@ -15,6 +15,10 @@
   their original rings; reserve the dog lawn and Marine Cove slides.
   Review Parkland Green and Lagoon Food Village outlines, serving edges,
   signs and roof spans together. Menu lettering is illustrative.
+- `scene: estuary`: [Estuary 1](layout.json) pairs local stop IDs and
+  both reviewed walk destinations with window ranges, path widths, road
+  finishes, cycling lanes, audience offsets and telescope limits.
+  Keep the trail suffix decorative and never infer access from paint.
 - Use way IDs, not street names, for `groups.scenic` (waterfront walks),
   `promenade` (Marina cycleways) and `coastTrack` (East Coast cycleways).
   A way can also carry a separate deck role. `trails.coast.ends` starts
@@ -168,7 +172,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.36). Review the returned JSON; do not commit exports here.
+  (local SDK dev.37). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

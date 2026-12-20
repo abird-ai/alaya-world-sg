@@ -64,6 +64,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.37 selects Estuary 1 windows, path widths and finishes,
+local labels, walk destinations, riders, stages and telescope limits.
+All 68 starts and 102 other windows matched the previous mesh, flows,
+routes and 38,250 movement and camera samples. City 1: 378,686 bytes;
+14,530 free. No new access or publication.
+
 SDK dev.36 selects [Sands, Bay South and the Helix](districts/singapore/layout.json)
 including directed planting ways, the garden court and both pads. All
 68 starts and 71 more windows matched the previous mesh and movement

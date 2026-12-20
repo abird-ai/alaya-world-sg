@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "visit": {"range":1900,"panorama":"basin","trails":"promenade","waters":"basin","coast":"east-coast-park","crossing":"helix-bridge","arrivalCaption":"red-dot-design-museum","promenade":{"guide":"promontory","circuit":"marina-loop"},"levels":"the-shoppes"},
-  "scene": "singapore",
+  "scene": "estuary",
   "layout": "layout.json",
   "id": "singapore",
   "region": "earth/sg",
