@@ -64,6 +64,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.25 binds the four Bayfront runs to Ribbon 1. All 68 directory
+views and 11 crossing probes matched earlier meshes, fixtures and sampled
+movement and camera results locally. No new walkable level or publication.
+
 SDK dev.24 binds the Helix spine and four lookout branches to Sweep 1.
 The two landings, four platforms, six range probes and all 68 directory
 views matched prior mesh, fixture, walking and camera checks locally.

@@ -77,8 +77,14 @@
   The raised grade uses z; rail limits and winding frames follow the
   path. Check headroom, platform insets and camera openings at both
   landings and all four lookouts.
+- Bayfront: the two carriageways, cycleway and footway follow nine
+  directed SGR1 links. Keep the northbound ways in decreasing z order.
+  The southbound three-lane segment widens into the four-lane segment
+  over 45 m. Match widths and lane counts to the selected pack; grade
+  limits, shoulders, supports and finishes are design choices. Check
+  the waterfront paths below, not just the top of the bridge.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.24). Review the returned JSON; do not commit exports here.
+  (local SDK dev.25). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
