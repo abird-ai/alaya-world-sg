@@ -1,5 +1,8 @@
 # Singapore city selection
 
+- `city.json → art.palettes`: 32 named groups, including the promenade,
+  terminals, gardens, stalls and Shoppes. Edit `#RRGGBB` values in place;
+  keep swatch order and lengths. Model construction stays in the client.
 - [City](city.json): street and bus selections, SVY21 grid, map labels,
   reviewed way groups and original curved hotel / roof design parameters.
 - [Layout](layout.json): ordered Marina, reservoir and coast paths, shore
@@ -63,7 +66,7 @@
   spellings and terminal abbreviations in `search`, old URLs in `aliases`. Keep the
   waterfront and estate walk sources in their own districts.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.17). Review the returned JSON; do not commit exports here.
+  (local SDK dev.19). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

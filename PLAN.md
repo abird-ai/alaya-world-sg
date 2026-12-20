@@ -64,6 +64,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.19 compiled 162 colors in 32 site palettes into a standalone City 1
+body. The local client matched the previous meshes, including colors,
+at all 68 directory entries. No public selection changed.
+
 The [source review](districts/GEOGRAPHY.md) covers 15 features at the bay and
 four residential outlines. Checked all 297 distinct nodes against the pinned
 extract, polygon validity, the projected loop against the full reservoir
