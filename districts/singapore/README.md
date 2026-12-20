@@ -54,6 +54,17 @@
   and Kallang together. Match shoreline marks, Shoppes and Riverside
   frames to SGC2. The bridge follows SGR1 except inside the hotel. Keep
   the roof landing, garden stairs and exterior door edges aligned.
+- `marina.quay`: keep the eight museum corners, timber bends and both
+  piers in [street-pack order](../../streets/README.md) (ODbL). The first
+  pier leaves timber vertex 8 directly. The other uses only the last
+  stair link from vertex 14, not the approach through the plaza.
+- `city.json` → `art.waterfront.survey.basin`: 448 directed SGC2 points.
+  The Promontory walk follows indices 8 to 0 in reverse. Preserve the
+  finer walk coordinates. Merlion Park uses 389–397; leave the jet clear.
+- `shore.styles`: shelter roof, seat offset, tree rows and bloom colours
+  for eight paths. `terrace.section`: positive offsets face the water.
+  Keep the four telescope approaches and seven bench stops clear of the
+  steps. Canopies, stalls, furniture and planting are illustrative.
 - `marina.shoppes`: preserve all 65 shell, 11 podium, 76 Rain Oculus and
   six atrium vertices in [SGC2 order](../../streets/README.md) (ODbL).
   The reversed Event Plaza edge fixes the station and inland axes.
@@ -133,7 +144,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.31). Review the returned JSON; do not commit exports here.
+  (local SDK dev.32). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing

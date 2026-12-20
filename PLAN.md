@@ -64,6 +64,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.32 binds the 448-point reservoir, both timber piers, museum,
+Merlion Park, Olympic Walk and outer banks. All 68 destinations and 42
+extra windows matched prior meshes, contacts and camera samples. The
+missing last stair link and 1 cm changes to the boardwalk or shoreline
+failed binding. Keep the model separate from public water access.
+
 SDK dev.31 selects The Shoppes, six entrances, four levels and
 Garden Bay Bridge together. All 68 destinations and 34 extra windows
 matched prior meshes, fixtures, movement and camera samples. A reversed
