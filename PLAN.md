@@ -64,6 +64,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+SDK dev.26 compiles the Parkway and Ophir profiles and Merdeka crossing.
+All 68 directory views and 14 extra windows matched earlier mesh, fixture,
+movement and camera checks locally. The distant ECP and lower slip remain
+separate. No new access or publication.
+
 SDK dev.25 binds the four Bayfront runs to Ribbon 1. All 68 directory
 views and 11 crossing probes matched earlier meshes, fixtures and sampled
 movement and camera results locally. No new walkable level or publication.

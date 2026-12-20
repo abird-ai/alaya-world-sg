@@ -83,8 +83,14 @@
   over 45 m. Match widths and lane counts to the selected pack; grade
   limits, shoulders, supports and finishes are design choices. Check
   the waterfront paths below, not just the top of the bridge.
+- Parkway: 51 ways and 188 links from the [street selection](../../streets/README.md).
+  Keep the SGR1 node order, class, flags, grade, lane count and half-width.
+  Use `route` for the authored height profile, not the map layer. The ECP
+  bend stays above the Ophir slips. Channel supports use z stations; basin
+  and Merdeka supports use x. Keep shore walks clear and check both decks
+  from across the water, not just from the nearest approach.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.25). Review the returned JSON; do not commit exports here.
+  (local SDK dev.26). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
