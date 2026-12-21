@@ -68,6 +68,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.48: [Merlion Park](districts/singapore/marina-bay.json).
+The carving, jet and lookout now use local measurements. The river
+part fits 56,028 bytes. All 17 views matched including the pier.
+
 World dev.47: [crown and Skyway](districts/singapore/waterfront.json),
 [court and plaza](districts/singapore/marina-bay.json). All 17 checked
 views matched; the Gardens part is 39,491 bytes.

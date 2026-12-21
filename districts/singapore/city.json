@@ -5,7 +5,7 @@
     "east-coast": ["layout.coast"],
     "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park", "art.palettes.gardens"],
     "marina-bay": ["art.skypark", "layout.marina.fronts.quay", "layout.marina.fronts.shore", "layout.marina.helix", "layout.marina.promontory", "layout.marina.quay", "layout.marina.sands", "layout.marina.shoppes", "layout.marina.terrace"],
-    "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront"]
+    "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront", "art.palettes.riverfront"]
   },
   "visit": {
     "range": 1900,
@@ -280,7 +280,7 @@
       "marinaShores": {"ivory":"#f6efdb","teak":"#b97844","iron":"#345357","jade":"#39847e","clay":"#b54b34"},
       "olympicWalk": {"pearl":"#f3f1e2","steel":"#365057","lagoon":"#208b8a","timber":"#be8051"},
       "promontory": {"pearl":"#e8e7dd","steel":"#506273","silver":"#bac8cb"},
-      "riverfront": {"limestone":"#e2dacc","granite":"#9c9282","cream":"#fff5da","slate":"#4e6466"},
+      "riverfront": {"limestone":"#e2dacc","granite":"#9c9282","cream":"#fff5da","slate":"#4e6466","sand":"#d5c5a8","grass":"#657636"},
       "shoppesCanal": {"tints":["#45e8fb","#c59aff","#ffc064"],"brass":"#d6a357","walnut":"#673821"},
       "shoppesEntrances": {"pearl":"#f7f0df","stone":"#ddd2bb","brass":"#bc945b","steel":"#253c41","light":"#ffe1a1","base":["#1a3338","#27505b","#5d8182","#335760","#1e444b","#426369"]},
       "shoppesGallery": {"ivory":"#fffaed","pearl":"#ede9de","champagne":"#e3bd86","brass":"#b48048","walnut":"#673e31","bronze":"#574537","ink":"#28353a","glass":"#c4e4e6","light":"#ffe3ac"},
