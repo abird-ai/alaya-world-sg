@@ -68,6 +68,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.40: five [local models](districts/singapore/details.json) and
+composable terminal features. All eight airport views matched prior meshes
+and contacts. Added trim in an isolated source copy: different train mesh,
+same contacts and camera bounds. Jewel opened online and offline in portable
+Solo. Local preparation and rollback passed. No publication.
+
 World dev.39 assembles the local guide captures, packs and both walks.
 [Jewel](districts/singapore/jewel.json) owns the glass roof, fountain,
 galleries, planting and people mover. Eight Changi window comparisons

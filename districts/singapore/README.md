@@ -192,15 +192,34 @@
 
 The airport frame and public aisles stay in [airport.json](airport.json).
 Edit concentric roof courses, pane cadence and frit, concourse, landings,
-balconies, skywalk, planted terraces, water curtain, guideways and train
+balconies, planted terraces, water curtain, guideways and train placement
 in [Jewel](jewel.json). Heights and radii are metres. The roof switches
 detail independently of the floor, bank and pot collision rings.
 The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
 
+## Edit a mounted model
+
+[Local details](details.json) contains our original Skytrain car, crystal
+link, departure seats, copper drops and blossoms. Change the car once for
+all three positions. For example, change the depth of a stripe rim from
+0.26 to 0.32 m. The guideway and the camera box do not move. The terminal
+ceiling, wall and pendant arrays are composed in [airport.json](airport.json);
+the apron remains closed.
+
+Use World dev.40 and the matching portable Solo host:
+
+    alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
+    bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
+
+Follow the printed loopback link. For model-only edits keep the model key,
+place, bounds, slots, budget and placement unchanged. Review the envelope
+and sight lines in both directions before proposing an edit. New placements
+and physical changes need a new selection.
+
 ## Assemble a local city
 
-Run the trusted World dev.39 CLI from outside the proposed checkout:
+Run the trusted World dev.40 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

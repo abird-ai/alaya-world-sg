@@ -211,6 +211,7 @@
     }
   ],
   "art": {
+    "details": "details.json",
     "waterfront": "waterfront.json",
     "palettes": {
       "apron": {"enamel":"#faf9ee","alloy":"#b1c1cc","dark":"#172e42","gold":"#f4b657","iron":"#506475"},

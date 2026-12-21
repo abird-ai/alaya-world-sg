@@ -134,7 +134,13 @@
           ]
         }
       ],
-      "feature": "gallery"
+      "ceiling": {"drop":0.6,"wave":0,"frequency":0,"beam":"steel","reflectors":false},
+      "window": true,
+      "pendants": {
+        "model":"copper-drop", "mirrored":true, "x":4, "y":8, "z":52, "wire":0.013,
+        "columns":17, "rows":10, "dx":0.61, "dz":0.82,
+        "sway":[0,0], "wave":[2,0.36,0.5], "crest":[1.4,0.45], "colors":["#e9a469"]
+      }
     },
     {
       "id": 2,
@@ -183,7 +189,9 @@
           ]
         }
       ],
-      "feature": "cascade"
+      "ceiling": {"drop":1,"wave":1,"frequency":0.125,"beam":"wood","reflectors":false},
+      "window": false,
+      "cascade": {"half":24,"pitch":0.55,"gap":16,"reach":2,"wave":1.1,"frequency":0.12,"low":0.1,"high":14}
     },
     {
       "id": 3,
@@ -224,7 +232,9 @@
           ]
         }
       ],
-      "feature": "foliage"
+      "ceiling": {"drop":0.6,"wave":0,"frequency":0,"beam":"steel","reflectors":true},
+      "window": false,
+      "curtain": {"jets":[-31,-8,8,31],"pitch":1.8,"width":0.72,"top":17,"wave":2,"frequency":0.47,"paint":"#eafd99"}
     },
     {
       "id": 4,
@@ -258,7 +268,13 @@
           ]
         }
       ],
-      "feature": "flowers"
+      "ceiling": {"drop":1,"wave":0.87,"frequency":0.32,"beam":"steel","reflectors":false},
+      "window": false,
+      "pendants": {
+        "model":"blossom", "mirrored":false, "x":0, "y":9, "z":20, "wire":0.018,
+        "columns":1, "rows":46, "dx":0, "dz":0.73,
+        "sway":[11,2.4], "wave":[0,0,0], "crest":[2.5,0.49], "colors":["#ddbc6e","#de9370"]
+      }
     }
   ],
   "tower": {
@@ -358,7 +374,7 @@
       "outline": [[17354.07,20.75],[17363.1,27.05],[17369.22,16.08],[17362.5,11.2],[17360.56,13.2]]
     }
   ],
-  "aisle": {"front":6,"rear":12,"opening":8,"rows":24,"columns":33},
+  "aisle": {"bench":"departure-seats","front":6,"rear":12,"opening":8,"rows":24,"columns":33},
   "south": [[-58,100],[-12,93],[-6,91],[-2,87],[-1,82],[-1,32]],
   "north": [[-1,-259],[-1,-6]],
   "extent": {"west":-620,"east":620,"north":-705,"south":2830},
