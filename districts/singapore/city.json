@@ -3,9 +3,14 @@
   "areas": {
     "changi": ["layout.airport"],
     "east-coast": ["layout.coast"],
-    "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park", "art.palettes.gardens"],
-    "marina-bay": ["art.skypark", "layout.marina.fronts.quay", "layout.marina.fronts.shore", "layout.marina.helix", "layout.marina.promontory", "layout.marina.quay", "layout.marina.sands", "layout.marina.shoppes", "layout.marina.terrace",
-      "art.palettes.designMuseum", "art.palettes.olympicWalk", "art.palettes.iceCream", "art.details.van-mirror", "art.details.van-door", "art.details.van-hatch"],
+    "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park",
+      "art.palettes.gardens"],
+    "marina-bay": ["art.skypark", "layout.marina.fronts.quay", "layout.marina.fronts.shore",
+      "layout.marina.helix", "layout.marina.promontory", "layout.marina.quay", "layout.marina.sands",
+      "layout.marina.shoppes", "layout.marina.terrace", "art.palettes.designMuseum",
+      "art.palettes.olympicWalk", "art.palettes.iceCream", "art.details.van-mirror", "art.details.van-door",
+      "art.details.van-hatch", "art.drawings.boardwalk", "art.drawings.seawall", "art.palettes.boardwalk",
+      "art.palettes.seawall"],
     "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront", "art.palettes.riverfront"]
   },
   "visit": {
@@ -219,6 +224,7 @@
     }
   ],
   "art": {
+    "drawings": "drawings.json",
     "lettering": {
       "hotel": ["THE FULLERTON HOTEL"],
       "gate": ["Singapore Botanic Gardens", "Tanglin Gate"],
@@ -244,6 +250,19 @@
     "details": "details.json",
     "waterfront": "waterfront.json",
     "palettes": {
+      "seawall": {
+        "buoy":"#ff581e","paving":"#b1afa5","fringe":"#939d58","turf":"#80a452","finial":"#e8b553",
+        "retaining":"#565b5c","stone":"#9f9c8c","timber":"#9b765b","drain":"#596664","seam":"#654b3c",
+        "tread":"#8e9892","riser":"#46595c","lamp":"#ffe5a5","marker":"#ffd38a","grass":"#5a6940",
+        "mulch":"#6e573c","root":"#64513e","lime":"#94b343","leaf":"#73a647","gold":"#ff973b",
+        "pink":"#e83c6d","rim":"#c6bda2","soil":"#526932","sprout":"#99c144","shade":"#59893e",
+        "rose":"#ff6168","orange":"#ffb343"
+      },
+      "boardwalk": {
+        "apron":"#c8bba6","edge":"#74675c","marker":"#ffce85","timber":"#c99059","paving":"#b4b0a4",
+        "slab":"#bdb5a0","tile":"#d6cdb8","planks":"#ffffff","border":"#73503c","beam":"#605040",
+        "lamp":"#ffce86"
+      },
       "apron": {"enamel":"#faf9ee","alloy":"#b1c1cc","dark":"#172e42","gold":"#f4b657","iron":"#506475"},
       "bayWalk": {"steel":"#50636a","cap":"#a16a41","stone":"#ddd4bd"},
       "botanic": {"white":"#fffcef","stone":"#d5c6a6","lead":"#484749","timber":"#493a2e","bronze":"#a77e41"},

@@ -1,0 +1,18 @@
+{
+  "boardwalk": {
+    "rail": {"low":0.06,"post":1.12,"radius":0.055,"levels":[0.27,0.46,0.65,0.84],"wire":0.022,"height":1.13,"depth":0.095,"width":0.075},
+    "reflector": {"every":3,"width":0.085,"low":0.85,"high":1.02},
+    "apron": {"south":-0.022,"east":-0.019,"step":0.1,"wall":0.78,"curb":0.19},
+    "tiles": {"min":25,"range":250,"buoy":17,"start":1,"pitch":3,"length":2.92,"width":0.85,"lightEvery":4,"light":0.9,"edge":[0.96,1.14]},
+    "timber": {"border":0.13,"inner":0.07,"depth":0.46,"range":175,"light":0.52,"first":1,"post":[-0.9,-0.15,0.16]},
+    "buoy": {"height":0.73,"radius":0.39,"hole":0.255,"outer":0.145,"inner":0.047,"segments":24,"repeat":6,"stripe":2}
+  },
+  "seawall": {
+    "lawn": {"range":1450,"edge":0.013,"paving":-0.015,"fringe":-0.009,"level":-0.007},
+    "board": {"range":196,"post":0.079,"left":-1.24,"right":0.68,"depth":0.085,"face":0.095,"base":2.28,"top":2.83,"inset":0.03},
+    "wall": {"range":285,"depth":1.65,"height":0.02,"lines":[-0.2,-0.56,-1.52,-1.61],"joint":1.32,"width":0.026,"steps":3,"first":0.22,"tread":0.13,"rise":0.19,"lip":0.22},
+    "mast": {"foot":0.124,"top":0.064,"offset":0.07,"span":0.62,"reach":-1.24,"shade":[-0.74,-1.58],"width":[0.14,0.105],"brace":0.05,"stay":0.016,"buoy":3,"marker":0.35},
+    "trees": {"range":390,"detail":192,"patch":96,"flowers":112,"scale":[1.05,1.3,1.18],"mulch":1.21,"roots":6},
+    "bed": {"cap":[4.3,1.6],"lip":[3.97,1.28],"soil":[3.48,0.81],"half":4,"pitch":0.81,"border":0.9,"offset":1.05}
+  }
+}

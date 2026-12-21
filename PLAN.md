@@ -68,6 +68,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.51: [Boardwalk and seawall](districts/singapore/drawings.json)
+profiles and finishes. Marina Bay, Promontory, boardwalk and Bedok Jetty
+geometry and contacts matched the previous selection.
+
 World dev.50: [Red Dot](districts/singapore/marina-bay.json) façade, entrance,
 solar roof and café. City review input 546,451 bytes; shared root 231,023
 and Marina Bay 182,989. Full geometry and contacts matched at 19 views.
