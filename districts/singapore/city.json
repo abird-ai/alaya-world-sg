@@ -21,7 +21,8 @@
       "art.palettes.forecourt", "art.drawings.approach", "art.palettes.approach", "art.drawings.mallFront",
       "art.palettes.mallFront", "art.drawings.balcony", "art.palettes.balcony", "art.drawings.canalDetails",
       "art.palettes.canalDetails", "art.drawings.lobby", "art.palettes.lobby", "art.drawings.rainOculus",
-      "art.palettes.rainOculus", "art.drawings.escalator", "art.palettes.escalator"],
+      "art.palettes.rainOculus", "art.drawings.escalator", "art.palettes.escalator", "art.drawings.promontoryWalk",
+      "art.palettes.promontoryWalk"],
     "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront", "art.palettes.riverfront"],
     "kallang": ["layout.marina.shore", "art.palettes.marinaShores", "art.palettes.kallang",
       "art.drawings.shoreDetails", "art.palettes.shoreDetails"],
@@ -36,7 +37,8 @@
       "art.palettes.symphony"],
     "fort-canning": ["layout.fort", "layout.hill", "layout.inland.hill", "art.palettes.canning",
       "art.palettes.canningStair", "art.palettes.canningTerrain", "art.drawings.tunnel",
-      "art.palettes.tunnel", "art.drawings.summit", "art.palettes.summit"]
+      "art.palettes.tunnel", "art.drawings.summit", "art.palettes.summit"],
+    "toa-payoh": ["art.drawings.estate", "art.palettes.estate"]
   },
   "visit": {
     "range": 1900,
@@ -275,6 +277,18 @@
     "details": "details.json",
     "waterfront": "waterfront.json",
     "palettes": {
+      "estate": {
+        "roof":"#aaa79d","glow":"#ead1a1","garden":"#92ab67","shadow":"#728f59","edge":"#d3c6ac",
+        "tile":"#e7c796","inlay":"#ba8262","path":"#b48665","paver":"#e6ceb0","mulch":"#6d8a4c",
+        "bed":"#b89978","rim":"#ffe3ba","leaf":"#678647","green":"#87a94b","peach":"#f7b284",
+        "bloom":"#df7765"
+      },
+      "promontoryWalk": {
+        "trim":"#69757a","edge":"#d9d6c5","tile":"#c5bfaf","joint":"#807f79","seam":"#94958f",
+        "bin":"#3e5553","lid":"#243c40","band":"#daa655","frame":"#34433e","teak":"#b66b3f",
+        "cedar":"#c27e4d","back":"#aa5934","curb":"#ab9d90","grip":"#c2bfb1","rail":"#637574",
+        "post":"#394b50","cap":"#dbaf6b","border":"#b8a994","bed":"#8f826c","soil":"#668144"
+      },
       "summit": {
         "hedge":"#50642d","fence":"#394c38","wire":"#344736","leaf":"#75563b","stem":"#54812f",
         "red":"#eb481e","gold":"#ffa527","gate":"#bca87c","moulding":"#b9a27a","buttress":"#e0cb9e",

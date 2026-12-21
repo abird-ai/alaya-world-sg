@@ -68,6 +68,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.56: Promontory strip, rails and furniture plus Apex façade and
+garden finishes. Separate Toa Payoh area. Original court roots unchanged.
+
 World dev.54: [Inland drawings](districts/singapore/drawings.json) paired with
 the MacRitchie, Botanic Gardens and Fort Canning layouts in separate areas.
 
