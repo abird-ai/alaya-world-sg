@@ -25,7 +25,7 @@ fictional exercise for testing the authoring tools.
 
 ## Development
 
-With the local development tool `@alaya/world` 0.1.0-dev.53 and Bun 1.4.5,
+With the local development tool `@alaya/world` 0.1.0-dev.54 and Bun 1.4.5,
 set `tool` to the trusted standalone `alaya-world.js` and `region` to this
 checkout's absolute path. No package has been published.
 

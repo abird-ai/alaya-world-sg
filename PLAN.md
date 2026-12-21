@@ -68,6 +68,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.54: [Inland drawings](districts/singapore/drawings.json) paired with
+the MacRitchie, Botanic Gardens and Fort Canning layouts in separate areas.
+
 World dev.53: Airframe sections, terminal and Jewel fittings, vessels,
 park and market details, MRT exits, shophouses and shelter trim.
 
