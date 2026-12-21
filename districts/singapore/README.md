@@ -168,6 +168,8 @@
   shells. Keep the Sail heights, Flyer's long edge and Fullerton
   colonnade indices aligned. The crowns, lantern, glazed entries and
   shop details are interpretations, not new floors or entrances.
+  `shops.shopfront` sets the finish cycle, courses and column dimensions.
+  The arcade follows the selected edges; each post stays under the ledge.
   Review the Link Mall approach and camera under the retail awnings.
 - `art.skypark`: match the three tower outlines and 35-point SkyPark
   to the Promontory walk. Each `first` is the zero-based SGC2 index
@@ -175,6 +177,10 @@
   roof separate. The deck does not obstruct the paths between towers.
 - `art.waterfront.pavilions`: preserve the entry axes, six crown
   points, vault pairs and the Flower Dome and Cloud Forest arch cuts.
+  `doors` shares the vestibule frame across the sphere and crystal.
+  Set the plinth, raked glass, atrium courses and kiosk skirt in their
+  own sections. Kiosk posts stop at 240 m from the first survey point.
+  These changes need a matching selection, not just a paint preview.
   Review both sides of each conservatory from the water and at its sill.
 - `art.waterfront.grove`: keep the 23 SGC2 rings in 15 groups. The
   other three Supertrees sit inside the Golden Garden path loops.
@@ -216,7 +222,7 @@ Marina Barrage lights. Edit the shared drawing, not the placements in
 tip height from 46 to 46.4 m. Detail 2 supports textured drums and separate
 lids. Keep the version, bounds and surface budget fixed for preview.
 
-Use World dev.42 and the matching portable Solo host:
+Use World dev.43 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -228,7 +234,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.42 CLI from outside the proposed checkout:
+Run the trusted World dev.43 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

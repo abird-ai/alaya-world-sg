@@ -68,6 +68,13 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.43: the [river arcade and six shore fronts](districts/singapore/waterfront.json)
+use shared drawings. Fifteen views matched previous geometry and fixtures,
+including the 240 m post cutoff. A draft roof edit changed the mesh, not
+the surveyed contacts. A paint preview reopened offline and staging rolled
+back locally. City 1: 397,062 of 524,288 bytes. If it outgrows this limit,
+partition delivery by district, keeping one city and continuous routes.
+
 World dev.42: the [roof and crest drawings](districts/singapore/details.json)
 moved to Detail 2. All seven dormers and twenty lamps followed edits;
 the lantern reached 46.4 m in a local draft. Both visits reopened offline.
