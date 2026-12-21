@@ -68,6 +68,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.49: [Promontory](districts/singapore/marina-bay.json) canopies,
+rotors, planters and stall. Mirror, door and hatch use bounded
+[details](districts/singapore/details.json). The Marina Bay area is
+149,941 bytes. All 19 checked views matched.
+
 World dev.48: [Merlion Park](districts/singapore/marina-bay.json).
 The carving, jet and lookout now use local measurements. The river
 part fits 56,028 bytes. All 17 views matched including the pier.

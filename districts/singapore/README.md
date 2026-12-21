@@ -6,6 +6,10 @@ and each area within 512 KiB of compact UTF-8 including metadata. Split
 by neighborhood, never by array index. Review ownership changes as a new
 selection; preserve routes, frame and the single owner of each crossing.
 
+- [Promontory](marina-bay.json): `quay.plaza` owns the shade sails,
+  fans, planters and van. The serving side faces positive local Z.
+  Preview the [mirror, door and hatch](details.json) at `promontory`.
+  Check both doors, the seven tubs and the open space under each rotor.
 - [Riverfront](marina-bay.json): `merlion` uses local metres along
   the jet, across the face and up. Keep the plinth inside the opening;
   preview the mane, scales and spray both close up and across the bay.
@@ -222,7 +226,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local World dev.48). Review the returned JSON; do not commit exports here.
+  (local World dev.49). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
@@ -254,7 +258,7 @@ Marina Barrage lights. Edit the shared drawing, not the placements in
 tip height from 46 to 46.4 m. Detail 2 supports textured drums and separate
 lids. Keep the version, bounds and surface budget fixed for preview.
 
-Use World dev.48 and the matching portable Solo host:
+Use World dev.49 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -266,7 +270,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.48 CLI from outside the proposed checkout:
+Run the trusted World dev.49 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 
