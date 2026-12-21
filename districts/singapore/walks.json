@@ -1,0 +1,10 @@
+{
+  "districts": {
+    "promontory": "promontory",
+    "apex": "toa-payoh-apex"
+  },
+  "notices": {
+    "mapData": "© OpenStreetMap contributors · ODbL 1.0 · https://www.openstreetmap.org/copyright · https://opendatacommons.org/licenses/odbl/1-0/",
+    "scope": "The MIT notice applies to the original layout metadata and Monsoon family, not the OpenStreetMap database."
+  }
+}

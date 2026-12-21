@@ -181,3 +181,15 @@
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
   and design parameters describe the existing Ālaya experience; not
   surveyed dimensions, a grant for new art or a public arrival decision.
+
+## Assemble a local city
+
+Run the trusted World dev.39 CLI from outside the proposed checkout:
+
+    alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
+
+Use approved local packs named by role and guide captures under
+`places/<image-id>.jpg`. [City](city.json) pins the exact bytes. Captures
+are Ālaya Solo views using the credited map, not covered by the source
+licence. Do not commit the distribution, input binaries or captures here.
+[Walk sources](walks.json) select the two local districts and notices.

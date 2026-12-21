@@ -29,6 +29,28 @@
   },
   "traffic": "left",
   "speed": "km/h",
+  "images": {
+    "bedok-jetty": {"bytes": 38698, "sha256": "7a88e28a0e11c37ebc76c7997ff5a065485921c904c6b72ea369e2882b8c5907"},
+    "botanic-gardens": {"bytes": 107132, "sha256": "9b17ee7a445a929e929812ea93b49bdec4e2f13cc6643e3e4320e83f910430cc"},
+    "east-coast-dog-run": {"bytes": 38842, "sha256": "1fd40b524971b65b4717e27dc5d26c343a88beda73df7b461d9bd1d35d263303"},
+    "east-coast-park": {"bytes": 71054, "sha256": "69a3de657876d872ca74852f4e9e0157563ab216a029a218226aeccc0f69ee46"},
+    "eco-lake": {"bytes": 47683, "sha256": "f5061cce7fdf0436131d27c55b06bb983dbe5bf8d11d9edc04b89b41b237d1bd"},
+    "gardens-by-the-bay": {"bytes": 37370, "sha256": "4d8836e44c7d82b21cf5e808b863a12501275d72bdf6211ec59cab0dfe30dff9"},
+    "ginger-garden": {"bytes": 57805, "sha256": "91584909f329483c785fefb8076fceab10622cbf7bab60089a502525ae3bba91"},
+    "helix-bridge": {"bytes": 37665, "sha256": "f3146b34f4a156ff683dc912c95b6d41c9736040c8538d823f73fc7746546846"},
+    "learning-forest": {"bytes": 65307, "sha256": "65e95f969551940c1695d4af54ca70cfcf818f8d3d3a09f43cda321294652061"},
+    "macritchie-reservoir": {"bytes": 39883, "sha256": "7afa6bee0c0730c8b029cf66942c37c2c66dae3dbca2bb545d7b0511ad62250d"},
+    "marina-bay": {"bytes": 37764, "sha256": "03a9bec25b62701cedaaa8be6c93c903d520778e700129a6bbc053268b0f09d0"},
+    "marina-bay-boardwalk": {"bytes": 39425, "sha256": "fb5b89de2c768a180752b4b6f1dfa06f8e5f82a82640860b9f0a013e728eafa3"},
+    "marine-cove": {"bytes": 54660, "sha256": "c6bd7d68c87a63db9184bc38a01b187b555e4da475d7c305f8606ece2a98673c"},
+    "merlion-park": {"bytes": 107686, "sha256": "afce19fdbd588f41e316d5856e9ec4dc29342bbc85b06ad614e9f00b5440ff6e"},
+    "national-orchid-garden": {"bytes": 64140, "sha256": "c28e8b5c466a25429c5b6ff980a76b833dc949adcefada081c4a90265350dccc"},
+    "parkland-green": {"bytes": 53478, "sha256": "a74b3218618f0222927698e33a3df4982dcb22b3389ce5b34f9160e58bcf85e6"},
+    "rain-forest": {"bytes": 64443, "sha256": "419c6f6ce6d6588d2ea7118fc11332e090427726ac3d88af75feb14b99323995"},
+    "rain-vortex": {"bytes": 48609, "sha256": "eaf0ee3dff591a1f37df7748ae3e8f348f92e6512f850f33154b87308c3ec342"},
+    "swan-lake": {"bytes": 44339, "sha256": "5c05c32b5e285fa626c3044839ef577d180120683e9913ed8f6da1dff8f9f6d4"},
+    "symphony-lake": {"bytes": 39952, "sha256": "25e686847883db814f745617ad153a6f843c9d88ec2d68b9114c03bd2a559f31"}
+  },
   "packs": {
     "roads": {
       "bytes": 20734550,
