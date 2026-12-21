@@ -170,7 +170,11 @@
   shop details are interpretations, not new floors or entrances.
   `shops.shopfront` sets the finish cycle, courses and column dimensions.
   The arcade follows the selected edges; each post stays under the ledge.
-  Review the Link Mall approach and camera under the retail awnings.
+  `hotel.mouldings` follows the column mask. `flyer.frame` sets the
+  rim, braces and cabin section; keep four divisions per car.
+  Check the Link Mall approach outside the glass. Keep `podium.clearance`
+  around the awning projection and underside. Check `screen` against
+  the tower heights from both sides of the bay.
 - `art.skypark`: match the three tower outlines and 35-point SkyPark
   to the Promontory walk. Each `first` is the zero-based SGC2 index
   of the walk ring’s first vertex. Keep the 193 m bearing and 207 m
@@ -181,7 +185,11 @@
   Set the plinth, raked glass, atrium courses and kiosk skirt in their
   own sections. Kiosk posts stop at 240 m from the first survey point.
   These changes need a matching selection, not just a paint preview.
-  Review both sides of each conservatory from the water and at its sill.
+  `vault.roof` and [the gallery vault](shoppes.json) share a barrel
+  section. Only the gallery adds a skylight. `arching.frame` sets the
+  rib offsets and ties. Review both sides of each conservatory from the
+  water and at its sill. Judge bow and fan against the full arch, not
+  the outline’s vertex count.
 - `art.waterfront.grove`: keep the 23 SGC2 rings in 15 groups. The
   other three Supertrees sit inside the Golden Garden path loops.
   Match all three loops and the Skyway to SGR1 in travel order.
@@ -190,7 +198,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local SDK dev.38). Review the returned JSON; do not commit exports here.
+  (local World dev.44). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
@@ -222,7 +230,7 @@ Marina Barrage lights. Edit the shared drawing, not the placements in
 tip height from 46 to 46.4 m. Detail 2 supports textured drums and separate
 lids. Keep the version, bounds and surface budget fixed for preview.
 
-Use World dev.43 and the matching portable Solo host:
+Use World dev.44 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -234,7 +242,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.43 CLI from outside the proposed checkout:
+Run the trusted World dev.44 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

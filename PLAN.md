@@ -68,6 +68,13 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.44: all 31 [waterfront fronts](districts/singapore/waterfront.json)
+and the [gallery vault](districts/singapore/shoppes.json) use shared drawings.
+Three distances per front and six full visits matched previous geometry
+and fixtures. Edited conservatory and Link Mall paint reached Solo online
+and offline. A bow and fan edit changed geometry without moving contacts.
+City 1: 490,235 of 524,288 bytes. No district split needed.
+
 World dev.43: the [river arcade and six shore fronts](districts/singapore/waterfront.json)
 use shared drawings. Fifteen views matched previous geometry and fixtures,
 including the 240 m post cutoff. A draft roof edit changed the mesh, not
