@@ -68,6 +68,11 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.41: [facade lettering](districts/singapore/city.json) in the
+local source. City 1: 390,046 bytes; 3,170 free. All 58 original facade
+textures matched on the local GPU. A Jewel label edit changed only that
+tile and reopened offline. Local staging and rollback passed.
+
 World dev.40: five [local models](districts/singapore/details.json) and
 composable terminal features. All eight airport views matched prior meshes
 and contacts. Added trim in an isolated source copy: different train mesh,

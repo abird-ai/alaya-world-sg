@@ -211,6 +211,28 @@
     }
   ],
   "art": {
+    "lettering": {
+      "hotel": ["THE FULLERTON HOTEL"],
+      "gate": ["Singapore Botanic Gardens", "Tanglin Gate"],
+      "crest": ["FORT", "CANNING", "1859"],
+      "concourse": ["Terminal 1", "Terminal 2", "Terminal 3", "Terminal 4", "J E W E L", "C H A N G I", "Forest Valley"],
+      "departures": [
+        "Departures",
+        "00:30   Chennai    12",
+        "01:30   Tokyo      13",
+        "02:30   Dubai      14",
+        "03:30   Sydney     15",
+        "04:30   Penang     16",
+        "05:30   Paris      17",
+        "06:30   Jakarta    18",
+        "07:30   Perth      19",
+        "08:30   Bangkok    20",
+        "09:30   Taipei     21"
+      ],
+      "pairs": ["A", "T", "C", "G"],
+      "shops": ["O R R I S", "ATELIER", "K O P I", "Paper & Ink", "G A L L E R Y"],
+      "entry": ["THE SHOPPES"]
+    },
     "details": "details.json",
     "waterfront": "waterfront.json",
     "palettes": {

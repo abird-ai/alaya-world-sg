@@ -1,5 +1,8 @@
 # Singapore city selection
 
+- `city.json → art.lettering`: hotel, garden gate, fort, airport,
+  crossing panels, shops and entrance. The departures board is illustrative,
+  not a timetable. Keep line order and spacing. Preview at the affected site.
 - `city.json → art.palettes`: 32 named groups, including the promenade,
   terminals, gardens, stalls and Shoppes. Edit `#RRGGBB` values in place;
   keep swatch order and lengths.
@@ -207,7 +210,7 @@ all three positions. For example, change the depth of a stripe rim from
 ceiling, wall and pendant arrays are composed in [airport.json](airport.json);
 the apron remains closed.
 
-Use World dev.40 and the matching portable Solo host:
+Use World dev.41 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -219,7 +222,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.40 CLI from outside the proposed checkout:
+Run the trusted World dev.41 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 
