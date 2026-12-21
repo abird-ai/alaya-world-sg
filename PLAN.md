@@ -68,6 +68,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.42: the [roof and crest drawings](districts/singapore/details.json)
+moved to Detail 2. All seven dormers and twenty lamps followed edits;
+the lantern reached 46.4 m in a local draft. Both visits reopened offline.
+Unchanged contacts and cameras. Repeated gatehouse surveys remain separate.
+City 1: 372,540 bytes; 20,676 free. Local staging and rollback passed.
+
 World dev.41: [facade lettering](districts/singapore/city.json) in the
 local source. City 1: 390,046 bytes; 3,170 free. All 58 original facade
 textures matched on the local GPU. A Jewel label edit changed only that

@@ -461,6 +461,7 @@
   "bay": {
     "hotel": {
       "center":{"x":2197,"z":8144},"lamp":{"x":2228,"z":8146},"height":36.6,"detail":295,
+      "roofDetails":{"dormer":"roof-dormer","inset":3.5,"lantern":"roof-lantern"},
       "pitch":4.66,"columnFrom":10,"extra":[19,20,21,22],"dormers":[0,5,10,16,24,29,32],
       "signs":[4,15,26,33],"roof":4.75,"parapet":5.7,"tiles":"#b75b3d",
       "outline":[
@@ -573,7 +574,7 @@
     ]
   },
   "barrage": {
-    "half":3,"outer":5.2,"cheek":7.8,"start":1.5,"pitch":33.52,"bays":9,"pier":1.5,"light":4.15,
+    "half":3,"outer":5.2,"cheek":7.8,"start":1.5,"pitch":33.52,"bays":9,"pier":1.5,"light":4.15,"lamp":"crest-lamp",
     "room":4.6,"overhang":1.12,"deck":"#c2baa7"
   },
   "suspension": {

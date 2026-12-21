@@ -210,7 +210,13 @@ all three positions. For example, change the depth of a stripe rim from
 ceiling, wall and pendant arrays are composed in [airport.json](airport.json);
 the apron remains closed.
 
-Use World dev.41 and the matching portable Solo host:
+The same file owns the seven Fullerton dormers, roof lantern and twenty
+Marina Barrage lights. Edit the shared drawing, not the placements in
+[waterfront.json](waterfront.json). For example, change the lantern’s final
+tip height from 46 to 46.4 m. Detail 2 supports textured drums and separate
+lids. Keep the version, bounds and surface budget fixed for preview.
+
+Use World dev.42 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -222,7 +228,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.41 CLI from outside the proposed checkout:
+Run the trusted World dev.42 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

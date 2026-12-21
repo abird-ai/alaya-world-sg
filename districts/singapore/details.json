@@ -67,5 +67,43 @@
         {"kind":"radial", "count":5, "profile":[[0.1,0,0.034],[1,-0.51,0.34],[1.83,0,0.6222],[1,0.51,0.34]], "color":"accent"}
       ]
     }
+  },
+  "roof-dormer": {
+    "place": "fullerton",
+    "model": {
+      "schema": 2, "bounds": [-5,25,-5,5,32.5,5], "budget": 24, "slots": ["limestone","cream","granite"],
+      "parts": [
+        {"kind":"drum","a":[0,25.1,0],"b":[0,31.65,0],"radius":4.6,"top":4.6,"sides":4,"cap":false,"finish":"classic","color":"limestone"},
+        {"kind":"drum","a":[0,31.65,0],"b":[0,32.35,0],"radius":4.6,"top":4.6,"sides":4,"cap":false,"finish":"edge","color":"cream"},
+        {"kind":"disc","a":[0,32.35,0],"radius":4.6,"sides":4,"glow":false,"color":"granite"},
+        {"kind":"drum","a":[0,31.83,0],"b":[0,32.17,0],"radius":4.96,"top":4.96,"sides":4,"cap":false,"finish":"edge","color":"limestone"}
+      ]
+    }
+  },
+  "roof-lantern": {
+    "place": "fullerton",
+    "model": {
+      "schema": 2, "bounds": [-6.2,29,-6.2,6.2,46.5,6.2], "budget": 144, "slots": ["cream","limestone","slate"],
+      "parts": [
+        {"kind":"drum","a":[0,29,0],"b":[0,38.3,0],"radius":6.1,"top":6.1,"sides":24,"cap":false,"finish":"classic","rows":2,"color":"cream"},
+        {"kind":"drum","a":[0,38.3,0],"b":[0,39.15,0],"radius":6.1,"top":6.1,"sides":24,"cap":false,"finish":"edge","color":"limestone"},
+        {"kind":"disc","a":[0,39.15,0],"radius":6.1,"sides":24,"glow":false,"color":"cream"},
+        {"kind":"drum","a":[0,39.15,0],"b":[0,43.4,0],"radius":3.35,"top":3.35,"sides":16,"cap":false,"finish":"crystal","color":"slate"},
+        {"kind":"drum","a":[0,43.4,0],"b":[0,43.8,0],"radius":3.35,"top":3.35,"sides":16,"cap":false,"finish":"edge","color":"slate"},
+        {"kind":"drum","a":[0,43.8,0],"b":[0,46,0],"radius":3.35,"top":0.34,"sides":16,"cap":false,"color":"#3b5354"}
+      ]
+    }
+  },
+  "crest-lamp": {
+    "place": "marina-barrage",
+    "model": {
+      "schema": 2, "bounds": [-0.32,1.2,-0.32,0.32,3.8,0.32], "budget": 40, "slots": ["steel","teal","glow"],
+      "parts": [
+        {"kind":"drum","a":[0,1.2,0],"b":[0,3.45,0],"radius":0.27,"top":0.27,"sides":8,"cap":false,"finish":"edge","color":"steel"},
+        {"kind":"drum","a":[0,3.45,0],"b":[0,3.68,0],"radius":0.27,"top":0.27,"sides":8,"cap":false,"finish":"glow","color":"glow"},
+        {"kind":"disc","a":[0,3.45,0],"radius":0.27,"sides":8,"glow":true,"color":"glow"},
+        {"kind":"disc","a":[0,3.68,0],"radius":0.27,"sides":8,"glow":false,"color":"teal"}
+      ]
+    }
   }
 }
