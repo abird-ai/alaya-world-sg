@@ -9,6 +9,11 @@
   furniture, flyovers, gardens, Helix, MRT exits and simulated bus timing
   (not a timetable). The reservoir spur and Customs House arcade affect
   through paths.
+- [Marina Bay](marina-bay.json): waters, bridges, the quay, Sands and
+  gardens. The [parkway](east-coast-parkway.json) and [Shoppes](shoppes.json)
+  have separate traffic and indoor profiles. Keep [waterfront art and
+  survey](waterfront.json) aligned with the selected layout and packs.
+- [Downtown](downtown.json): frontage and entrance survey.
 - [Coast](coast.json): the layout names this adjacent survey explicitly.
   Keep the 638 mainland vertices from index 906, all 697 park vertices
   and the trimmed 271-point walk in pack order. Pair open shelters with
@@ -88,7 +93,7 @@
   piers in [street-pack order](../../streets/README.md) (ODbL). The first
   pier leaves timber vertex 8 directly. The other uses only the last
   stair link from vertex 14, not the approach through the plaza.
-- `city.json` → `art.waterfront.survey.basin`: 448 directed SGC2 points.
+- [Waterfront](waterfront.json) → `survey.basin`: 448 directed SGC2 points.
   The Promontory walk follows indices 8 to 0 in reverse. Preserve the
   finer walk coordinates. Merlion Park uses 389–397; leave the jet clear.
 - `shore.styles`: shelter roof, seat offset, tree rows and bloom colours
@@ -119,7 +124,8 @@
 - [Places](places.json): 68 named entrances including the city. Put alternate
   spellings and terminal abbreviations in `search`, old URLs in `aliases`. Keep the
   waterfront and estate walk sources in their own districts.
-- `city.json` → `visit`: bay panorama and water, scenic loop,\n  coast, bridge framing and public gallery entrance. Put floor cues\n  and connector captions beside the corresponding layout measurements.
+- `city.json` → `visit`: bay panorama and water, scenic loop,
+  coast, bridge framing and public gallery entrance. Put floor cues\n  and connector captions beside the corresponding layout measurements.
 - Helix: 18 ordered SGR1 positions and four lookout ways, joints and
   far endpoints from the [street source](../../streets/README.md).
   Way 162525603 continues to the adjacent cycleway. Use only its
@@ -145,7 +151,7 @@
   and finishes are illustrative. Keep the waterfront arcade and cycleway
   clear beneath the roofs. Check the gallery wall and columns at ground
   level; the planted roof is not a new route.
-- `city.json` → `art.waterfront.survey`: keep the directed SGR1
+- [Waterfront](waterfront.json) → `survey`: keep the directed SGR1
   paths and all eight SGC2 room outlines. The nine spillways share one
   continuous station sequence. Keep both Tanjong Rhu portals outside
   the footway. Preserve the Barrage (6 m) and Tanjong Rhu (4 m) deck
@@ -189,7 +195,7 @@ Edit concentric roof courses, pane cadence and frit, concourse, landings,
 balconies, skywalk, planted terraces, water curtain, guideways and train
 in [Jewel](jewel.json). Heights and radii are metres. The roof switches
 detail independently of the floor, bank and pot collision rings.
-The three quay stages in [layout.json](layout.json) choose their songs by
+The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
 
 ## Assemble a local city
