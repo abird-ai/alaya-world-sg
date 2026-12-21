@@ -3,7 +3,7 @@
   "areas": {
     "changi": ["layout.airport"],
     "east-coast": ["layout.coast"],
-    "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park"],
+    "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park", "art.palettes.gardens"],
     "marina-bay": ["art.skypark", "layout.marina.fronts.quay", "layout.marina.fronts.shore", "layout.marina.helix", "layout.marina.promontory", "layout.marina.quay", "layout.marina.sands", "layout.marina.shoppes", "layout.marina.terrace"],
     "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront"]
   },
@@ -258,7 +258,18 @@
       "designMuseum": {"steel":"#283b47","trim":"#95a7b1","red":"#b80c25"},
       "downtown": {"silver":"#cdd1cf","pearl":"#f0eee6","iron":"#293943","brass":"#e8b839"},
       "gardenBayBridge": {"ivory":"#f7f2e5","champagne":"#dcb77d","bronze":"#886342","pewter":"#526572","silver":"#bac8c9","light":"#ffe4ad","glass":"#bde2ed","stone":"#d6cdbb"},
-      "gardens": {"pearl":"#f6f4e7","silver":"#b2c2c4","bronze":"#a16a37","plum":"#882960","orchid":"#ba4280"},
+      "gardens": {
+        "pearl":"#f6f4e7","silver":"#b2c2c4","bronze":"#a16a37","plum":"#882960","orchid":"#ba4280",
+        "lime":"#96b747","soil":"#495936","curb":"#887a70","granite":"#e5d9bd","grass":"#e1efa6",
+        "fern":"#507635","coral":"#f57875","honey":"#ffbe4a","leaf":"#749939","pink":"#c74383",
+        "orange":"#ff9c46","glass":"#819890","trim":"#879d96","brass":"#c2b28b","apron":"#8a6551",
+        "roof":"#688b48","screen":"#86aaac","terrace":"#d2dfc4","paving":"#677080","edge":"#c97934",
+        "guard":"#ffba38","wire":"#b0b4b7","post":"#ffbd4c","plaza":"#cebfa5","inlay":"#9c7957",
+        "pavement":"#dacdb3","earth":"#446039","shell":"#b5b9b0","soffit":"#e4d1b2","light":"#ffdfaa",
+        "frond":"#72a345","shade":"#348158","bark":"#736242","crown":"#6d9e41","sun":"#90b751",
+        "rose":"#f46a87","tulip":"#e48c32","daisy":"#ffd557","fuchsia":"#de4ea5","iris":"#a662cb",
+        "bed":"#f6ffbd","turf":"#517c34","green":"#74a549","dark":"#478350"
+      },
       "helix": {"steel":"#dce9eb","graphite":"#47565c","zinc":"#84999f","bronze":"#c29358"},
       "iceCream": {"ink":"#233442","mint":"#3ac4af","cherry":"#e94755","cream":"#fff2cf","chrome":"#c2d9d7","mango":"#ffb12f"},
       "jewel": {"pearl":"#e2e9e5","iron":"#405160","bronze":"#b78b53"},

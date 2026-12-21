@@ -282,8 +282,42 @@
     ]
   },
   "gardens": {
-    "canopy": {"range":650,"radius":14,"bed":4.25,"spokes":24},
-    "plaza": {"range":515,"radius":58,"inlays":[19,22,37,53,57]},
+    "canopy": {
+      "range":650,"bed":4.25,"segments":48,"spokes":24,
+      "planting":{"radius":3.4,"lift":0.56,"reach":1.36,"leaves":7},
+      "tree":{"base":0.59,"height":8.3,"trunk":0.52,"branch":0.18,"fork":5.6,"count":9,"reach":2.4,
+        "mean":7.84,"wave":1.27,"radius":2.63,"sides":9},
+      "roof":[
+        ["slab",14,-0.014,"pavement"],
+        ["band",11.36,-0.008,11.16,-0.008,"bronze"],
+        ["edge",["base",1],0.59,0.62,"pearl"],
+        ["slab",["base",1],0.59,"earth"],
+        ["edge",10.9,5.86,0.84,"pearl"],
+        ["edge",4.64,5.86,0.84,"pearl"],
+        ["band",4.64,5.86,10.9,5.86,"shell"],
+        ["band",4.64,5.02,10.9,5.02,"soffit"],
+        ["band",10.23,5,10.36,5,"light"]
+      ],
+      "frame":{
+        "nodes":{
+          "inner":[0,4.68,4.96],
+          "outer":[0,10.85,4.96],
+          "foot":[0,3.9,0.59],
+          "head":[0,3.9,5.34],
+          "join":[0,3.9,3.24],
+          "fork":[0,6.9,4.96]
+        },
+        "ribs":[
+          ["inner","outer",0.086,"pearl"],
+          ["foot","head",0.29,"pearl",3],
+          ["join","fork",0.17,"pearl",3]
+        ],
+        "web":[
+
+        ]
+      }
+    },
+    "plaza": {"range":515,"radius":58,"inlays":[19,22,37,53,57],"width":0.42,"segments":72,"floor":-0.018,"ribbon":-0.015},
     "beds": {"open":76,"low":100,"thin":0.66,"palm":0.28,"broad":0.58,"border":6,"setback":2,"detail":78,"keepout":54},
     "center": {"x":3480,"z":8530},
     "grove": {"x":3407,"z":8624},

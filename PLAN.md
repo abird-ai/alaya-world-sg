@@ -68,6 +68,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.47: [crown and Skyway](districts/singapore/waterfront.json),
+[court and plaza](districts/singapore/marina-bay.json). All 17 checked
+views matched; the Gardens part is 39,491 bytes.
+
 World dev.46: [area ownership](districts/singapore/city.json) for
 Changi, East Coast, Gardens by the Bay, Marina Bay and Singapore River.
 All parts fit 512 KiB; reassembly preserved the prior city and walk data.

@@ -207,11 +207,17 @@ selection; preserve routes, frame and the single owner of each crossing.
   other three Supertrees sit inside the Golden Garden path loops.
   Match all three loops and the Skyway to SGR1 in travel order.
   The 22 m Skyway is scenic; keep the ground paths below open.
+  Rail pairs are rise and thickness in metres; stay pitch counts samples.
+  `lattice.frame` and `gardens.canopy.frame` repeat one sector. Name
+  joints by spoke pitch, radius, height and optional wave. Use absolute
+  metres, a radius scale such as `["stem",0.84,0.3]` or a height fraction
+  such as `[0.65]`. Keep infill in `web`, after the planting. Check both
+  spoke counts, gold and ordinary crowns, the main deck and the open court.
 - `city.json` → `art.waterfront` contains the illustrative sections,
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local World dev.46). Review the returned JSON; do not commit exports here.
+  (local World dev.47). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
@@ -243,7 +249,7 @@ Marina Barrage lights. Edit the shared drawing, not the placements in
 tip height from 46 to 46.4 m. Detail 2 supports textured drums and separate
 lids. Keep the version, bounds and surface budget fixed for preview.
 
-Use World dev.46 and the matching portable Solo host:
+Use World dev.47 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -255,7 +261,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.46 CLI from outside the proposed checkout:
+Run the trusted World dev.47 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 
