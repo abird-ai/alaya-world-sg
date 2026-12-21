@@ -68,6 +68,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.50: [Red Dot](districts/singapore/marina-bay.json) façade, entrance,
+solar roof and café. City review input 546,451 bytes; shared root 231,023
+and Marina Bay 182,989. Full geometry and contacts matched at 19 views.
+
 World dev.49: [Promontory](districts/singapore/marina-bay.json) canopies,
 rotors, planters and stall. Mirror, door and hatch use bounded
 [details](districts/singapore/details.json). The Marina Bay area is

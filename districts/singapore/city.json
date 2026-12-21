@@ -5,7 +5,7 @@
     "east-coast": ["layout.coast"],
     "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park", "art.palettes.gardens"],
     "marina-bay": ["art.skypark", "layout.marina.fronts.quay", "layout.marina.fronts.shore", "layout.marina.helix", "layout.marina.promontory", "layout.marina.quay", "layout.marina.sands", "layout.marina.shoppes", "layout.marina.terrace",
-      "art.palettes.olympicWalk", "art.palettes.iceCream", "art.details.van-mirror", "art.details.van-door", "art.details.van-hatch"],
+      "art.palettes.designMuseum", "art.palettes.olympicWalk", "art.palettes.iceCream", "art.details.van-mirror", "art.details.van-door", "art.details.van-hatch"],
     "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront", "art.palettes.riverfront"]
   },
   "visit": {
@@ -256,7 +256,11 @@
       "coastPark": {"cream":"#f0e8cf","teal":"#21625e","timber":"#995f38","iron":"#45595b"},
       "coastVillage": {"ivory":"#fff2da","iron":"#293b3a","teak":"#975834","brass":"#d89d51","clay":"#c46741","canvas":["#226456","#b9472e","#d58a35","#285769","#813c35"]},
       "dam": {"cream":"#faf4df","granite":"#b9b7ac","green":"#28604f","iron":"#3a4745"},
-      "designMuseum": {"steel":"#283b47","trim":"#95a7b1","red":"#b80c25"},
+      "designMuseum": {"steel":"#283b47","trim":"#95a7b1","red":"#b80c25",
+        "paving":"#999797","seam":"#5f6870","panes":"#c7d5d5","glass":"#daedf0","shop":"#c6b198",
+        "shadow":"#650420","screen":"#9d0d29","slat":"#600d26","zinc":"#52626c","alloy":"#73828a",
+        "solar":"#c7d0dc","reflector":"#81152a","strip":"#e93729","handle":"#f2e4b2","lamp":"#ffdb91",
+        "umbrella":"#d62534","valance":"#9e1828","table":"#d5c9ac","seat":"#a26d43"},
       "downtown": {"silver":"#cdd1cf","pearl":"#f0eee6","iron":"#293943","brass":"#e8b839"},
       "gardenBayBridge": {"ivory":"#f7f2e5","champagne":"#dcb77d","bronze":"#886342","pewter":"#526572","silver":"#bac8c9","light":"#ffe4ad","glass":"#bde2ed","stone":"#d6cdbb"},
       "gardens": {
