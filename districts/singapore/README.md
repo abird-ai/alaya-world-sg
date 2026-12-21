@@ -1,5 +1,11 @@
 # Singapore city selection
 
+[Area 1](city.json): `areas` assigns whole groups to stable
+`<city-key>/<lowercase-hyphenated-place>` names. Keep the shared root
+and each area within 512 KiB of compact UTF-8 including metadata. Split
+by neighborhood, never by array index. Review ownership changes as a new
+selection; preserve routes, frame and the single owner of each crossing.
+
 - `city.json → art.lettering`: hotel, garden gate, fort, airport,
   crossing panels, shops and entrance. The departures board is illustrative,
   not a timetable. Keep line order and spacing. Preview at the affected site.
@@ -205,7 +211,7 @@
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local World dev.45). Review the returned JSON; do not commit exports here.
+  (local World dev.46). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
@@ -237,7 +243,7 @@ Marina Barrage lights. Edit the shared drawing, not the placements in
 tip height from 46 to 46.4 m. Detail 2 supports textured drums and separate
 lids. Keep the version, bounds and surface budget fixed for preview.
 
-Use World dev.45 and the matching portable Solo host:
+Use World dev.46 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -249,7 +255,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.45 CLI from outside the proposed checkout:
+Run the trusted World dev.46 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

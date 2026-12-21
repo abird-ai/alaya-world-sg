@@ -68,6 +68,10 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.46: [area ownership](districts/singapore/city.json) for
+Changi, East Coast, Gardens by the Bay, Marina Bay and Singapore River.
+All parts fit 512 KiB; reassembly preserved the prior city and walk data.
+
 World dev.45: [SkyPark and museum](districts/singapore/skypark.json)
 drawings moved to a dedicated component. Seven visits matched the
 previous meshes. Longer balconies and more flare changed only the

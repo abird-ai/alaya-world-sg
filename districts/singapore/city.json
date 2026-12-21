@@ -1,5 +1,12 @@
 {
   "schema": 1,
+  "areas": {
+    "changi": ["layout.airport"],
+    "east-coast": ["layout.coast"],
+    "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park"],
+    "marina-bay": ["art.skypark", "layout.marina.fronts.quay", "layout.marina.fronts.shore", "layout.marina.helix", "layout.marina.promontory", "layout.marina.quay", "layout.marina.sands", "layout.marina.shoppes", "layout.marina.terrace"],
+    "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront"]
+  },
   "visit": {
     "range": 1900,
     "panorama": "basin",
