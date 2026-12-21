@@ -230,7 +230,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local World dev.51). Review the returned JSON; do not commit exports here.
+  (local World dev.52). Review the returned JSON; do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
@@ -266,7 +266,7 @@ Use [drawings](drawings.json) for regional visual profiles and the matching
 palettes in [city.json](city.json) for finishes. Keep rail and lifebuoy
 dimensions separate from mapped access and shore joins.
 
-Use World dev.51 and the matching portable Solo host:
+Use World dev.52 and the matching portable Solo host:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -278,7 +278,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.51 CLI from outside the proposed checkout:
+Run the trusted World dev.52 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

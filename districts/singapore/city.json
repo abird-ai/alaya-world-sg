@@ -10,8 +10,17 @@
       "layout.marina.shoppes", "layout.marina.terrace", "art.palettes.designMuseum",
       "art.palettes.olympicWalk", "art.palettes.iceCream", "art.details.van-mirror", "art.details.van-door",
       "art.details.van-hatch", "art.drawings.boardwalk", "art.drawings.seawall", "art.palettes.boardwalk",
-      "art.palettes.seawall"],
-    "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront", "art.palettes.riverfront"]
+      "art.palettes.seawall", "art.palettes.bayWalk", "art.palettes.helix", "art.palettes.promontory",
+      "art.palettes.terrace", "art.palettes.gardenBayBridge", "art.palettes.shoppesCanal",
+      "art.palettes.shoppesEntrances", "art.palettes.shoppesGallery", "art.palettes.shoppes",
+      "art.drawings.deckDetails", "art.palettes.deckDetails", "art.drawings.forecourt",
+      "art.palettes.forecourt", "art.drawings.approach", "art.palettes.approach", "art.drawings.mallFront",
+      "art.palettes.mallFront", "art.drawings.balcony", "art.palettes.balcony", "art.drawings.canalDetails",
+      "art.palettes.canalDetails", "art.drawings.lobby", "art.palettes.lobby", "art.drawings.rainOculus",
+      "art.palettes.rainOculus", "art.drawings.escalator", "art.palettes.escalator"],
+    "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront", "art.palettes.riverfront"],
+    "kallang": ["layout.marina.shore", "art.palettes.marinaShores", "art.palettes.kallang",
+      "art.drawings.shoreDetails", "art.palettes.shoreDetails"]
   },
   "visit": {
     "range": 1900,
@@ -250,6 +259,76 @@
     "details": "details.json",
     "waterfront": "waterfront.json",
     "palettes": {
+      "escalator": {
+        "ceiling":"#f3e7d5","paving":"#c9b8a0","floor":"#e6d2ac","glass":"#92bfbb","tread":"#67757a",
+        "riser":"#323f44","nosing":"#f8cb62","side":"#c5cfd0","screen":"#84bdc5","underside":"#9faeac",
+        "shaft":"#73614d","window":"#bbdadd","roof":"#dbceb4","wall":"#d5baa3","soil":"#3e693b",
+        "leaves":"#789448","bark":"#976748","palm":"#9bae50","hedge":"#437452","bud":"#73a745"
+      },
+      "rainOculus": {
+        "door":"#94d5d7","transom":"#89c6cc","wall":"#a5cad4","backing":"#33606a","screen":"#9ecdd6",
+        "canopy":"#dec294","stone":"#aa9d86","tile":"#e3d8bf","lip":"#e1ded4","glass":"#93c0c6",
+        "water":"#578588","foam":"#ddebea","arch":"#c2ccce","pine":"#396864","teal":"#538a85",
+        "blue":"#285560","bronze":"#956835","open":"#152b33","closed":"#684429","rib":"#92a59a",
+        "trim":"#eac183","reflection":"#71b6c8","light":"#a37445","slat":"#dfbb7d","shade":"#d0a35f",
+        "rim":"#a38254"
+      },
+      "lobby": {
+        "soffit":"#b49879","vines":"#edfdc1","hedge":"#537138","leaves":"#94b849","water":"#214b50",
+        "pool":"#337b79","seat":"#e4c69e","back":"#487771","soil":"#496732","bark":"#786047",
+        "fern":"#85a34c","palm":"#52804a","frond":"#8aaa4a","trim":"#d57a47","riser":"#877866",
+        "floor":"#eee1c8","indoor":"#786958","outdoor":"#83918f","foliage":"#e3f7ae","tips":"#d4edb5",
+        "canopy":"#508848","lime":"#9cbb4b"
+      },
+      "canalDetails": {
+        "base":"#285566","light":"#88ffef","foot":"#b28b56","glass":"#b8edf1","cap":"#9e5e31",
+        "shade":"#10566a","ripple":"#66f4dc","foam":"#1abac5","deep":"#32d6cd","shoal":"#097e99",
+        "water":"#13aaba","glint":"#58dad7","wave":"#ffda91","sparkle":"#bafff2","deck":"#c89873",
+        "keel":"#0b6571","timber":"#ffddaf","trim":"#f0b763","seat":"#c08247","cushion":"#902719",
+        "bench":"#bc3a2a","eye":"#172632","pupil":"#ffdf88","oar":"#e9b46a","awning":"#ffefb4",
+        "dock":"#ffedca","rope":"#ffdea8","night":"#071536","sun":"#fff4bf","gold":"#ffaf62",
+        "rose":"#ee689c","violet":"#856aff","ice":"#d7ffff","teal":"#52f9ee","blue":"#2785e6",
+        "hanger":"#9a9186","wire":"#95bace","tip":"#faffff","flash":"#ffffff","facet":"#6d9dea",
+        "paving":"#f8ebd5","border":"#436066"
+      },
+      "balcony": {
+        "timber":"#bc8258","post":"#99aca9","stone":"#b7afa1","border":"#c9b8a0","cove":"#f1d7b8",
+        "paving":"#f8ebd5","glaze":"#99cbe2","frame":"#839ca5","plinth":"#8bb9b5","rim":"#e0f4e5",
+        "jade":"#995535","ruby":"#b0402b","amber":"#e2ae6d"
+      },
+      "mallFront": {
+        "roof":"#b7bdba","crystal":"#e8eeee","canopy":"#dbcdb2","strip":"#cccdc2","glass":"#f5efe2",
+        "mullion":"#ffdc91","cafe":"#17635c","salon":"#87383a","shade":"#273f51","piping":"#ffdfaa",
+        "court":"#88a06a"
+      },
+      "landCover": {
+        "sea":"#4a9396","land":"#91a66e","water":"#529794","park":"#71965a"
+      },
+      "pathTrim": {
+        "edge":"#f6ebd4","stripe":"#f9e5b0","verge":"#97704b","leaf":"#c09646","bark":"#704b2e",
+        "seam":"#5b4335","timber":"#624130","cap":"#b2804d","post":"#593e32","steel":"#7c8987",
+        "grip":"#e8d9b2","iron":"#576766"
+      },
+      "approach": {
+        "green":"#779c59","paving":"#d1bfaa","pad":"#d1c6ae"
+      },
+      "shoreDetails": {
+        "coping":"#918c76","grass":"#c1b7a4","toe":"#666e67","joint":"#716f63","basalt":"#6a726b",
+        "granite":"#757568","light":"#adb0a1","dark":"#848981","stone":"#98947e","paving":"#c8bda7",
+        "seam":"#563927","slat":"#d5975e","bracket":"#b5c7c5","roof":"#e0ac73","ridge":"#d98654",
+        "soffit":"#dfb578","grassTip":"#78ab4c","leaf":"#569246","stalk":"#689036","petal":"#ffcf55"
+      },
+      "forecourt": {
+        "apron":"#d6c8b2","bed":"#667e4d","curb":"#b5a18d","wall":"#998369","coping":"#e1c799",
+        "soil":"#3f612f","leaf":"#547f3e","bud":"#8aab4f","crown":"#95ae57"
+      },
+      "deckDetails": {
+        "planks":"#ffffff","crest":"#fff9eb","teak":"#624633","cedar":"#705039","edge":"#e2b77c",
+        "lip":"#f2d9a2","tread":"#ffe8cb","light":"#ffcc82","eyepiece":"#102831","lens":"#287c93",
+        "seat":"#b57148","back":"#ad6946","wall":"#b7a58f","coping":"#eddabc","soil":"#574535",
+        "fern":"#92b34d","sage":"#488d48","rose":"#ea4879","orange":"#ff9e2f","lantern":"#ffe4ad",
+        "red":"#c53d36","blue":"#167c86","gold":"#df8a43","braid":"#ffe4bc"
+      },
       "seawall": {
         "buoy":"#ff581e","paving":"#b1afa5","fringe":"#939d58","turf":"#80a452","finial":"#e8b553",
         "retaining":"#565b5c","stone":"#9f9c8c","timber":"#9b765b","drain":"#596664","seam":"#654b3c",

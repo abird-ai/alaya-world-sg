@@ -68,6 +68,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.52: Quay details, bank shelters, the Shoppes and path trim.
+Keep shore drawings and surveyed banks together in the Kallang area.
+
 World dev.51: [Boardwalk and seawall](districts/singapore/drawings.json)
 profiles and finishes. Marina Bay, Promontory, boardwalk and Bedok Jetty
 geometry and contacts matched the previous selection.
