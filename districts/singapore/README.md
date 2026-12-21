@@ -182,6 +182,16 @@
   and design parameters describe the existing Ālaya experience; not
   surveyed dimensions, a grant for new art or a public arrival decision.
 
+## Landmark and visit design
+
+The airport frame and public aisles stay in [airport.json](airport.json).
+Edit concentric roof courses, pane cadence and frit, concourse, landings,
+balconies, skywalk, planted terraces, water curtain, guideways and train
+in [Jewel](jewel.json). Heights and radii are metres. The roof switches
+detail independently of the floor, bank and pot collision rings.
+The three quay stages in [layout.json](layout.json) choose their songs by
+ID. Climate, score order and place captions live under city → visit.
+
 ## Assemble a local city
 
 Run the trusted World dev.39 CLI from outside the proposed checkout:

@@ -1,6 +1,25 @@
 {
   "schema": 1,
-  "visit": {"range":1900,"panorama":"basin","trails":"promenade","waters":"basin","coast":"east-coast-park","crossing":"helix-bridge","arrivalCaption":"red-dot-design-museum","promenade":{"guide":"promontory","circuit":"marina-loop"},"levels":"the-shoppes"},
+  "visit": {
+    "range": 1900,
+    "panorama": "basin",
+    "trails": "promenade",
+    "waters": "basin",
+    "coast": "east-coast-park",
+    "crossing": "helix-bridge",
+    "arrivalCaption": "red-dot-design-museum",
+    "promenade": {"guide": "promontory", "circuit": "marina-loop"},
+    "levels": "the-shoppes",
+    "climate": {"cloud": [0.53, -0.26], "mist": [0.18, -0.11], "warm": 0.4, "evergreen": 0.74},
+    "playlist": [
+      {"score": "first-light", "place": "Marina Bay"},
+      {"score": "window-seat", "place": "Orchard Road"},
+      {"score": "rain-trees", "place": "Toa Payoh"},
+      {"score": "lantern-walk", "place": "Chinatown"},
+      {"score": "sea-glass", "place": "East Coast"},
+      {"score": "night-ferry", "place": "Sentosa"}
+    ]
+  },
   "scene": "estuary",
   "layout": "layout.json",
   "id": "singapore",

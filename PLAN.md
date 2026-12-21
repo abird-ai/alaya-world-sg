@@ -68,6 +68,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.39 assembles the local guide captures, packs and both walks.
+[Jewel](districts/singapore/jewel.json) owns the glass roof, fountain,
+galleries, planting and people mover. Eight Changi window comparisons
+matched the previous meshes and contacts. The isolated city reached the
+Rain Vortex online and offline in local Chromium. Not a new Live grant.
+
 SDK dev.37 selects Estuary 1 windows, path widths and finishes,
 local labels, walk destinations, riders, stages and telescope limits.
 All 68 starts and 102 other windows matched the previous mesh, flows,
