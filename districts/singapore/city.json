@@ -269,28 +269,6 @@
       "shoppes": {"bronze":"#b8935b","ivory":"#fff1d8","rail":"#282e33","light":"#ffdc9e"},
       "terrace": {"graphite":"#283e46","alloy":"#b5c7ca","bronze":"#cb9651","wood":"#935733"}
     },
-    "skypark": {
-      "palette": {"pearl":"#f5f1e2","steel":"#516675","bronze":"#93704d","aluminium":"#c2ccce"},
-      "joins": [
-        {"x":2951.72,"z":8552.31,"count":6,"first":2},
-        {"x":3010.49,"z":8458.55,"count":5,"first":4},
-        {"x":3055.35,"z":8363.94,"count":8,"first":2},
-        {"x":2949.82,"z":8561.52,"count":35,"first":24}
-      ],
-      "terrace": {
-        "towers": [{"start":4,"end":2,"depth":52,"bend":12},{"start":1,"end":0,"depth":50.5,"bend":14},{"start":6,"end":5,"depth":31,"bend":7}],
-        "height":193,"roof":207,"curve":3.4,"crownDepth":26,"roomWidth":3.6,"storeys":55,"group":5,
-        "belt":11,"balcony":1.25,"fin":12,"bearing":4,"lobbyInset":1.2,
-        "lookouts": [{"point":3,"height":9},{"point":6,"height":12},{"point":9,"height":9}],
-        "pool":{"first":1,"last":11,"outer":4,"inner":10,"water":"#45b7c1"},
-        "planting":{"inset":2.6,"runs":[{"first":1,"last":10,"pitch":8.3},{"first":14,"last":23,"pitch":7}]},
-        "layers":[[9,0,"#ababa1"],[5,1,"#bfbeb4"],[2,3,"#d7d7cd"],[0.5,6,"#ece9dc"],
-          [0,10,"pearl"],[0,11,"steel"],[-0.25,12,"pearl"],[0.1,14,"#c9c6b6"]]
-      },
-      "museum": {
-        "radius":10,"sides":40,"waist":16,"angle":0.24,"heights":[32,36,43,49,56,62,51,42,37,30],
-        "steps":9,"half":4,"outer":"#fffdf2","inner":"#e0e3de","light":"#497688","edge":"#dedbd4"
-      }
-    }
+    "skypark": "skypark.json"
   }
 }

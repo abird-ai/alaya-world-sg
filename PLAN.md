@@ -68,6 +68,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.45: [SkyPark and museum](districts/singapore/skypark.json)
+drawings moved to a dedicated component. Seven visits matched the
+previous meshes. Longer balconies and more flare changed only the
+intended vertices; fixtures and 6,489 ground samples matched. A radial
+cut crossing the centre failed compilation. City 1: 502,975 bytes.
+
 World dev.44: all 31 [waterfront fronts](districts/singapore/waterfront.json)
 and the [gallery vault](districts/singapore/shoppes.json) use shared drawings.
 Three distances per front and six full visits matched previous geometry
