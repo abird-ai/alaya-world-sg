@@ -68,6 +68,12 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.57: Marina Bay launches, Kallang dragon boats and dinghies,
+plus citywide bus livery and trim. Route simulation, door and wheel
+motion and shader programs stay with the host. The 68 arrivals matched
+the earlier meshes, fixtures and ground samples. Boat and bus repaints
+preserved geometry, crew motion and team colour assignments.
+
 World dev.56: Promontory strip, rails and furniture plus Apex façade and
 garden finishes. Separate Toa Payoh area. Original court roots unchanged.
 
