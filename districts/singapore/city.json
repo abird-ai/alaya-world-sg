@@ -1,8 +1,12 @@
 {
   "schema": 1,
   "areas": {
-    "changi": ["layout.airport"],
-    "east-coast": ["layout.coast"],
+    "changi": ["layout.airport", "art.palettes.changi", "art.palettes.apron", "art.palettes.jewel",
+      "art.drawings.airframe", "art.drawings.airside", "art.palettes.airside", "art.drawings.atriumDetails",
+      "art.palettes.atriumDetails", "art.drawings.terminal", "art.palettes.terminal"],
+    "east-coast": ["layout.coast", "art.palettes.coastBeach", "art.palettes.coastPark",
+      "art.palettes.coastVillage", "art.drawings.strand", "art.palettes.strand", "art.drawings.parkDetails",
+      "art.palettes.parkDetails", "art.drawings.hawker", "art.palettes.hawker"],
     "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park",
       "art.palettes.gardens"],
     "marina-bay": ["art.skypark", "layout.marina.fronts.quay", "layout.marina.fronts.shore",
@@ -20,7 +24,9 @@
       "art.palettes.rainOculus", "art.drawings.escalator", "art.palettes.escalator"],
     "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront", "art.palettes.riverfront"],
     "kallang": ["layout.marina.shore", "art.palettes.marinaShores", "art.palettes.kallang",
-      "art.drawings.shoreDetails", "art.palettes.shoreDetails"]
+      "art.drawings.shoreDetails", "art.palettes.shoreDetails"],
+    "downtown": ["art.palettes.downtown", "layout.downtown", "art.drawings.station", "art.palettes.station",
+      "art.drawings.retail", "art.palettes.retail"]
   },
   "visit": {
     "range": 1900,
@@ -259,6 +265,58 @@
     "details": "details.json",
     "waterfront": "waterfront.json",
     "palettes": {
+      "shelter": {
+        "rib":"#98aaa7","light":"#fff8d9","rail":"#cededb","trim":"#c5dcad","post":"#f9c94e"
+      },
+      "retail": {
+        "apricot":"#ffd899","mint":"#9bddc1","rose":"#ffaca2","sky":"#9acdeb","lemon":"#f9edbf",
+        "chalk":"#f5eae0","apron":"#c3bba7","awning":"#3e786e","trim":"#fff3e0","pier":"#ffefce",
+        "edge":"#c8976c","silk":"#af2e1d","light":"#f1542b","stem":"#995d1b","fringe":"#f5b93f",
+        "silver":"#e8e3d1","glass":"#7a9fa7"
+      },
+      "station": {
+        "plaza":"#b4b7af","path":"#c0baaa","warning":"#e2b646","stripe":"#d0b653","base":"#646862",
+        "bronze":"#988978","iron":"#839095","leaf":"#80ab43","fern":"#62903a","flower":"#ffac34",
+        "lintel":"#a19787","backing":"#596767","teal":"#68b2ad","ochre":"#e7b15b","sky":"#7fb5d3",
+        "cream":"#f1dca9","sage":"#94bea4","green":"#16784f","blue":"#03589d","light":"#ffefc4",
+        "stone":"#abaaa1","ceiling":"#48515a","tile":"#667173","floor":"#5a6467","lamp":"#fff4cf",
+        "rail":"#7e9496","step":"#586468","canopy":"#fff1c7","soffit":"#7f898d"
+      },
+      "hawker": {
+        "light":"#ffd58a","shade":"#ffedb3","soil":"#433928","hedge":"#a8cb75","foliage":"#648940",
+        "bar":"#c38952","leaf":"#95b445","seat":"#e8ac66","counter":"#d5d2b9","strip":"#cc5021",
+        "rail":"#ffce84","hood":"#9caaa2","red":"#e9b249","yellow":"#9eb75b","green":"#df8251",
+        "curry":"#e89d33","noodle":"#71984b","rice":"#b94322","base":"#b9aa8e","floor":"#d8c4a4",
+        "soffit":"#a07550","roof":"#536664","vent":"#b7956c","brick":"#ddaa77","glass":"#84a9ab",
+        "canopy":"#67817e","rib":"#98a89f","ridge":"#873d28","louvre":"#f3c883","tile":"#74382c",
+        "clay":"#a75637"
+      },
+      "parkDetails": {
+        "deck":"#c4bfb1","edge":"#858781","rail":"#478284","foot":"#676d69","joint":"#817f77",
+        "line":"#bcc3bb","rod":"#f69832","slat":"#724934","floor":"#d1c5ac","roof":"#9b4933",
+        "tile":"#b45237","lamp":"#ffe2a1","mat":"#53b9b2","sand":"#e5a553","base":"#cc5734",
+        "middle":"#f7932e","crown":"#eb6335","top":"#ffa236","blue":"#1f8db1","gold":"#f0c43f",
+        "grass":"#698447","fern":"#668c38","leaf":"#508336","bloom":"#fc9c36","bud":"#d55937",
+        "picnic":"#ee6b36","coral":"#e56443","shade":"#2a969b"
+      },
+      "strand": {
+        "sand":"#938371","edge":"#b49876","wet":"#d6b584","tide":"#c4a078","beach":"#e5c392",
+        "dry":"#f1d9ab","dune":"#e7cd98","breaker":"#a9d1c8","foam":"#87b9b5","shell":"#a88a65",
+        "grass":"#eed2a0","gravel":"#898578","coping":"#575c56","rock":"#343f40","coral":"#d3582a",
+        "teal":"#23959f","light":"#ffd28a","hull":"#235f61","rust":"#8b3025","tanker":"#984535",
+        "deck":"#687476","pipe":"#c4b9a0","hatch":"#97634c","amber":"#ffb95d","pearl":"#ffe3ac"
+      },
+      "terminal": {
+        "shaft":"#a5b6bc","gold":"#c79442","crown":"#ffde77","turf":"#64924b","roof":"#b6c2c3",
+        "floor":"#ded5c3","inlay":"#686352","reflector":"#e7dfca","belt":"#324d74","counter":"#b87152",
+        "planter":"#b3a795","foliage":"#799a51"
+      },
+      "atriumDetails": {
+        "boutique":"#ffffff"
+      },
+      "airside": {
+        "concrete":"#9e9d94","joint":"#777977","shadow":"#797a75","blade":"#596774","tyre":"#292c31"
+      },
       "escalator": {
         "ceiling":"#f3e7d5","paving":"#c9b8a0","floor":"#e6d2ac","glass":"#92bfbb","tread":"#67757a",
         "riser":"#323f44","nosing":"#f8cb62","side":"#c5cfd0","screen":"#84bdc5","underside":"#9faeac",

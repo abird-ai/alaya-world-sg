@@ -68,6 +68,9 @@ Users cannot enter an incompletely prepared or incompatible region.
 
 ## Current evidence
 
+World dev.53: Airframe sections, terminal and Jewel fittings, vessels,
+park and market details, MRT exits, shophouses and shelter trim.
+
 World dev.52: Quay details, bank shelters, the Shoppes and path trim.
 Keep shore drawings and surveyed banks together in the Kallang area.
 
