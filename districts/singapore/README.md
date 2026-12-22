@@ -14,11 +14,17 @@ selection; preserve routes, frame and the single owner of each crossing.
   fans, planters and van. The serving side faces positive local Z.
   Preview the [mirror, door and hatch](details.json) at `promontory`.
   Check both doors, the seven tubs and the open space under each rotor.
-- [Riverfront](marina-bay.json): `merlion` uses local metres along
-  the jet, across the face and up. Keep the plinth inside the opening;
-  preview the mane, scales and spray both close up and across the bay.
-  `park.guard` rails are [level, depth] pairs. Keep the pier gap and both
-  diagonal paths open.
+- [Riverfront](marina-bay.json): pair `riverfront.merlion.carving` with
+  `quay.fitout`. Parts use metres along the jet, across the face and up.
+  Edit `vane.ribs` for the fins and `fringe.near` / `far` for the mane;
+  repaint via `merlion.palette`. Check both densities from the park and
+  telescope. Keep the plinth dry, the splash beyond the open pier and
+  the seating steps clear of both diagonal paths. Keep `park.guard`
+  rails in [level, depth] pairs.
+- `quay.fitout`: stack the viewer column from the ground and close the
+  barrel at the lens. Order bench legs along the seat. Check every seat
+  and viewer approach, Red Dot chair and parasol clearance, and both
+  boardwalk rails after editing.
 - `city.json → art.lettering`: hotel, garden gate, fort, airport,
   crossing panels, shops and entrance. The departures board is illustrative,
   not a timetable. Keep line order and spacing. Preview at the affected site.

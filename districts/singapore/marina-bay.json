@@ -163,6 +163,19 @@
     ]
   },
   "quay": {
+    "fitout": {
+      "schema": 1,
+      "viewer": {"column":[[0.31,0.012,0.09,"graphite"],[0.245,0.09,0.15,"alloy"],[0.132,0.15,0.98,"graphite"],[0.15,0.94,1.02,"bronze"],[0.105,1.02,1.23,"alloy"],[0.185,1.21,1.29,"graphite"]],
+        "barrel":[[-0.29,0.046,"eyepiece"],[-0.22,0.046,"graphite"],[-0.2,0.06,"bronze"],[0.16,0.084,"alloy"],[0.17,0.09,"bronze"],[0.26,0.09,"graphite"],[0.26,0.073,"alloy"],[0.244,0,"lens"]]},
+      "bench": {"legs":[-0.95,0.95],"seat":["wood","seat","wood","seat","wood"],"back":["back","wood","back"]},
+      "planter": {"reach":185,"plants":[-3,-2,-1,0,1,2,3],"sway":[0.1,4]},
+      "lamps": {"flags":[[-1,"gold"],[1,"blue"]],"trim":[2.53,2.78,0.04]},
+      "museum": {"sign":[1.38,0.06,1.35],"post":[0.21,2.6],"shades":[2.1,2.48,3.25],
+        "chairs":[1.26,1],"screen":4,"pattern":[5,1]},
+      "park": {"trunk":[0.25,7.8],"pulse":4,"postSides":6,"bedSides":12,"baseSides":32,"contactSides":24,
+        "jet":[26,9,24],"spray":[16,2.4,3.7]},
+      "walk": {"rail":[0.06,0.07,1.13],"strip":[2,1]}
+    },
     "paving": [[2365.61,8734.66],[2445.6,8783.09],[2473.81,8800.17],[2510.98,8824.2],[2512.26,8822.26]],
     "timber": {
       "line":[
@@ -262,43 +275,50 @@
   "riverfront": {
     "skyline": {"name":"City skyline","center":{"x":2125,"z":8500},"height":72,"span":230},
     "merlion": {"name":"Merlion","center":{"x":2357.52,"z":8086.27},"height":5,"span":36,
-      "palette": {"stone":"#fff8e4","shade":"#e4d7be","pearl":"#fffdf2","shadow":"#a88669","mane":"#f2e9d6"},
-      "body":{"radius":0.94,"bulge":0.16,"squeeze":0.93,"lean":0.15,"start":-0.24,"base":1.54,"height":3.48,
-        "scales":{"rows":13,"columns":16,"curve":0.34,"overlap":1.15,"lip":0.012,"relief":0.1}},
-      "fin":{"x":0.39,"sweep":-0.64,"reach":1.39,"taper":0.36,"z":0.74,"width":0.31,"curl":0.13,
-        "fold":0.19,"y":1.89,"tilt":0.83,"height":3.07,"cut":1.06,"sag":0.51,"ribs":5,"relief":0.048,"rim":0.03},
-      "mane":{"near":10,"far":6,"start":1.16,"arc":1.982,"curl":0.46,"bow":0.19,"radius":0.52,"flare":1.03,
-        "tip":0.28,"ridge":0.069,"front":0.34,"back":0.7,"chin":4.26,"lift":0.73,"neck":4.93,"slope":-0.52,
-        "ends":[4.11,4.77,5.43],"x":0.16,"squeeze":0.88,"top":8.45,"power":1.63,"skew":0.08},
-      "brow":{"x":1.38,"sweep":-0.65,"bow":0.12,"z":0.35,"width":0.62,"y":7.73,"tilt":0.35,"lift":0.16,"arch":0.086},
-      "whiskers":{"count":3,"radius":0.019,"root":{"x":2.29,"z":0.51,"y":6.88,"pitch":0.098},
-        "tip":{"x":1.75,"z":0.79,"y":6.92,"pitch":0.092}},
-      "tooth":{"x":2,"z":0.41,"tip":0.027,"root":0.11,"low":6.3,"high":6.67},
-      "plinth": {"radius":3.48,"level":0.61,"depth":0.69,
-        "swell":{"radius":3.18,"inset":0.136,"squeeze":0.69,"base":0.63,"rise":0.157,"crest":0.16,"lobes":3,"phase":0.26},
-        "edge":"#746a5e","top":"#ad9e82","waves":["#23435b","#4b8992","#ace1d7","#315b70","#77b9bc","#31485a"]},
-      "tail": [{"center":[0,0,1.43],"radii":[2.58,1.62,0.36],"color":"#6f939b"}],
-      "head": [
-        {"center":[-0.06,0,6.31],"radii":[1.33,1.22,2.29],"color":"#fff8e4"},
-        {"center":[0.12,0,7.41],"radii":[1.25,1.2,1.08],"color":"#fffdf2"}
-      ],
-      "cheeks": [
-        {"center":[0.32,1.06,8.02],"radii":[0.26,0.19,0.4],"color":"#fff8e4"},
-        {"center":[0.49,1.16,8.01],"radii":[0.115,0.071,0.24],"color":"#a88669"},
-        {"center":[1.03,0.65,7.64],"radii":[0.26,0.23,0.18],"color":"#a88669"},
-        {"center":[1.18,0.73,7.64],"radii":[0.14,0.14,0.117],"color":"#483d32"},
-        {"center":[1.28,0.78,7.68],"radii":[0.04,0.04,0.05],"color":"#fffdf2"}
-      ],
-      "jaw": [
-        {"center":[1.09,0,6.45],"radii":[0.54,0.69,0.51],"color":"#725244"},
-        {"center":[1.4,0,6.03],"radii":[0.71,0.64,0.33],"color":"#fff8e4"},
-        {"center":[1.45,0,7.23],"radii":[0.69,0.57,0.53],"color":"#fff8e4"}
-      ],
-      "muzzle": [
-        {"center":[1.71,0.31,6.98],"radii":[0.71,0.48,0.465],"color":"#fffdf2"},
-        {"center":[2.08,0.26,7.35],"radii":[0.32,0.28,0.21],"color":"#e4d7be"},
-        {"center":[2.34,0.255,7.31],"radii":[0.077,0.102,0.066],"color":"#66503f"}
-      ],
+      "palette": {"stone":"#fff8e4","shade":"#e4d7be","pearl":"#fffdf2","shadow":"#a88669","mane":"#f2e9d6",
+        "wave1":"#23435b","wave2":"#4b8992","wave3":"#ace1d7","wave4":"#315b70","wave5":"#77b9bc","wave6":"#31485a",
+        "tail0":"#6f939b","eye3":"#483d32","jaw0":"#725244","nose2":"#66503f"},
+      "plinth": {"radius":3.48,"level":0.61,"depth":0.69,"edge":"#746a5e","top":"#ad9e82"},
+      "carving": {"schema":1,"groups":[
+        {"sides":[1],"parts":[
+          {"kind":"swell","radius":3.18,"inset":0.136,"squeeze":0.69,"base":0.63,"rise":0.157,"crest":0.16,"lobes":3,"phase":0.26,"bands":["wave1","wave2","wave3","wave4","wave5","wave6"]},
+          {"kind":"oval","center":[0,0,1.43],"radii":[2.58,1.62,0.36],"color":"tail0"},
+          {"kind":"spindle","radius":0.94,"bulge":0.16,"squeeze":0.93,"lean":0.15,"start":-0.24,"base":1.54,"height":3.48,
+            "scales":{"rows":13,"columns":16,"curve":0.34,"overlap":1.15,"lip":0.012,"relief":0.1},"color":"shade","tiles":["pearl","stone","stone","stone"]}
+        ]},
+        {"sides":[-1,1],"parts":[
+          {"kind":"vane","x":0.39,"sweep":-0.64,"reach":1.39,"taper":0.36,"z":0.74,"width":0.31,"curl":0.13,"fold":0.19,"y":1.89,
+            "tilt":0.83,"height":3.07,"cut":1.06,"sag":0.51,"ribs":5,"relief":0.048,"rim":0.03,"color":"stone","stripes":["shade","stone"]}
+        ]},
+        {"sides":[1],"parts":[
+          {"kind":"oval","center":[-0.06,0,6.31],"radii":[1.33,1.22,2.29],"color":"stone"},
+          {"kind":"oval","center":[0.12,0,7.41],"radii":[1.25,1.2,1.08],"color":"pearl"}
+        ]},
+        {"sides":[-1,1],"parts":[
+          {"kind":"fringe","near":10,"far":6,"start":1.16,"arc":1.982,"curl":0.46,"bow":0.19,"radius":0.52,"flare":1.03,"tip":0.28,"ridge":0.069,
+            "front":0.34,"back":0.7,"chin":4.26,"lift":0.73,"neck":4.93,"slope":-0.52,
+            "ends":[4.11,4.77,5.43],"x":0.16,"squeeze":0.88,"top":8.45,"power":1.63,"skew":0.08,"stripes":["mane","stone","stone"]},
+          {"kind":"oval","center":[0.32,1.06,8.02],"radii":[0.26,0.19,0.4],"color":"stone"},
+          {"kind":"oval","center":[0.49,1.16,8.01],"radii":[0.115,0.071,0.24],"color":"shadow"},
+          {"kind":"oval","center":[1.03,0.65,7.64],"radii":[0.26,0.23,0.18],"color":"shadow"},
+          {"kind":"oval","center":[1.18,0.73,7.64],"radii":[0.14,0.14,0.117],"color":"eye3"},
+          {"kind":"oval","center":[1.28,0.78,7.68],"radii":[0.04,0.04,0.05],"color":"pearl"},
+          {"kind":"arch","x":1.38,"sweep":-0.65,"bow":0.12,"z":0.35,"width":0.62,"y":7.73,
+            "tilt":0.35,"lift":0.16,"arch":0.086,"color":"stone"}
+        ]},
+        {"sides":[1],"parts":[
+          {"kind":"oval","center":[1.09,0,6.45],"radii":[0.54,0.69,0.51],"color":"jaw0"},
+          {"kind":"oval","center":[1.4,0,6.03],"radii":[0.71,0.64,0.33],"color":"stone"},
+          {"kind":"oval","center":[1.45,0,7.23],"radii":[0.69,0.57,0.53],"color":"stone"}
+        ]},
+        {"sides":[-1,1],"parts":[
+          {"kind":"oval","center":[1.71,0.31,6.98],"radii":[0.71,0.48,0.465],"color":"pearl"},
+          {"kind":"oval","center":[2.08,0.26,7.35],"radii":[0.32,0.28,0.21],"color":"shade"},
+          {"kind":"oval","center":[2.34,0.255,7.31],"radii":[0.077,0.102,0.066],"color":"nose2"},
+          {"kind":"comb","count":3,"radius":0.019,"root":{"x":2.29,"z":0.51,"y":6.88,"pitch":0.098},"tip":{"x":1.75,"z":0.79,"y":6.92,"pitch":0.092},"color":"shadow"},
+          {"kind":"pin","x":2,"z":0.41,"tip":0.027,"root":0.11,"low":6.3,"high":6.67,"color":"stone"}
+        ]}
+      ]},
       "jet": {"start":1.49,"height":6.415,"reach":14.6,"rise":0.34,"fall":6.8,
         "nozzle":0.117,"flare":0.21,"pulse":0.043,"lobes":3,"twist":15,
         "drops":{"count":84,"start":0.34,"run":0.65,"cycle":31,"width":0.36,"wave":0.43,"lift":0.65,
