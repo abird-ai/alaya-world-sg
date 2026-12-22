@@ -48,8 +48,6 @@
       ]}
     ]
   },
-  "tracks": [-4.3,0.45],
-  "piers": [-61,-28,28,61],
   "sourceHeight": 37,
   "outline": [
     [17296.06,-34.45],[17297.61,-26.65],[17311.73,-29.22],[17311.47,-30.24],[17313.59,-30.6],
@@ -222,7 +220,23 @@
     "foliage": ["#50863e","#7b9c43","#386d46","#437842"], "blooms": ["#b34056","#e69745"]
   },
   "transit": {
-    "half": 97, "level": 15, "gauge": 2.4, "concrete": "#6d797e", "soffit": "#b6bfb9",
-    "car": "skytrain", "cars": [-12,0,12], "stripe": "#218c91"
+    "concrete": "#6d797e", "soffit": "#b6bfb9", "car": "skytrain", "stripe": "#218c91",
+    "trestle": {
+      "schema": 1, "span": [-97,97], "level": 15, "margin": [0.1,0.05],
+      "deck": {
+        "at": [-4.3,0.45], "half": 1.9, "depth": 1.48,
+        "top": "concrete", "soffit": "soffit", "edge": "pearl",
+        "rails": [[-1.2,0.26,0.27,"iron"],[1.2,0.26,0.27,"iron"]]
+      },
+      "piers": {
+        "at": [-61,-28,28,61], "z": -2, "radius": 0.74, "sides": 10,
+        "top": 14, "embed": 0.2, "paint": "pearl"
+      },
+      "braces": [[10.4,-5,13.6,0.45,"pearl"],[10.4,1,13.6,0.45,"pearl"]],
+      "load": {
+        "deck": 1, "at": [-12,0,12], "trim": 0.09,
+        "bounds": [-5.8,0.25,-1.17,5.8,3.68,2.07]
+      }
+    }
   }
 }

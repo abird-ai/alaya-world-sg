@@ -290,6 +290,18 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   `veil`. Water and seat paints stay in their existing finish slots.
   Geometry, including the spray pattern, needs physical review.
 
+**Skytrain crossing** (Airport 6): edit `transit.trestle` in
+[Jewel](jewel.json). Drawing profile 4 keeps only the flower details.
+- The decks at z = −4.3 and 0.45 m share a span, level and rail section.
+  Keep the decks and their camera margins clear of the water curtain.
+  Only the four pier loops block the floor. Move each pier with its
+  braces, outside the central aisle and the 6 m pool orbit.
+- The car row centres on deck 1. `load.bounds` must match the Skytrain
+  [detail](details.json); 9 cm of window trim projects beyond each side
+  of the body camera box. Move the row via `load.at`, not the model.
+  Placement and clearance changes require physical review. No riding
+  or walking on these decks.
+
 The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
 

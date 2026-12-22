@@ -223,14 +223,7 @@
     "hub": 1.72,
     "post": 0.56
   },
-  "atriumDetails": {
-    "schema": 3,
-    "chance": 0.29,
-    "flower": 0.136,
-    "track": 1.9,
-    "steel": 0.27,
-    "strut": 0.45
-  },
+  "atriumDetails": {"schema":4, "chance":0.29, "flower":0.136},
   "terminal": {
     "shaft": 4.32,
     "flute": 55,
