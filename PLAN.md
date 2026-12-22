@@ -4,6 +4,9 @@ Owner: Ālaya maintainers and future regional contributors.
 Stage: waterfront and residential walks integrated into one Solo island.
 Explicit visits only; no automatic arrivals or shared geography.
 
+[Independent world authoring](.agents/plans/world-isolation/README.md) ·
+[Local work and checks](.agents/plans/world-isolation/TODO.md) · [Plan index](.agents/plans/TODO.md)
+
 ## Scope and priority
 
 Start with [The Promontory, Marina Bay](districts/GEOGRAPHY.md#the-promontory-marina-bay).
