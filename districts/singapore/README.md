@@ -137,6 +137,15 @@ selection; preserve routes, frame and the single owner of each crossing.
 - `design`: vault, shop spacing, display, boats and signs are illustrative.
   Keep boats on straight wet reaches. In `transfer.lobby` the first point
   is relative to the frontage; the rest follow the curved aisle.
+- [Concourse 1](shoppes.json): each `doors` bank gives relative widths
+  and a stack in metres. For example, `[[2,3],1]` moves the theatre pier
+  to 40% of the opening. Check both sides, the camera and the central
+  approach around Rain Oculus. Move the lift station, left and right
+  together; keep the turn clear from each landing through the roof.
+- Set the street and wing shop cycles separately. `shops.rows` offsets
+  the two sides from B2 up. Keep arch ties and lights below the vault.
+  Place roof pots on the ±9 m edges. `court.windows` divides 12 bays
+  across three survey facets; keep both bridge openings clear.
 - `bridge`: follow eight directed SGR1 links and the indoor gap (leg 2).
   Check the roof overlap, hotel opening, 17 steps and level landing. The
   last footway has grade 1 but no bridge flag. Keep the route below open.
@@ -204,9 +213,11 @@ selection; preserve routes, frame and the single owner of each crossing.
   to the Promontory walk. Each `first` is the zero-based SGC2 index
   of the walk ring’s first vertex. Keep the 193 m bearing and 207 m
   roof separate. The deck does not obstruct the paths between towers.
-  `terrace` sets the bend and balcony reach. `cladding` sets lobby,
-  return and divider sections. Keep the `deck` rail and pool edge
-  continuous and the observation bow clear.
+  `cladding.ends` and `dividers` join [rail, along, normal] points in
+  metres. Use 0 for front, 1 for back. Keep offsets within one room
+  width and the fin depth. Override a tower’s `lobby` or a lookout’s
+  `room` locally. Keep the deck rail and pool edge continuous and the
+  observation bow clear.
 - [ArtScience Museum](skypark.json) → `museum`: retain the drum at
   the surveyed forecourt centre. `shell.flare` varies reach with
   gallery height. Check both skins, the skylights and the open path
