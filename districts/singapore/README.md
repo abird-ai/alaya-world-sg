@@ -264,8 +264,19 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   at each door; the latter wraps through zero. Only elevated courses cross
   the gaps. Check both entrances at both distances after edits.
 - Use RGB integers or the shared Jewel paint slots, plus `boutique` for
-  gallery members. The water, terraces and train still use the remaining
+  gallery members. Water, flower and train details still use the remaining
   [drawing](drawings.json) dimensions.
+
+**Planted banks** (Airport 4): edit `terraces.strip` in [Jewel](jewel.json).
+- Each of 33 stations joins [front x,z] to [back x,z] in metres from
+  (−1,5). The west placement mirrors x. Five steps cut each station at
+  increasing fractions; move the edges to change both planting and contact.
+  Stay inside the inner gallery, outside the central 16 m and more than
+  6 m beyond the pool. No access over the beds.
+- Runs [0,12) and [17,32) leave cells 12–16 open above the low ferns.
+  Slots 3 and 4 are canopy, 6 is understory. Keep each placement’s seed
+  to preserve its scatter when the spray or the opposite bank changes.
+  Change foliage and bloom colours without changing the leaf count.
 
 The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
