@@ -230,7 +230,8 @@ selection; preserve routes, frame and the single owner of each crossing.
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local World dev.57). Review the returned JSON; do not commit exports here.
+  (local World with Airport 8 support). Review the returned JSON;
+  do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
   [walk notices](../GEOGRAPHY.md). The editorial labels, camera framing
@@ -245,7 +246,23 @@ balconies, planted terraces, water curtain, guideways and train placement
 in [Jewel](jewel.json). Heights and radii are metres. The roof switches
 detail independently of the floor, bank and pot collision rings.
 
-**T1 passage** (Airport 2): local [x,z] from the T1 threshold, +z
+**Airport 8 · Hall 1.** Edit `rooms[0]` in [Jewel](jewel.json). Keep its
+origin [0,0], axis −1, 112 bays, two doors, T1 passage and pool. The eave
+sets the walking floor; the spring meets the first wall ring. `parts` is
+draw order. Use each kind at most once. Edit the shape under `model`,
+the plant rows under `beds` and the crystal link under `mounts`. Use
+integer RGB or declared slots for part paints; frit takes a hex colour.
+
+**Try a second hall.** In a local draft, append the entire
+[lantern pavilion](examples/lantern-hall.json) object to `rooms`.
+This original design is a fictional example, not a surveyed building or
+part of the selected city. Keep the annex within x = 12…60, z = 86…101 m,
+off the bowls and at most 12 m high. Use a perimeter and optional aisle. Walk
+from (32,84) to (32,99) and back; check the posts, pots and hanging lamps.
+[Assemble a local city](#assemble-a-local-city) for physical review.
+Adding, removing, moving or reordering parts is not a paint preview.
+
+**T1 passage**: local [x,z] from the T1 threshold, +z
 toward Jewel. Keep the 16 × 54 m limestone finish on existing ground.
 Leave the middle 10 m clear and fit beneath the 5.58 m road soffit.
 `porcelain` owns both the visible edges and the six barriers. `fascia`
@@ -253,10 +270,10 @@ and `skylight` share overhead 0, not a second floor. Change placements
 in `at`, not in a client loop. Recheck the route both ways after edits;
 geometry needs physical review even when the street packs are unchanged.
 
-**Concourse and galleries** (Airport 3): keep the T1 passage above.
+**Concourse and galleries**: keep the T1 passage above.
 Edit the plaza, planted caps, signs and repeated gallery members in
-[Jewel](jewel.json), not `drawings.atriumDetails` (profile 2).
-- `plaza.groups`: each bowl placement moves its edge, soil and tree rows
+[Jewel](jewel.json), not `drawings.atriumDetails`.
+- `plaza` → `model.groups`: each bowl moves its edge, soil and tree rows
   together. Keep the central 16 m free; do not overlap the floor or a
   neighbouring bowl. Tree slots 6 and 1 are the small and central plants.
 - `perimeter`: 112 bays around the walking floor regardless of roof detail.
@@ -264,10 +281,9 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   at each door; the latter wraps through zero. Only elevated courses cross
   the gaps. Check both entrances at both distances after edits.
 - Use RGB integers or the shared Jewel paint slots, plus `boutique` for
-  gallery members. Profile 2 keeps spray width with flower and train
-  details in [drawings](drawings.json) until Airport 5.
+  gallery members.
 
-**Planted banks** (Airport 4): edit `terraces.strip` in [Jewel](jewel.json).
+**Planted banks**: edit the `strip` part.
 - Each of 33 stations joins [front x,z] to [back x,z] in metres from
   (−1,5). The west placement mirrors x. Five steps cut each station at
   increasing fractions; move the edges to change both planting and contact.
@@ -278,7 +294,7 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   to preserve its scatter when the spray or the opposite bank changes.
   Change foliage and bloom colours without changing the leaf count.
 
-**Rain Vortex** (Airport 5): edit `fountain.basin` in [Jewel](jewel.json).
+**Rain Vortex**: edit the `basin` part.
 - Keep the 14.2 m pool radius on the first two rim courses. The same
   96-sided edge supplies the barrier, lip, skirt and 48 post locations.
   Inlays sit at grade. Neither the ledge nor the basin is walkable.
@@ -286,12 +302,11 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   at 40 m on the last span, not only at its tip. The centre follows the
   first roof course. Check both roof densities, entrances and pool paths.
 - Each spray group owns its seed, sheet count, spread, rise, foot and
-  sweep. Use drawing profile 3 without the old spray width or separate
-  `veil`. Water and seat paints stay in their existing finish slots.
+  sweep. Keep water and seat paints on the part.
   Geometry, including the spray pattern, needs physical review.
 
-**Skytrain crossing** (Airport 6): edit `transit.trestle` in
-[Jewel](jewel.json). Drawing profile 4 keeps only the flower details.
+**Skytrain crossing**: edit the `trestle` part. [Drawing](drawings.json)
+profile 4 keeps only the flower details.
 - The decks at z = −4.3 and 0.45 m share a span, level and rail section.
   Keep the decks and their camera margins clear of the water curtain.
   Only the four pier loops block the floor. Move each pier with its
@@ -302,7 +317,7 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   Placement and clearance changes require physical review. No riding
   or walking on these decks.
 
-**Roof and skywalks** (Airport 7): keep drawing profile 4.
+**Roof and skywalks**: keep drawing profile 4.
 - `roof` rings run from the oculus to the eave. Edit the [section](jewel.json)
   with the pane schedule. Move `spring` with the zero-based gallery join
   if adding or removing rings. Keep this ring centred over the inner wall,
@@ -310,7 +325,7 @@ Edit the plaza, planted caps, signs and repeated gallery members in
 - `lip` gives rise, depth and paint. `lift` separates frit from the panes.
   `ribs` gives drop, paint and visibility (near, both or none). Keep both
   densities within 6,144 quads each. Review both entrances at both distances.
-- `galleries.links.at` translates the crystal link by [x,y,z] in metres
+- `detail` → `mounts.at`: translate the crystal link by [x,y,z] in metres
   before mirroring x by the fourth value (−1 west, +1 east). Match
   `bounds` to the [model](details.json). Keep the links overhead, off the
   central aisle. No new walking surface. Geometry changes need physical review.
@@ -341,7 +356,8 @@ Group `launch` with Marina Bay and `regatta` with Kallang. Their hulls run
 stern to bow; the circuit still sets team colours. Keep `coach` in the
 shared root: the same bus can cross several areas.
 
-Use World dev.57 and the matching portable Solo host:
+For finish edits, use an Airport 8 compiler and a portable Solo host
+already built with the matching physical selection:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
     bun --no-env-file --no-install "$host/serve.js" --city "$work/sg.bin"
@@ -353,7 +369,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.57 CLI from outside the proposed checkout:
+Run the trusted Airport 8 World CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 
