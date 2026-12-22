@@ -224,8 +224,7 @@
     "post": 0.56
   },
   "atriumDetails": {
-    "schema": 2,
-    "spray": 0.42,
+    "schema": 3,
     "chance": 0.29,
     "flower": 0.136,
     "track": 1.9,

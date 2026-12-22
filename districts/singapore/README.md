@@ -264,8 +264,8 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   at each door; the latter wraps through zero. Only elevated courses cross
   the gaps. Check both entrances at both distances after edits.
 - Use RGB integers or the shared Jewel paint slots, plus `boutique` for
-  gallery members. Water, flower and train details still use the remaining
-  [drawing](drawings.json) dimensions.
+  gallery members. Profile 2 keeps spray width with flower and train
+  details in [drawings](drawings.json) until Airport 5.
 
 **Planted banks** (Airport 4): edit `terraces.strip` in [Jewel](jewel.json).
 - Each of 33 stations joins [front x,z] to [back x,z] in metres from
@@ -277,6 +277,18 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   Slots 3 and 4 are canopy, 6 is understory. Keep each placement’s seed
   to preserve its scatter when the spray or the opposite bank changes.
   Change foliage and bloom colours without changing the leaf count.
+
+**Rain Vortex** (Airport 5): edit `fountain.basin` in [Jewel](jewel.json).
+- Keep the 14.2 m pool radius on the first two rim courses. The same
+  96-sided edge supplies the barrier, lip, skirt and 48 post locations.
+  Inlays sit at grade. Neither the ledge nor the basin is walkable.
+- Fall rows [height, radius] start in the water. Match the 5.5 m opening
+  at 40 m on the last span, not only at its tip. The centre follows the
+  first roof course. Check both roof densities, entrances and pool paths.
+- Each spray group owns its seed, sheet count, spread, rise, foot and
+  sweep. Use drawing profile 3 without the old spray width or separate
+  `veil`. Water and seat paints stay in their existing finish slots.
+  Geometry, including the spray pattern, needs physical review.
 
 The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
