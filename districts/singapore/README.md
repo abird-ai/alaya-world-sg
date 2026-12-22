@@ -302,6 +302,19 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   Placement and clearance changes require physical review. No riding
   or walking on these decks.
 
+**Roof and skywalks** (Airport 7): keep drawing profile 4.
+- `roof` rings run from the oculus to the eave. Edit the [section](jewel.json)
+  with the pane schedule. Move `spring` with the zero-based gallery join
+  if adding or removing rings. Keep this ring centred over the inner wall,
+  the eave at the walking-floor boundary and the opening on the fall.
+- `lip` gives rise, depth and paint. `lift` separates frit from the panes.
+  `ribs` gives drop, paint and visibility (near, both or none). Keep both
+  densities within 6,144 quads each. Review both entrances at both distances.
+- `galleries.links.at` translates the crystal link by [x,y,z] in metres
+  before mirroring x by the fourth value (−1 west, +1 east). Match
+  `bounds` to the [model](details.json). Keep the links overhead, off the
+  central aisle. No new walking surface. Geometry changes need physical review.
+
 The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
 
