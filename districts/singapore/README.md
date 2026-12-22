@@ -244,6 +244,15 @@ Edit concentric roof courses, pane cadence and frit, concourse, landings,
 balconies, planted terraces, water curtain, guideways and train placement
 in [Jewel](jewel.json). Heights and radii are metres. The roof switches
 detail independently of the floor, bank and pot collision rings.
+
+**T1 passage** (Airport 2): local [x,z] from the T1 threshold, +z
+toward Jewel. Keep the 16 × 54 m limestone finish on existing ground.
+Leave the middle 10 m clear and fit beneath the 5.58 m road soffit.
+`porcelain` owns both the visible edges and the six barriers. `fascia`
+and `skylight` share overhead 0, not a second floor. Change placements
+in `at`, not in a client loop. Recheck the route both ways after edits;
+geometry needs physical review even when the street packs are unchanged.
+
 The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
 

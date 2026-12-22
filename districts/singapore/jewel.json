@@ -32,7 +32,26 @@
   "veil": [[0.12,3.8],[1.2,3.38],[7,3.62],[18,3.9],[27,4.25],[35,4.74],[39,5.12],[40.15,5.52]],
   "forecourt": {"west":-70,"east":70,"north":62,"south":102},
   "planters": [11,27,47,64],
-  "columns": [-116,-96,-79],
+  "passage": {
+    "schema": 1,
+    "overheads": [[-7.5,3.97,0,7.5,4.18,45.3]],
+    "groups": [
+      {"id":"limestone","layer":"grade","at":[[0,0]],"parts":[
+        {"kind":"slab","base":[{"x":-8,"z":0},{"x":8,"z":0},{"x":8,"z":54},{"x":-8,"z":54}],"y":0.011,"color":13288884}
+      ]},
+      {"id":"porcelain","layer":"solid","at":[[-6.73,4],[-6.73,24],[-6.73,41],[6.73,4],[6.73,24],[6.73,41]],"parts":[
+        {"kind":"edge","base":{"center":{"x":0,"z":0},"radius":0.33,"sides":8},"y":4.1,"depth":4.15,"color":"pearl"}
+      ]},
+      {"id":"fascia","layer":0,"at":[[0,0]],"parts":[
+        {"kind":"slab","base":[{"x":-7.5,"z":0},{"x":7.5,"z":0},{"x":7.5,"z":45.3},{"x":-7.5,"z":45.3}],"y":4.18,"color":"pearl"},
+        {"kind":"edge","base":[{"x":-7.5,"z":0},{"x":7.5,"z":0},{"x":7.5,"z":45.3},{"x":-7.5,"z":45.3}],"y":4.18,"depth":0.21,"color":"iron"}
+      ]},
+      {"id":"skylight","layer":0,"at":[[0,0],[0,5],[0,10],[0,15],[0,20],[0,25],[0,30],[0,35],[0,40]],"parts":[
+        {"kind":"sheet","a":{"x":-6.8,"y":4,"z":0},"b":{"x":6.8,"y":4,"z":0},"c":{"x":6.8,"y":4,"z":5},"d":{"x":-6.8,"y":4,"z":5},"finish":"rooflight","bays":2,"color":"pearl"},
+        {"kind":"rod","a":{"x":-6.8,"y":3.94,"z":0},"b":{"x":6.8,"y":3.94,"z":0},"radius":0.09,"color":"iron"}
+      ]}
+    ]
+  },
   "tracks": [-4.3,0.45],
   "piers": [-61,-28,28,61],
   "banks": {"radius":31,"pitch":9,"depth":30,"step":4.7,"offset":5,"arc":1.29},
@@ -67,10 +86,9 @@
     "frit": { "from": 17, "coverage": [3,4,5,6,7], "period": 13, "advance": 7, "paint": "#b5d6e0" }
   },
   "concourse": {
-    "floor": "#d7d4c7", "paving": "#cfc6ad", "link": "#cac5b4",
+    "floor": "#d7d4c7", "paving": "#cfc6ad",
     "inlay": { "offset": 12, "width": 0.22, "start": 72, "end": 100 },
-    "pots": { "row": 82, "radius": 2.56, "height": 0.96, "paint": "#b59f85", "soil": "#687347" },
-    "colonnade": { "offset": 6.73, "radius": 0.33, "height": 4.1, "half": 7.5, "glass": 6.8, "pitch": 5 }
+    "pots": { "row": 82, "radius": 2.56, "height": 0.96, "paint": "#b59f85", "soil": "#687347" }
   },
   "galleries": {
     "innerCourse": 16, "storey": 6, "underside": "#bdb6a7", "glazing": "#f5e5bf",
