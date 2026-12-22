@@ -253,6 +253,20 @@ and `skylight` share overhead 0, not a second floor. Change placements
 in `at`, not in a client loop. Recheck the route both ways after edits;
 geometry needs physical review even when the street packs are unchanged.
 
+**Concourse and galleries** (Airport 3): keep the T1 passage above.
+Edit the plaza, planted caps, signs and repeated gallery members in
+[Jewel](jewel.json), not `drawings.atriumDetails` (profile 2).
+- `plaza.groups`: each bowl placement moves its edge, soil and tree rows
+  together. Keep the central 16 m free; do not overlap the floor or a
+  neighbouring bowl. Tree slots 6 and 1 are the small and central plants.
+- `perimeter`: 112 bays around the walking floor regardless of roof detail.
+  Ring 1 meets roof course 16. Spans [54,4] and [110,4] omit four wall bays
+  at each door; the latter wraps through zero. Only elevated courses cross
+  the gaps. Check both entrances at both distances after edits.
+- Use RGB integers or the shared Jewel paint slots, plus `boutique` for
+  gallery members. The water, terraces and train still use the remaining
+  [drawing](drawings.json) dimensions.
+
 The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
 

@@ -224,15 +224,7 @@
     "post": 0.56
   },
   "atriumDetails": {
-    "brace": 0.16,
-    "cross": 0.125,
-    "soffit": 0.74,
-    "depth": 0.75,
-    "base": 0.19,
-    "rail": 1.11,
-    "grip": 0.085,
-    "post": 1.1,
-    "rod": 0.04,
+    "schema": 2,
     "spray": 0.42,
     "chance": 0.29,
     "flower": 0.136,
