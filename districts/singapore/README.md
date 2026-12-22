@@ -230,7 +230,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local World with Airport 8 support). Review the returned JSON;
+  (local World with Airport 9 support). Review the returned JSON;
   do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and
@@ -246,7 +246,29 @@ balconies, planted terraces, water curtain, guideways and train placement
 in [Jewel](jewel.json). Heights and radii are metres. The roof switches
 detail independently of the floor, bank and pot collision rings.
 
-**Airport 8 · Hall 1.** Edit `rooms[0]` in [Jewel](jewel.json). Keep its
+**Airport 9 · terminal fitout.** Edit `fitout` in [airport.json](airport.json).
+Keep the four IDs in hall order. Each threshold is [0,0]; +z points
+inside, x runs across the frontage. Distances are metres.
+
+- `entrance.gap` gives signed jamb positions. Match T1 to the passage.
+  Keep the centre 10 m clear. Set `canopy.reach` outward, `pitch` across
+  the ceiling and `drop` for camera clearance below it. Keep T1’s window;
+  allow at least `row + 3` m behind the other aisle stops for planting.
+- A bay lists [fixture, dx, dz]. Place it in a wing’s `runs` with
+  [bay, [[x,z], …]]. A side of −1 mirrors both x and dx. Order matters.
+  Use a single side for the rear pot. No legacy row or column pitches.
+  To try a new layout, change T1’s second waiting anchor from [6.8,52]
+  to [24,52]. On **both** sides check that the old row clears and the
+  new seats block walking. Check the suspended displays from below.
+- `tower.flutes` indexes the shaft ring; ledges give [height,radius].
+  Give each stand a bridge or `null`. Each bridge lists two x offsets
+  along the apron edge, then two [x,z] pairs in aircraft coordinates,
+  flattened. Gear and doors use the aircraft frame. Check from the
+  viewing gallery. The apron stays closed.
+- [Assemble a local city](#assemble-a-local-city) for layout changes.
+  Walk each entrance both ways. Check the T1 passage through to Jewel.
+
+**Jewel · Hall 1.** Edit `rooms[0]` in [Jewel](jewel.json). Keep its
 origin [0,0], axis −1, 112 bays, two doors, T1 passage and pool. The eave
 sets the walking floor; the spring meets the first wall ring. `parts` is
 draw order. Use each kind at most once. Edit the shape under `model`,
@@ -356,7 +378,7 @@ Group `launch` with Marina Bay and `regatta` with Kallang. Their hulls run
 stern to bow; the circuit still sets team colours. Keep `coach` in the
 shared root: the same bus can cross several areas.
 
-For finish edits, use an Airport 8 compiler and a portable Solo host
+For finish edits, use an Airport 9 compiler and a portable Solo host
 already built with the matching physical selection:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
@@ -369,7 +391,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted Airport 8 World CLI from outside the proposed checkout:
+Run the trusted Airport 9 World CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 
