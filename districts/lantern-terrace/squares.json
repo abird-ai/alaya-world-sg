@@ -1,0 +1,28 @@
+{
+  "schema":1,
+  "sites":[
+    {
+      "focus":{"x":2106,"z":7774},"range":435,"centers":[{"x":2106,"z":7774}],
+      "angle":0,"radius":3.2,"height":9.5,"model":"lotus-light",
+      "paint":{"stone":"#f3d7a9","jade":"#157b7c","gold":"#ffbb43","rose":"#f55461","blush":"#ffac8b","pearl":"#ffdf90"},
+      "grove":{
+        "centers":[
+          {"x":2095,"z":7766},{"x":2117,"z":7766},
+          {"x":2095,"z":7776},{"x":2117,"z":7776},
+          {"x":2095,"z":7786},{"x":2117,"z":7786}
+        ],
+        "height":11,"form":1,"detail":120
+      }
+    },
+    {
+      "focus":{"x":2106,"z":7784},"range":435,"centers":[{"x":2099,"z":7780},{"x":2099,"z":7788}],
+      "angle":0,"radius":0.1,"height":6.4,"pole":{"width":0.11,"color":"#95592f"},
+      "model":"forked-silk","paint":{"trim":"#ffc449","silk":"#078988","sun":"#ffdd84"}
+    },
+    {
+      "focus":{"x":2106,"z":7784},"range":435,"centers":[{"x":2113,"z":7780},{"x":2113,"z":7788}],
+      "angle":3.141592653589793,"radius":0.1,"height":6.4,"pole":{"width":0.11,"color":"#95592f"},
+      "model":"forked-silk","paint":{"trim":"#ffc449","silk":"#078988","sun":"#ffdd84"}
+    }
+  ]
+}

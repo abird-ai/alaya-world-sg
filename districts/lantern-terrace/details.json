@@ -1,4 +1,49 @@
 {
+  "lotus-light": {
+    "place":"lantern-lotus",
+    "model":{
+      "schema":3, "bounds":[-3.2,0,-3.2,3.2,9.5,3.2], "budget":384,
+      "slots":["stone","jade","gold","rose","blush","pearl"],
+      "parts":[
+        {"kind":"drum","a":[0,0,0],"b":[0,0.46,0],"radius":3.2,"top":3.2,"sides":12,"cap":true,"color":"stone"},
+        {"kind":"drum","a":[0,0.46,0],"b":[0,0.92,0],"radius":2.75,"top":2.75,"sides":12,"cap":true,"color":"jade"},
+        {"kind":"drum","a":[0,0.92,0],"b":[0,1.1,0],"radius":2.35,"top":2.35,"sides":12,"cap":true,"color":"gold"},
+        {"kind":"drum","a":[0,1.1,0],"b":[0,2.2,0],"radius":1.8,"top":0.84,"sides":12,"cap":false,"color":"stone"},
+        {"kind":"drum","a":[0,2.2,0],"b":[0,2.46,0],"radius":1.12,"top":1.12,"sides":12,"cap":true,"color":"gold"},
+        {"kind":"drum","a":[0,2.46,0],"b":[0,4.72,0],"radius":0.89,"top":0.85,"sides":12,"cap":false,"color":"jade"},
+        {"count":3,"step":[0,0.4,0],"members":[
+          {"kind":"drum","a":[0,3.2,0],"b":[0,3.31,0],"radius":0.93,"top":0.93,"sides":12,"cap":false,"finish":"glow","color":"gold"}
+        ]},
+        {"kind":"drum","a":[0,4.72,0],"b":[0,5.2,0],"radius":0.89,"top":1.65,"sides":12,"cap":true,"color":"gold"},
+        {"kind":"radial","count":12,"profile":[[0.75,0,4.7],[1.96,-0.28,5.55],[3.1,0,6.45],[1.96,0.28,5.55]],"color":"rose"},
+        {"kind":"radial","count":12,"profile":[[0.9,0.26,4.96],[1.62,-0.03,5.88],[2.57,0.26,7.25],[1.62,0.55,5.88]],"color":"blush"},
+        {"kind":"radial","count":12,"profile":[[0.82,0,5.14],[1.28,-0.32,6.45],[1.68,0,7.73],[1.28,0.32,6.45]],"color":"rose"},
+        {"kind":"drum","a":[0,6,0],"b":[0,7.17,0],"radius":0.46,"top":1.36,"sides":20,"cap":false,"finish":"glow","color":"pearl"},
+        {"kind":"drum","a":[0,7.17,0],"b":[0,8.14,0],"radius":1.36,"top":1.36,"sides":20,"cap":false,"finish":"glow","color":"pearl"},
+        {"kind":"drum","a":[0,8.14,0],"b":[0,8.77,0],"radius":1.36,"top":0.92,"sides":20,"cap":false,"finish":"glow","color":"pearl"},
+        {"kind":"drum","a":[0,8.77,0],"b":[0,9.12,0],"radius":0.92,"top":0.15,"sides":20,"cap":true,"finish":"glow","color":"pearl"}
+      ]
+    }
+  },
+  "forked-silk": {
+    "place":"lantern-lotus",
+    "model":{
+      "schema":3, "bounds":[-0.2,4.1,-0.2,3,6.4,0.2], "budget":32,
+      "slots":["trim","silk","sun"],
+      "parts":[
+        {"kind":"drum","a":[0,6.11,0],"b":[0,6.39,0],"radius":0.19,"top":0.06,"sides":8,"cap":true,"color":"trim"},
+        {"kind":"rim","a":[0,6,0],"b":[2.04,5.8,0],"depth":1.5,"color":"silk"},
+        {"kind":"triangle","a":[2.04,5.8,0],"b":[2.04,5.05,0],"c":[3,5.72,0],"color":"silk"},
+        {"kind":"triangle","a":[2.04,5.05,0],"b":[2.04,4.3,0],"c":[3,4.22,0],"color":"silk"},
+        {"kind":"rim","a":[0,6.05,0.02],"b":[3,5.77,0.02],"depth":0.1,"color":"trim"},
+        {"kind":"rim","a":[0,4.55,0.02],"b":[3,4.27,0.02],"depth":0.1,"color":"trim"},
+        {"count":2,"step":[0,0,0.06],"members":[
+          {"kind":"triangle","a":[0.43,5.2,-0.03],"b":[1.13,4.66,-0.03],"c":[1.83,5.06,-0.03],"color":"sun"},
+          {"kind":"triangle","a":[0.43,5.2,-0.03],"b":[1.83,5.06,-0.03],"c":[1.13,5.62,-0.03],"color":"sun"}
+        ]}
+      ]
+    }
+  },
   "fan-inlay": {
     "place":"lantern-arch",
     "model":{
