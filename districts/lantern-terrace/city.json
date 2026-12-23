@@ -15,14 +15,14 @@
   "arrival": "lantern-door",
   "walkFrame": "lantern/walk-v1",
   "walks": [],
-  "highlights": ["lantern-door"],
+  "highlights": ["lantern-door","lantern-turn"],
   "prominent": [],
   "featured": [],
   "roadLabels": [],
   "labelScale": 1,
   "scene": "streets",
-  "visit": {"range":1900,"panorama":"open","waters":"none","trails":"none","levels":"lantern-door"},
+  "visit": {"range":1900,"panorama":"open","waters":"none","trails":"follow","levels":"lantern-door"},
   "layout": "layout.json",
-  "areas": {"hall":["layout.landing"]},
+  "areas": {"hall":["layout.landing"],"path":["layout.trails"]},
   "art": {"details":"details.json"}
 }

@@ -13,15 +13,18 @@ return and choose a bench. `/lantern/alcove` enters beside one seat.
   MIT. The [model](details.json) repeats at the [front piers](layout.json).
   Keep the approach and clearances when changing either.
 - [Grid and pack identities](city.json): `sg-streets-v1`, metres east/south.
-  Design height zero at street level. No bus or surveyed walk input.
+  Design height zero at street level. No bus or court walk input.
+  From `/lantern/turn` choose **Wander**. Follow the four mapped nodes
+  on Queen Elizabeth Walk (way 465146572, pack nodes 110555 → 110470).
+  The path guides movement only.
   [Source and terms](../../streets/README.md): roads, context and
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.63 and the approved pack directory:
+- At the regional root, use World dev.65 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 
 Local check: sector rejoin matched direct assembly. Desktop Solo verified
-the walk in, lift both ways, bench and return by map history. No device,
-Live or public qualification.
+the mapped turn, walk in, lift both ways and bench. No device, Live or
+public qualification.

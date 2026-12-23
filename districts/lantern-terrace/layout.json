@@ -3,6 +3,12 @@
   "frame": "sg-streets-v1",
   "ways": {},
   "groups": {},
+  "trails": {
+    "walk": {
+      "center": {"x":2220,"z":7870}, "range": 100, "closed": false,
+      "paths": [[465146572]], "ends": {"from":110555,"to":110470}, "offsets": []
+    }
+  },
   "landing": {
     "schema": 1,
     "start": {"x":2143,"z":7809},
