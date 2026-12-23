@@ -50,6 +50,12 @@ footprint west of the hall. Edit the [cart drawing](details.json) within
 its bounds; keep the entrance, lift and mapped walk clear. Stationary
 scenery only, with no bridge or boarding dependency.
 
+At `/lantern/kiln`, face the five clay storeys of [Kiln Court](masonry.json).
+A turquoise coping rims the 25 m roof. The `kiln` area selects one
+12-point wall by its first vertex. The finish is fictional; the outline
+and placement follow the map terms below. Repaint the wall, coping and
+roof without moving the building or adding an entrance.
+
 From `/lantern/print`, look across the street at a painted sun and
 layered waves. [Print row](rows.json) selects two 15 m walls by their
 first survey vertices. One corridor alternates murals and striped
@@ -70,14 +76,14 @@ rules fixed for paint edits.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.77 and the approved pack directory:
+- At the regional root, use World dev.78 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 
 Local check: sector rejoin matched direct assembly. Desktop Solo verified
-Coral Walk, Lotus Court, Jade Gate, the mapped turn, walk in, lift both
-ways and bench. All 1,197 walking samples along the flower rows stayed
+Kiln Court, Coral Walk, Lotus Court, Jade Gate, the mapped turn, walk in,
+lift both ways and bench. Walking and height matched at 7,296 samples
+around Kiln Court. All 1,197 walking samples along the flower rows stayed
 clear; contacts, trees and guidance matched the unplanted version.
-Separate edits to flower colors, petals and pennants, and river canopies
-reopened offline with their respective rollbacks. No mobile, Live or
-public qualification.
+Masonry, flowers, petals and pennants, and river canopy edits reopened
+offline with their respective rollbacks. No mobile, Live or public qualification.

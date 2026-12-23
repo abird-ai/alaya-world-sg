@@ -15,7 +15,7 @@
   "arrival": "lantern-door",
   "walkFrame": "lantern/walk-v1",
   "walks": [],
-  "highlights": ["lantern-door","lantern-turn","lantern-river","lantern-print","lantern-cart","lantern-fair","lantern-arch","lantern-lotus","lantern-bloom"],
+  "highlights": ["lantern-door","lantern-turn","lantern-river","lantern-print","lantern-cart","lantern-fair","lantern-arch","lantern-lotus","lantern-bloom","lantern-kiln"],
   "prominent": [],
   "featured": [],
   "roadLabels": [],
@@ -24,11 +24,11 @@
   "visit": {"range":1900,"panorama":"open","waters":"none","trails":"follow","levels":"lantern-door"},
   "layout": "layout.json",
   "areas": {"hall":["layout.landing"],"path":["layout.trails"],"river":["art.details.river-skiff"],"print":["art.rows"],
-    "bloom":["layout.borders"],
+    "bloom":["layout.borders"],"kiln":["art.masonry"],
     "lotus":["art.squares","art.details.lotus-light","art.details.forked-silk"],
     "arch":["art.gateways","art.details.fan-inlay","art.details.bell-light"],
     "fair":["art.marquees","art.details.silk-crest"],
     "parkland":["layout.parkland"],"cart":["art.stands","art.details.light-cart"]},
   "art": {"details":"details.json","rows":"rows.json","stands":"stands.json","marquees":"marquees.json","gateways":"gateways.json",
-    "squares":"squares.json"}
+    "squares":"squares.json","masonry":"masonry.json"}
 }

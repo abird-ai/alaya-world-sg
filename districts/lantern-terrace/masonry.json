@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "zones": [{
+    "bounds": {"west":1980,"north":7680,"east":2010,"south":7715},
+    "floor": 5, "drop": 0.68, "rise": 0.42,
+    "paint": {"wall":"#d47b53","coping":"#2c827d","roof":"#862f29"}
+  }]
+}
