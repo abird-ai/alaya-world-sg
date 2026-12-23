@@ -9,6 +9,12 @@ benches face the entrance. Three planted banks flank the hall.
 From `/lantern/front`, walk straight to the lift; visit the garden roof,
 return and choose a bench. `/lantern/alcove` enters beside one seat.
 
+From `/lantern/arch`, pass under [Jade Gate](gateways.json) and
+follow five strings of amber bells south to the hall. One tiled bay,
+no side wings or bridge. The two posts are solid. Keep the opening
+and wire layout fixed when editing the [fan inlay and bell](details.json)
+in the `arch` area.
+
 At `/lantern/fair`, walk under the glowing ribbed lantern and five
 strings of pennants. The aisle ends before the existing lift shaft;
 enter the hall from the front. The [marquee](marquees.json) fixes two
@@ -39,8 +45,9 @@ awnings; a second block uses awnings only. The façades are fictional.
 They add no entries or walking surfaces. Keep the bounds and selection
 rules fixed for paint edits.
 
-- Original layout, finishes, lanterns, fair sign, cart, skiffs, names and text: Ālaya contributors,
-  MIT. The [model](details.json) repeats at the [front piers](layout.json).
+- Original layout, finishes, lanterns, gate, inlay, fair sign, cart,
+  skiffs, names and text: Ālaya contributors, MIT. The [hall lantern](details.json)
+  repeats at the [front piers](layout.json).
   Keep the approach and clearances when changing either.
 - [Grid and pack identities](city.json): `sg-streets-v1`, metres east/south.
   Design height zero at street level. No bus or court walk input.
@@ -51,11 +58,11 @@ rules fixed for paint edits.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.74 and the approved pack directory:
+- At the regional root, use World dev.75 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 
 Local check: sector rejoin matched direct assembly. Desktop Solo verified
-the mapped turn, walk in, lift both ways and bench. A separate river
-canopy edit and rollback restored the respective entry meshes offline
+Jade Gate, the mapped turn, walk in, lift both ways and bench. A separate
+river canopy edit and rollback restored the respective entry meshes offline
 without a new client. No mobile, Live or public qualification.

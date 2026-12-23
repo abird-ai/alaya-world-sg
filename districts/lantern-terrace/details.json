@@ -1,4 +1,42 @@
 {
+  "fan-inlay": {
+    "place":"lantern-arch",
+    "model":{
+      "schema":3, "bounds":[-2.2,6.16,1.12,2.2,7.49,1.26], "budget":48,
+      "slots":["jade","gold","silk"],
+      "parts":[
+        {"kind":"box","a":[-2.18,6.18,1.12],"b":[2.18,6.24,1.16],"color":"gold"},
+        {"kind":"box","a":[-2.18,7.37,1.12],"b":[2.18,7.43,1.16],"color":"gold"},
+        {"kind":"box","a":[-2.18,6.24,1.12],"b":[-2.12,7.37,1.16],"color":"gold"},
+        {"kind":"box","a":[2.12,6.24,1.12],"b":[2.18,7.37,1.16],"color":"gold"},
+        {"kind":"triangle","a":[0,6.34,1.16],"b":[-0.68,6.88,1.16],"c":[-0.86,6.5,1.16],"color":"jade"},
+        {"kind":"triangle","a":[0,6.34,1.16],"b":[-0.23,7.18,1.16],"c":[-0.65,6.97,1.16],"color":"gold"},
+        {"kind":"triangle","a":[0,6.34,1.16],"b":[0.16,7.23,1.16],"c":[-0.16,7.23,1.16],"color":"silk"},
+        {"kind":"triangle","a":[0,6.34,1.16],"b":[0.65,6.97,1.16],"c":[0.23,7.18,1.16],"color":"gold"},
+        {"kind":"triangle","a":[0,6.34,1.16],"b":[0.86,6.5,1.16],"c":[0.68,6.88,1.16],"color":"jade"},
+        {"count":2,"step":[2.88,0,0],"members":[
+          {"kind":"triangle","a":[-1.82,6.8,1.16],"b":[-1.44,6.59,1.16],"c":[-1.06,6.8,1.16],"color":"gold"},
+          {"kind":"triangle","a":[-1.82,6.8,1.16],"b":[-1.06,6.8,1.16],"c":[-1.44,7.01,1.16],"color":"jade"}
+        ]}
+      ]
+    }
+  },
+  "bell-light": {
+    "place":"lantern-arch",
+    "model":{
+      "schema":3, "bounds":[-0.48,-1.44,-0.48,0.48,0.22,0.48], "budget":72,
+      "slots":["band","light","tassel","gold"],
+      "parts":[
+        {"kind":"rod","a":[0,-1.38,0],"b":[0,-1,0],"radius":0.05,"color":"tassel"},
+        {"kind":"drum","a":[0,-1.07,0],"b":[0,-0.98,0],"radius":0.21,"top":0.21,"sides":10,"cap":false,"color":"gold"},
+        {"kind":"drum","a":[0,-0.98,0],"b":[0,-0.87,0],"radius":0.45,"top":0.47,"sides":10,"cap":false,"color":"band"},
+        {"kind":"drum","a":[0,-0.87,0],"b":[0,-0.35,0],"radius":0.47,"top":0.29,"sides":10,"cap":false,"finish":"glow","color":"light"},
+        {"kind":"drum","a":[0,-0.35,0],"b":[0,-0.26,0],"radius":0.3,"top":0.27,"sides":10,"cap":false,"color":"band"},
+        {"kind":"drum","a":[0,-0.26,0],"b":[0,-0.15,0],"radius":0.27,"top":0.13,"sides":10,"cap":true,"color":"gold"},
+        {"kind":"rod","a":[0,-0.18,0],"b":[0,0.12,0],"radius":0.055,"color":"gold"}
+      ]
+    }
+  },
   "silk-crest": {
     "place":"lantern-fair",
     "model":{
