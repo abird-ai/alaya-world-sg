@@ -14,6 +14,13 @@ model repeats with three silk colors. The skiffs sit on mapped water,
 not the walk or the hall floor. Change the canopy within its mount;
 do not move the boat or alter the entrance in a drawing edit.
 
+From `/lantern/print`, look across the street at a painted sun and
+layered waves. [Print row](rows.json) selects two 15 m walls by their
+first survey vertices. One corridor alternates murals and striped
+awnings; a second block uses awnings only. The façades are fictional.
+They add no entries or walking surfaces. Keep the bounds and selection
+rules fixed for paint edits.
+
 - Original layout, finishes, lanterns, skiffs, names and text: Ālaya contributors,
   MIT. The [model](details.json) repeats at the [front piers](layout.json).
   Keep the approach and clearances when changing either.
@@ -26,7 +33,7 @@ do not move the boat or alter the entrance in a drawing edit.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.68 and the approved pack directory:
+- At the regional root, use World dev.70 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 
