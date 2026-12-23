@@ -415,9 +415,11 @@ balconies, planted terraces, water curtain, guideways and train placement
 in [Jewel](jewel.json). Heights and radii are metres. The roof switches
 detail independently of the floor, bank and pot collision rings.
 
-**Airport 9 · terminal fitout.** Edit `fitout` in [airport.json](airport.json).
-Keep the four IDs in hall order. Each threshold is [0,0]; +z points
-inside, x runs across the frontage. Distances are metres.
+**Airport 10 · terminal fitout.** [Changi](airport.json) owns four
+surveyed halls. Keep T1 first for the covered approach. Match each
+`place` to its interior in `fitout.terminals` (schema 2), not by array
+position. Hall IDs select the four [concourse signs](city.json).
+Each threshold is [0,0]; +z points inside, x across the frontage, in metres.
 
 - `entrance.gap` gives signed jamb positions. Match T1 to the passage.
   Keep the centre 10 m clear. Set `canopy.reach` outward, `pitch` across
@@ -560,7 +562,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted Airport 9 World CLI from outside the proposed checkout:
+Run the trusted World dev.66 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 
