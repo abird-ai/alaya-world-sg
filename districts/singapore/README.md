@@ -48,12 +48,76 @@ selection; preserve routes, frame and the single owner of each crossing.
   their original rings; reserve the dog lawn and Marine Cove slides.
   Review Parkland Green and Lagoon Food Village outlines, serving edges,
   signs and roof spans together. Menu lettering is illustrative.
+- Coast 3–6: `furniture.landing` is walk index 172, the Bedok Jetty root.
+  Do not move the survey for a design change. Check signs, shade and
+  both shelters against the full walk and pier, not just its vertices.
+  In `track`, lamps, inland tree forms, seaward seats and fallback palms
+  repeat independently from station zero on each cycleway. A blocked
+  seat can fall back to a palm; `none` does not force a clearing.
+- `shelter.posts` gives circle radius, column radius and top in metres.
+  `contact` pairs radius with height; `camera` gives half-span, bottom
+  and top. Keep the roof aligned with [parkDetails](drawings.json).
+  `seated:false` omits only the central table. Table rows give offset,
+  height and half-depth; keep an open aisle to the posts.
+- Coast 4–6: [Parkland Green and Lagoon Food Village](coast.json) use
+  `fronts` triples [edge, signed count, first]. Count forward from the
+  first survey vertex, starting at zero. Positive counts are cafés or
+  stalls, negative counts are screened shop windows. Leave walls out.
+  `first` starts the canvas, lettering and display cycles independently
+  of map coordinates. Keep one `stall.service` entry per dish.
+- Set the recess depths in [hawker](drawings.json). `arcades.return`
+  adds clearance at both ends. Café lamp positions, trough and bar
+  lengths and the stall display split are fractions of a bay. Keep
+  counters inside the measured building. Check both sides of the
+  market and the rising terrace roofs on a matching local Solo build.
+- Coast 5–6: [Marine Cove](coast.json) uses `playground.structure`.
+  Tower tiers are [top, finish] from the ground up. Match the posts,
+  contact and roof to the last tier. The two runs go against and along
+  the axis respectively. Each starts inside the tower, drops by `rise`
+  and ends at `landing`. Give increasing support fractions ending at 1.
+  Keep both slides on the mat, inside the play clearing.
+- In `planting.landscape`, `border.forms` cycles over the fixed shade
+  trees. Radius and flower cycles restart at each trunk. Keep the beds
+  outside the 15 m dog lawn. `scatter.mix` pairs increasing cumulative
+  shares (last 1) with tree forms 0–2. Scale is [base, spread].
+  Check fetch, both walking directions and the cycle crossing after edits.
+- Coast 6: pair [marine](coast.json) with [strand](drawings.json).
+  `sand.lip` and `wet` give the mean distance followed by amplitude and
+  frequency pairs (sine, cosine, sine). Keep `bands` ordered from wet
+  edge to dry sand. `granite.pace` gives first offset, minimum step and
+  spread; each layer gives offset and size as base/spread pairs.
+- Keep the 76 m channel clear of station centres. `formation.jitter`
+  is a base fraction and spread within each spacing interval. Use
+  radians for swing and heading. Fixed vessels must clear the shore,
+  pier and channel; generated rows skip the channel. Do not move the
+  mainland survey to adjust a silhouette.
+- Sailboat deck and rig heights use local grade except the submerged
+  hull offset. Ships scale about sea level. `hull.flare` gives keel
+  and belt fractions; `bridge` serves both tanker and cargo sections.
+  `cargo.hold` gives forward end, bridge gap and target pitch in metres.
+  Check sails, both ship types and the view from the hammerhead.
 - `scene: estuary`: [Estuary 1](layout.json) pairs local stop IDs and
   both reviewed walk destinations with window ranges, path widths, road
   finishes, cycling lanes, audience offsets and telescope limits.
   `walks` selects court destinations; `guides` selects the local place
   shown on the map and shared for each walk, not the area entrance.
   Keep the trail suffix decorative and never infer access from paint.
+- `estate: "apex"` in [layout](layout.json) pairs the [selected walk](walks.json)
+  with the [Monsoon exterior](../../library/monsoon/exterior.json) and
+  [Apex garden](../toa-payoh-apex/garden.json). Keep all three estate
+  fields in the Toa Payoh area. Edit the city design without rewriting
+  the standalone [Reader 3 court](../toa-payoh-apex/court.json).
+- Exterior dimensions in metres. Ground rails: height above grade,
+  outward offset, bay fraction, thickness, depth and finish. Plate
+  digits: side offset, rise, stroke, horizontal and vertical lengths.
+  Slats and crown posts use increasing fractions of opening height
+  and wall span respectively. Skip both sides of the 262–263 join.
+- Garden `starts`: zero-based Monsoon bay offsets in block order.
+  `tile` is a half-width; `path` is full width. Bed and rim pairs give
+  centre height and thickness. `contact` and `trunk` give half-width
+  and height. Tree forms and heights cycle independently after removing
+  beds near streets. Recheck the 166 m garden walk both ways, including
+  its start clear of the Lorong 6 cycleway.
 - Use way IDs, not street names, for `groups.scenic` (waterfront walks),
   `promenade` (Marina cycleways) and `coastTrack` (East Coast cycleways).
   A way can also carry a separate deck role. `trails.coast.ends` starts
@@ -93,6 +157,18 @@ selection; preserve routes, frame and the single owner of each crossing.
 - `hill`: estimated Fort Canning terraces above the surrounding streets,
   not a surveyed elevation model. Keep the Tree Tunnel on a level bench,
   the reservoir summit enclosed and the two greens clear of planting.
+- `estuary.activity.journey`: telescope sight order, stage entry
+  (artist offset, audience spread and setback), gallery and crossing
+  views, hill and garden routes. A leg keeps whole segments in
+  [min,max) metres along its axis. Reverse travel follows the same
+  line. Zero half-width uses the mapped width on a single way. Exclude
+  the covered stair anchor and the southern turn onto the service road.
+- `fort.assembly`: keep the ordered ODbL ways with both stair landings,
+  passage approaches, Green and garden. Stair apron and branch are local
+  XZ metres from the well. Arch profiles: inner/outer half-width, top,
+  camera headroom. Negative moulding starts are relative to the crown.
+  Portals use fractions along the garden axis. Check the full climb,
+  masonry contact on both sides, verge planting and summit roofs together.
 - `reservoir`: MacRitchie shoreline and park keys, woods and planting
   areas. Dam endpoints follow the mapped way; ramps, cross-section,
   spillway and rest stops are estimates. Check both approaches and the
@@ -101,12 +177,74 @@ selection; preserve routes, frame and the single owner of each crossing.
   Paddle Lodge, sheds, planting, launch and boats. Keep the greens in
   the course clearing and the bridge approach free of lilies. The jetty
   and boats are scenery, not new accessible decks.
+- `lakeside.assembly`: pavilion radii in metres, rotation in radians,
+  open edge counted from zero, deck half-run/half-width along the spur.
+  Keep the support corners inside the post ring. Spillway walls are
+  offsets from the crest station. Tower rows: radius, top, thickness.
+  Fingers run out from the pier spine, bays along the first lodge edge.
+  Bunker extents share the exclusion outline. The woodland seed covers
+  the course border, forest and lawn in order, not the boats or lilies.
 - `fort`: match the historic buildings to their original footprints.
   Review Fort Canning Green, the Gothic Gates, the reflecting pools
   and the Raffles Garden landmarks together with the hill and paths.
 - `botanic`: match the gardens and five lakes before placing the stage,
   bandstand, Burkill Hall, Tanglin Gate, sundial and lake details. Leave
   Palm Valley, the orchid arches and wetland approach open.
+- `botanic.bandstand.pavilion`: Garden Pavilion 1. Keep way 171984349
+  in SGR1 order from the steps eastwards (ODbL). Neither the ornamental
+  stair nor the deck grants access. The octagon and timberwork share
+  radii, member sizes and counts with [symphony](drawings.json).
+- `base.steps`: count, start offset east, run, half-width, first height,
+  drop and riser depth in metres. `frame.panel`: end fraction of a bay,
+  upright count, top and rod radius. Keep the closing bay free of rails.
+  Roof boss and spire give radius, bottom and top above grade.
+- Station zero faces east. The hedge skips it; the flower border starts
+  and ends `gap` stations away. Keep the forecourt clear of scattered
+  trees. Tree radius and height use base/spread pairs. Edit `trees.seed`
+  for the ring, not [garden.seed](inland.json) for the surrounding park.
+  The latter continues the original sequence after nine accepted trees.
+  Changing the lawn, forecourt or border clearance affects park planting;
+  recheck the wider garden and both directions of the approach.
+- `botanic.stage.concert`: Concert 1. In [layout](layout.json), `lake: 1`
+  selects the second lake. Keep the complete shore footway 173623407
+  and all four Palm Valley service ways in SGR1 direction (ODbL).
+- `canopy.bays` runs front to back; `panels` in [symphony](drawings.json)
+  runs across the span. The drawing also serves the Bandstand. Order
+  `bands` by panel row. Lights: band, interval, radius, lower and upper
+  drops. For stays on each side, `first` and `step` give the start and
+  increment across and along the stage in metres. Riser `width` gives
+  initial half-width and loss per step. The fern and lily `bank` applies
+  only to the selected lake.
+- `palms.cycle`: outward shift in metres and height scale per accepted
+  bed. Zero scale skips the palm but keeps the bed and random draw.
+  Recheck shifted roots against paths and lawn. Changing `offset`,
+  `setback`, `gap`, `clear`, [garden.avenue](inland.json), avenue limits,
+  valley or park seed can replant the wider garden.
+- `botanic.walk`: Garden Walk 1. Keep the nine full [ways](layout.json)
+  in SGR1 direction (ODbL); write the sundial closing node only once.
+  Use the exterior hall approach, not the path through the solid hall.
+  Tanglin's two footways meet between the pillars. The barrier beyond
+  the gate remains closed. Keep bridge flags on the Ginger Garden,
+  Rain Forest and Learning Forest walks.
+- Space orchid arches from the start of way 528905428, using
+  [garden.arbor](inland.json) and segments starting inside `arbors`.
+  `half` is the distance to either post axis. `post` gives collision
+  radius, contact height and timber height; `arch` gives spring height,
+  rise and distant rib radius. Check both post rows against bends.
+  `flowers` gives near sprays, near blooms and distant blooms per spray.
+- `veranda.hall`: upper floor, eave and solid height. `cottage`: eave
+  and solid height. Both share plan scales (wall, eave, ridge), post
+  spacing and roof rise. Check the roof against each solid height.
+  `houses` controls glasshouses, shelters and galleries.
+- Gate posts use signed metres along the gate axis, radius and height.
+  The second and third flank the pedestrian opening. Dial tiers give
+  radius, top and depth. Keep the dial contact clear of the whole loop.
+- `ponds` selects the Ginger Garden pool, Swan Lake and Eco-Lake.
+  `falls.jets`: count, start offset, throw and lateral variation. Keep
+  every splash in the pool. `flock` shapes the bronze group; `birds`
+  shapes both swimming pairs. `bank` applies outside Symphony Lake.
+  `borders` changes flower geometry, not bed locations. Changing palm
+  probabilities in `trees` can replant the park; height edits do not.
 - `marina`: review Olympic Walk, the Merlion, Sands, Bay South, the Barrage
   and Kallang together. Match shoreline marks, Shoppes and Riverside
   frames to SGC2. The bridge follows SGR1 except inside the hotel. Keep
@@ -232,9 +370,17 @@ selection; preserve routes, frame and the single owner of each crossing.
   section. Only the gallery adds a skylight. `arching.frame` sets the
   rib offsets and ties. Review both sides of each conservatory from the
   water and at its sill. Judge bow and fan against the full arch, not
-  the outline’s vertex count.
-- `art.waterfront.grove`: keep the 23 SGC2 rings in 15 groups. The
-  other three Supertrees sit inside the Golden Garden path loops.
+  the outline’s vertex count. Set the below-grade depth in
+  `arching.sillDepth`. The four shelters share `shelter.section`:
+  keep the projecting rim below the contact height and overlapping
+  the wall head.
+- [Grove 1](waterfront.json): keep the 23 SGC2 rings in 15 groups.
+  Set each stem’s height, radius (metres or fraction of the widest
+  foot), tint and optional observation deck directly. Leave one ring
+  per group without `plinth`: it carries the stem. Preserve measured
+  `sourceHeight` even where it differs from the illustration.
+  The other three Supertrees have explicit feet inside the Golden Garden
+  path loops. Keep the north and south stays on their respective crowns.
   Match all three loops and the Skyway to SGR1 in travel order.
   The 22 m Skyway is scenic; keep the ground paths below open.
   Rail pairs are rise and thickness in metres; stay pitch counts samples.
@@ -243,11 +389,17 @@ selection; preserve routes, frame and the single owner of each crossing.
   metres, a radius scale such as `["stem",0.84,0.3]` or a height fraction
   such as `[0.65]`. Keep infill in `web`, after the planting. Check both
   spoke counts, gold and ordinary crowns, the main deck and the open court.
+- [Garden furnishing 1](marina-bay.json) → `gardens.furnishing`: keep
+  the planted island clear of both the landing and the turn to Dragonfly
+  Bridge. Sign elevations are above grade. Tree pairs are min/max heights;
+  border radius and height pairs are mean/amplitude. Each `mix` entry
+  sets the leaf colour and whether it flowers. Spray triples give lift
+  from the bed, reach and leaf count. Recheck the walk in both directions.
 - `city.json` → `art.waterfront` contains the illustrative sections,
   finishes, balcony rhythm, planting and lighting. Check pole contact
   beyond the visible light range, including East Coast and Bedok.
 - Build with `alaya-world --workspace <singapore-root> city singapore`
-  (local World with Airport 9 support). Review the returned JSON;
+  (local World with Airport 9 and Grove 1 support). Review the returned JSON;
   do not commit exports here.
 - Way selections, footprint keys, corrections and derived positions follow the
   [street source and ODbL terms](../../streets/README.md) and

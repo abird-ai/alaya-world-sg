@@ -40,7 +40,7 @@
     "fort-canning": ["layout.fort", "layout.hill", "layout.inland.hill", "art.palettes.canning",
       "art.palettes.canningStair", "art.palettes.canningTerrain", "art.drawings.tunnel",
       "art.palettes.tunnel", "art.drawings.summit", "art.palettes.summit"],
-    "toa-payoh": ["art.drawings.estate", "art.palettes.estate"]
+    "toa-payoh": ["layout.estate", "art.drawings.estate", "art.palettes.estate"]
   },
   "visit": {
     "range": 1900,

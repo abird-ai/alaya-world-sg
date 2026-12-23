@@ -359,6 +359,16 @@
     ]
   },
   "gardens": {
+    "furnishing":{
+      "schema":1,"island":6,
+      "sign":{"bottom":3.38,"top":4.24,"hang":4.2,"rail":5.07,"rod":0.032,"reverse":0.06},
+      "trees":{"low":[5,10],"tall":[8,17],"clear":2.5},
+      "border":{
+        "radius":[1.36,0.44],"height":[0.37,0.14],"top":0.73,"sides":7,"inset":0.62,"turn":2.4,
+        "leaves":[-0.17,0.95,5],"blooms":[0.13,0.34,4],"clear":1.6,"tree":2.1,"gap":4,
+        "mix":[["dark",true],["green",false],["green",true],["dark",true],["green",false],["green",true]]
+      }
+    },
     "canopy": {
       "range":650,"bed":4.25,"segments":48,"spokes":24,
       "planting":{"radius":3.4,"lift":0.56,"reach":1.36,"leaves":7},

@@ -87,6 +87,10 @@ rights from address data.
   **181 m** paved walk from (22, 60) to (0, −53), its rest point, planting
   and distant neighbourhood silhouettes are invented. No connection to
   Marina Bay or evidence of real pedestrian access.
+- The [city design](singapore/README.md) keeps that walk as its source.
+  It starts 15 m farther along the first leg, clear of Lorong 6, and
+  omits beds that overlap mapped paths or roads. The **166 m** city
+  walk ends at the same rest point.
 
 ## Working frames
 
