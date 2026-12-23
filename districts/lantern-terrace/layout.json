@@ -3,6 +3,7 @@
   "frame": "sg-streets-v1",
   "ways": {},
   "groups": {},
+  "parkland": "parkland.json",
   "trails": {
     "walk": {
       "center": {"x":2220,"z":7870}, "range": 100, "closed": false,

@@ -1,0 +1,14 @@
+{
+  "schema": 1, "seed": 23, "step": 17, "jitter": 4, "range": 285, "detail": 110, "minBoundsArea": 2200,
+  "zones": [
+    {"boxes":[{"west":2166,"north":7772,"east":2348,"south":7960}],
+      "height":10,"variation":2.2,"threshold":-0.42,"forms":[1,0,1]},
+    {"boxes":[{"west":2175,"north":7620,"east":2380,"south":7772}],
+      "height":12,"variation":3,"threshold":0.12,"forms":[0,2,0,1]}
+  ],
+  "clearings": [
+    {"center":{"x":2152,"z":7816},"halfWidth":31,"halfDepth":30},
+    {"center":{"x":2258,"z":7851},"halfWidth":14,"halfDepth":11},
+    {"center":{"x":2239,"z":7880},"halfWidth":14,"halfDepth":12}
+  ]
+}

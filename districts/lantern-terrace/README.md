@@ -9,6 +9,12 @@ benches face the entrance. Three planted banks flank the hall.
 From `/lantern/front`, walk straight to the lift; visit the garden roof,
 return and choose a bench. `/lantern/alcove` enters beside one seat.
 
+From `/lantern/turn`, follow Queen Elizabeth Walk between palms and
+broadleaf trees. [Parkland](parkland.json) places two belts on the
+mapped park, with a sparser canopy to the north. Keep the approach
+to the hall, the turn and the skiff view clear. The trunks are solid;
+changing the planting requires a new physical review.
+
 From `/lantern/river`, look across the three covered skiffs. One Detail 3
 model repeats with three silk colors. The skiffs sit on mapped water,
 not the walk or the hall floor. Change the canopy within its mount;
@@ -39,7 +45,7 @@ rules fixed for paint edits.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.72 and the approved pack directory:
+- At the regional root, use World dev.73 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 
