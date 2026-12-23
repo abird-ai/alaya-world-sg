@@ -1,0 +1,5 @@
+[
+  {"id":"lantern-terrace","name":"Lantern Terrace","path":"","entry":"lantern-door","icon":"leaf"},
+  {"id":"lantern-door","name":"Lantern Hall","path":"/front","start":{"view":{"lat":1.28943773,"lon":103.85265519},"heading":180},"camera":{"pitch":0.15,"lift":0.35,"distance":6},"icon":"landmark","caption":"Through the lanterns to the garden roof"},
+  {"id":"lantern-seat","name":"Lantern alcove","path":"/alcove","start":{"view":{"lat":1.2892668,"lon":103.85261026},"heading":180},"icon":"leaf","caption":"Sit inside the gallery"}
+]

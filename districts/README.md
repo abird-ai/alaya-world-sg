@@ -21,3 +21,6 @@ WGS84 vector layers. Keep corrections and original art separate.
 (MIT, Ālaya contributors). The 32 × 16 m two-tone courtyard, paired piers
 and stepped screen test repetition and a walk to a quiet seat. Local metres
 only, no surveyed features, imported data, selected district or Earth anchor.
+
+[Lantern Terrace](lantern-terrace/README.md) is a fictional walk-in hall
+and roof lift on the Singapore street grid. Local study only.
