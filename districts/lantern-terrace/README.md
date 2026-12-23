@@ -9,7 +9,12 @@ benches face the entrance. Three planted banks flank the hall.
 From `/lantern/front`, walk straight to the lift; visit the garden roof,
 return and choose a bench. `/lantern/alcove` enters beside one seat.
 
-- Original layout, finishes, lantern model, names and text: Ālaya contributors,
+From `/lantern/river`, look across the three covered skiffs. One Detail 3
+model repeats with three silk colors. The skiffs sit on mapped water,
+not the walk or the hall floor. Change the canopy within its mount;
+do not move the boat or alter the entrance in a drawing edit.
+
+- Original layout, finishes, lanterns, skiffs, names and text: Ālaya contributors,
   MIT. The [model](details.json) repeats at the [front piers](layout.json).
   Keep the approach and clearances when changing either.
 - [Grid and pack identities](city.json): `sg-streets-v1`, metres east/south.
@@ -21,10 +26,11 @@ return and choose a bench. `/lantern/alcove` enters beside one seat.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.65 and the approved pack directory:
+- At the regional root, use World dev.68 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 
 Local check: sector rejoin matched direct assembly. Desktop Solo verified
-the mapped turn, walk in, lift both ways and bench. No device, Live or
-public qualification.
+the mapped turn, walk in, lift both ways and bench. A separate river
+canopy edit and rollback restored the respective entry meshes offline
+without a new client. No mobile, Live or public qualification.

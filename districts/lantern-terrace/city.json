@@ -15,7 +15,7 @@
   "arrival": "lantern-door",
   "walkFrame": "lantern/walk-v1",
   "walks": [],
-  "highlights": ["lantern-door","lantern-turn"],
+  "highlights": ["lantern-door","lantern-turn","lantern-river"],
   "prominent": [],
   "featured": [],
   "roadLabels": [],
@@ -23,6 +23,6 @@
   "scene": "streets",
   "visit": {"range":1900,"panorama":"open","waters":"none","trails":"follow","levels":"lantern-door"},
   "layout": "layout.json",
-  "areas": {"hall":["layout.landing"],"path":["layout.trails"]},
+  "areas": {"hall":["layout.landing"],"path":["layout.trails"],"river":["art.details.river-skiff"]},
   "art": {"details":"details.json"}
 }
