@@ -1,0 +1,10 @@
+{
+  "schema":1,
+  "sites":[{
+    "model":"light-cart",
+    "center":{"x":2138,"z":7801}, "angle":0.46,
+    "focus":{"x":2138,"z":7801}, "range":460,
+    "contact":[2.1,3.5,3.75],
+    "paint":{"jade":"#146463","wood":"#502a25","gold":"#ffbc4c","vermilion":"#c63824","amber":"#fb7834","silk":"#ffae49"}
+  }]
+}

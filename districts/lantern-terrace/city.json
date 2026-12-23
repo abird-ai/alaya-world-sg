@@ -15,7 +15,7 @@
   "arrival": "lantern-door",
   "walkFrame": "lantern/walk-v1",
   "walks": [],
-  "highlights": ["lantern-door","lantern-turn","lantern-river","lantern-print"],
+  "highlights": ["lantern-door","lantern-turn","lantern-river","lantern-print","lantern-cart"],
   "prominent": [],
   "featured": [],
   "roadLabels": [],
@@ -23,6 +23,7 @@
   "scene": "streets",
   "visit": {"range":1900,"panorama":"open","waters":"none","trails":"follow","levels":"lantern-door"},
   "layout": "layout.json",
-  "areas": {"hall":["layout.landing"],"path":["layout.trails"],"river":["art.details.river-skiff"],"print":["art.rows"]},
-  "art": {"details":"details.json","rows":"rows.json"}
+  "areas": {"hall":["layout.landing"],"path":["layout.trails"],"river":["art.details.river-skiff"],"print":["art.rows"],
+    "cart":["art.stands","art.details.light-cart"]},
+  "art": {"details":"details.json","rows":"rows.json","stands":"stands.json"}
 }
