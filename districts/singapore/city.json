@@ -253,7 +253,7 @@
     }
   ],
   "art": {
-    "drawings": "drawings.json",
+    "drawings": "art/drawings.json",
     "lettering": {
       "hotel": ["THE FULLERTON HOTEL"],
       "gate": ["Singapore Botanic Gardens", "Tanglin Gate"],
@@ -276,8 +276,8 @@
       "shops": ["O R R I S", "ATELIER", "K O P I", "Paper & Ink", "G A L L E R Y"],
       "entry": ["THE SHOPPES"]
     },
-    "details": "details.json",
-    "waterfront": "waterfront.json",
+    "details": "art/details.json",
+    "waterfront": "marina-bay/waterfront.json",
     "palettes": {
       "coach": {
         "body":"#9cca40","dark":"#19242b","rubber":"#14191c","silver":"#c8d4d1","roof":"#e1e3d5",
@@ -555,6 +555,6 @@
       "shoppes": {"bronze":"#b8935b","ivory":"#fff1d8","rail":"#282e33","light":"#ffdc9e"},
       "terrace": {"graphite":"#283e46","alloy":"#b5c7ca","bronze":"#cb9651","wood":"#935733"}
     },
-    "skypark": "skypark.json"
+    "skypark": "marina-bay/skypark.json"
   }
 }

@@ -1,20 +1,28 @@
 # Singapore city selection
 
+Start at [city.json](city.json) and [layout.json](layout.json).
+Even inside a site folder, file references start here in `singapore/`.
+Use [Changi](changi/) for terminals and Jewel, [Marina Bay](marina-bay/)
+for waterfront architecture and [inland](inland/) for the shared survey,
+[Fort Canning](inland/fort-canning.json), [gardens](inland/botanic.json)
+and [lakeside](inland/lakeside.json). Shared drawings and models live
+in [art](art/). Source folders do not define delivery boundaries.
+
 [Area 1](city.json): `areas` assigns whole groups to stable
 `<city-key>/<lowercase-hyphenated-place>` names. Keep the shared root
 and each area within 512 KiB of compact UTF-8 including metadata. Split
 by neighborhood, never by array index. Review ownership changes as a new
 selection; preserve routes, frame and the single owner of each crossing.
 
-- [Red Dot](marina-bay.json): `quay.museum` follows the first-to-last
+- [Red Dot](marina-bay/layout.json): `quay.museum` follows the first-to-last
   outline edge. Keep the door pair clear, the frit inside the frontage,
   and each solar inset within its crease. Check pleats and café parasols
   from the promenade and the distant roof from across the bay.
-- [Promontory](marina-bay.json): `quay.plaza` owns the shade sails,
+- [Promontory](marina-bay/layout.json): `quay.plaza` owns the shade sails,
   fans, planters and van. The serving side faces positive local Z.
-  Preview the [mirror, door and hatch](details.json) at `promontory`.
+  Preview the [mirror, door and hatch](art/details.json) at `promontory`.
   Check both doors, the seven tubs and the open space under each rotor.
-- [Riverfront](marina-bay.json): pair `riverfront.merlion.carving` with
+- [Riverfront](marina-bay/layout.json): pair `riverfront.merlion.carving` with
   `quay.fitout`. Parts use metres along the jet, across the face and up.
   Edit `vane.ribs` for the fins and `fringe.near` / `far` for the mane;
   repaint via `merlion.palette`. Check both densities from the park and
@@ -37,10 +45,10 @@ selection; preserve routes, frame and the single owner of each crossing.
   furniture, flyovers, gardens, Helix, MRT exits and simulated bus timing
   (not a timetable). The reservoir spur and Customs House arcade affect
   through paths.
-- [Marina Bay](marina-bay.json): waters, bridges, the quay, Sands and
-  gardens. The [parkway](east-coast-parkway.json) and [Shoppes](shoppes.json)
+- [Marina Bay](marina-bay/layout.json): waters, bridges, the quay, Sands and
+  gardens. The [parkway](marina-bay/east-coast-parkway.json) and [Shoppes](marina-bay/shoppes.json)
   have separate traffic and indoor profiles. Keep [waterfront art and
-  survey](waterfront.json) aligned with the selected layout and packs.
+  survey](marina-bay/waterfront.json) aligned with the selected layout and packs.
 - [Downtown](downtown.json): frontage and entrance survey.
 - [Coast](coast.json): the layout names this adjacent survey explicitly.
   Keep the 638 mainland vertices from index 906, all 697 park vertices
@@ -56,7 +64,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   seat can fall back to a palm; `none` does not force a clearing.
 - `shelter.posts` gives circle radius, column radius and top in metres.
   `contact` pairs radius with height; `camera` gives half-span, bottom
-  and top. Keep the roof aligned with [parkDetails](drawings.json).
+  and top. Keep the roof aligned with [parkDetails](art/drawings.json).
   `seated:false` omits only the central table. Table rows give offset,
   height and half-depth; keep an open aisle to the posts.
 - Coast 4–6: [Parkland Green and Lagoon Food Village](coast.json) use
@@ -65,7 +73,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   stalls, negative counts are screened shop windows. Leave walls out.
   `first` starts the canvas, lettering and display cycles independently
   of map coordinates. Keep one `stall.service` entry per dish.
-- Set the recess depths in [hawker](drawings.json). `arcades.return`
+- Set the recess depths in [hawker](art/drawings.json). `arcades.return`
   adds clearance at both ends. Café lamp positions, trough and bar
   lengths and the stall display split are fractions of a bay. Keep
   counters inside the measured building. Check both sides of the
@@ -81,7 +89,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   outside the 15 m dog lawn. `scatter.mix` pairs increasing cumulative
   shares (last 1) with tree forms 0–2. Scale is [base, spread].
   Check fetch, both walking directions and the cycle crossing after edits.
-- Coast 6: pair [marine](coast.json) with [strand](drawings.json).
+- Coast 6: pair [marine](coast.json) with [strand](art/drawings.json).
   `sand.lip` and `wet` give the mean distance followed by amplitude and
   frequency pairs (sine, cosine, sine). Keep `bands` ordered from wet
   edge to dry sand. `granite.pace` gives first offset, minimum step and
@@ -125,7 +133,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   Bedok Jetty follows four directed footways. Keep the approach joins
   at indices 3, 4 and 6, the last node at the centre of the head, and
   the short cycleway stub at its original end. No access via the stub.
-- [Changi](airport.json): preserve all 11 directed SGC2 walls and source
+- [Changi](changi/airport.json): preserve all 11 directed SGC2 walls and source
   heights. Keep both T1 cuts, one public floor and the closed gallery glass.
   Hall widths are half spans. `aisle` selects setbacks and furniture pitch.
   The north and south walks end on opposite sides of the Rain Vortex.
@@ -147,7 +155,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   podium. Check both Customs House arcade ends and the five MRT exits
   against their pavement. Raffles Place I uses the narrow side opening.
   No stair access. Chinatown shutters interpret low frontages.
-- [Inland](inland.json): keep the six park and six water rings, 25
+- [Inland](inland/survey.json): keep the six park and six water rings, 25
   building outlines and six ways in [pack order](../../streets/README.md)
   (ODbL). The reservoir circuit and both banks use original SGR1 positions
   before walking offsets, without the repeated closing vertex. Node 56427
@@ -193,7 +201,7 @@ selection; preserve routes, frame and the single owner of each crossing.
 - `botanic.bandstand.pavilion`: Garden Pavilion 1. Keep way 171984349
   in SGR1 order from the steps eastwards (ODbL). Neither the ornamental
   stair nor the deck grants access. The octagon and timberwork share
-  radii, member sizes and counts with [symphony](drawings.json).
+  radii, member sizes and counts with [symphony](art/drawings.json).
 - `base.steps`: count, start offset east, run, half-width, first height,
   drop and riser depth in metres. `frame.panel`: end fraction of a bay,
   upright count, top and rod radius. Keep the closing bay free of rails.
@@ -201,14 +209,14 @@ selection; preserve routes, frame and the single owner of each crossing.
 - Station zero faces east. The hedge skips it; the flower border starts
   and ends `gap` stations away. Keep the forecourt clear of scattered
   trees. Tree radius and height use base/spread pairs. Edit `trees.seed`
-  for the ring, not [garden.seed](inland.json) for the surrounding park.
+  for the ring, not [garden.seed](inland/survey.json) for the surrounding park.
   The latter continues the original sequence after nine accepted trees.
   Changing the lawn, forecourt or border clearance affects park planting;
   recheck the wider garden and both directions of the approach.
-- `botanic.stage.concert`: Concert 1. In [layout](layout.json), `lake: 1`
+- `botanic.stage.concert`: Concert 1. In [the gardens](inland/botanic.json), `lake: 1`
   selects the second lake. Keep the complete shore footway 173623407
   and all four Palm Valley service ways in SGR1 direction (ODbL).
-- `canopy.bays` runs front to back; `panels` in [symphony](drawings.json)
+- `canopy.bays` runs front to back; `panels` in [symphony](art/drawings.json)
   runs across the span. The drawing also serves the Bandstand. Order
   `bands` by panel row. Lights: band, interval, radius, lower and upper
   drops. For stays on each side, `first` and `step` give the start and
@@ -218,7 +226,7 @@ selection; preserve routes, frame and the single owner of each crossing.
 - `palms.cycle`: outward shift in metres and height scale per accepted
   bed. Zero scale skips the palm but keeps the bed and random draw.
   Recheck shifted roots against paths and lawn. Changing `offset`,
-  `setback`, `gap`, `clear`, [garden.avenue](inland.json), avenue limits,
+  `setback`, `gap`, `clear`, [garden.avenue](inland/survey.json), avenue limits,
   valley or park seed can replant the wider garden.
 - `botanic.walk`: Garden Walk 1. Keep the nine full [ways](layout.json)
   in SGR1 direction (ODbL); write the sundial closing node only once.
@@ -227,7 +235,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   the gate remains closed. Keep bridge flags on the Ginger Garden,
   Rain Forest and Learning Forest walks.
 - Space orchid arches from the start of way 528905428, using
-  [garden.arbor](inland.json) and segments starting inside `arbors`.
+  [garden.arbor](inland/survey.json) and segments starting inside `arbors`.
   `half` is the distance to either post axis. `post` gives collision
   radius, contact height and timber height; `arch` gives spring height,
   rise and distant rib radius. Check both post rows against bends.
@@ -259,7 +267,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   piers in [street-pack order](../../streets/README.md) (ODbL). The first
   pier leaves timber vertex 8 directly. The other uses only the last
   stair link from vertex 14, not the approach through the plaza.
-- [Waterfront](waterfront.json) → `survey.basin`: 448 directed SGC2 points.
+- [Waterfront](marina-bay/waterfront.json) → `survey.basin`: 448 directed SGC2 points.
   The Promontory walk follows indices 8 to 0 in reverse. Preserve the
   finer walk coordinates. Merlion Park uses 389–397; leave the jet clear.
 - `shore.styles`: shelter roof, seat offset, tree rows and bloom colours
@@ -275,7 +283,7 @@ selection; preserve routes, frame and the single owner of each crossing.
 - `design`: vault, shop spacing, display, boats and signs are illustrative.
   Keep boats on straight wet reaches. In `transfer.lobby` the first point
   is relative to the frontage; the rest follow the curved aisle.
-- [Concourse 1](shoppes.json): each `doors` bank gives relative widths
+- [Concourse 1](marina-bay/shoppes.json): each `doors` bank gives relative widths
   and a stack in metres. For example, `[[2,3],1]` moves the theatre pier
   to 40% of the opening. Check both sides, the camera and the central
   approach around Rain Oculus. Move the lift station, left and right
@@ -326,7 +334,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   and finishes are illustrative. Keep the waterfront arcade and cycleway
   clear beneath the roofs. Check the gallery wall and columns at ground
   level; the planted roof is not a new route.
-- [Waterfront](waterfront.json) → `survey`: keep the directed SGR1
+- [Waterfront](marina-bay/waterfront.json) → `survey`: keep the directed SGR1
   paths and all eight SGC2 room outlines. The nine spillways share one
   continuous station sequence. Keep both Tanjong Rhu portals outside
   the footway. Preserve the Barrage (6 m) and Tanjong Rhu (4 m) deck
@@ -347,7 +355,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   Check the Link Mall approach outside the glass. Keep `podium.clearance`
   around the awning projection and underside. Check `screen` against
   the tower heights from both sides of the bay.
-- [SkyPark](skypark.json): match the three tower outlines and 35-point SkyPark
+- [SkyPark](marina-bay/skypark.json): match the three tower outlines and 35-point SkyPark
   to the Promontory walk. Each `first` is the zero-based SGC2 index
   of the walk ring’s first vertex. Keep the 193 m bearing and 207 m
   roof separate. The deck does not obstruct the paths between towers.
@@ -356,7 +364,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   width and the fin depth. Override a tower’s `lobby` or a lookout’s
   `room` locally. Keep the deck rail and pool edge continuous and the
   observation bow clear.
-- [ArtScience Museum](skypark.json) → `museum`: retain the drum at
+- [ArtScience Museum](marina-bay/skypark.json) → `museum`: retain the drum at
   the surveyed forecourt centre. `shell.flare` varies reach with
   gallery height. Check both skins, the skylights and the open path
   underneath. Section edits need a new reviewed selection.
@@ -366,7 +374,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   Set the plinth, raked glass, atrium courses and kiosk skirt in their
   own sections. Kiosk posts stop at 240 m from the first survey point.
   These changes need a matching selection, not just a paint preview.
-  `vault.roof` and [the gallery vault](shoppes.json) share a barrel
+  `vault.roof` and [the gallery vault](marina-bay/shoppes.json) share a barrel
   section. Only the gallery adds a skylight. `arching.frame` sets the
   rib offsets and ties. Review both sides of each conservatory from the
   water and at its sill. Judge bow and fan against the full arch, not
@@ -374,7 +382,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   `arching.sillDepth`. The four shelters share `shelter.section`:
   keep the projecting rim below the contact height and overlapping
   the wall head.
-- [Grove 1](waterfront.json): keep the 23 SGC2 rings in 15 groups.
+- [Grove 1](marina-bay/waterfront.json): keep the 23 SGC2 rings in 15 groups.
   Set each stem’s height, radius (metres or fraction of the widest
   foot), tint and optional observation deck directly. Leave one ring
   per group without `plinth`: it carries the stem. Preserve measured
@@ -389,7 +397,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   metres, a radius scale such as `["stem",0.84,0.3]` or a height fraction
   such as `[0.65]`. Keep infill in `web`, after the planting. Check both
   spoke counts, gold and ordinary crowns, the main deck and the open court.
-- [Garden furnishing 1](marina-bay.json) → `gardens.furnishing`: keep
+- [Garden furnishing 1](marina-bay/layout.json) → `gardens.furnishing`: keep
   the planted island clear of both the landing and the turn to Dragonfly
   Bridge. Sign elevations are above grade. Tree pairs are min/max heights;
   border radius and height pairs are mean/amplitude. Each `mix` entry
@@ -409,15 +417,15 @@ selection; preserve routes, frame and the single owner of each crossing.
 
 ## Landmark and visit design
 
-The airport frame and public aisles stay in [airport.json](airport.json).
+The airport frame and public aisles stay in [changi/airport.json](changi/airport.json).
 Edit concentric roof courses, pane cadence and frit, concourse, landings,
 balconies, planted terraces, water curtain, guideways and train placement
-in [Jewel](jewel.json). Heights and radii are metres. The roof switches
+in [Jewel](changi/jewel.json). Heights and radii are metres. The roof switches
 detail independently of the floor, bank and pot collision rings.
 
-**Airport 10 · terminal fitout.** [Changi](airport.json) owns four
+**Airport 10 · terminal fitout.** [Changi](changi/airport.json) owns four
 surveyed halls. Keep T1 first for the covered approach. Match each
-`place` to its interior in `fitout.terminals` (schema 2), not by array
+`place` to its interior in [fitout.terminals](changi/fitout.json) (schema 2), not by array
 position. Hall IDs select the four [concourse signs](city.json).
 Each threshold is [0,0]; +z points inside, x across the frontage, in metres.
 
@@ -439,7 +447,7 @@ Each threshold is [0,0]; +z points inside, x across the frontage, in metres.
 - [Assemble a local city](#assemble-a-local-city) for layout changes.
   Walk each entrance both ways. Check the T1 passage through to Jewel.
 
-**Jewel · Hall 1.** Edit `rooms[0]` in [Jewel](jewel.json). Keep its
+**Jewel · Hall 1.** Edit `rooms[0]` in [Jewel](changi/jewel.json). Keep its
 origin [0,0], axis −1, 112 bays, two doors, T1 passage and pool. The eave
 sets the walking floor; the spring meets the first wall ring. `parts` is
 draw order. Use each kind at most once. Edit the shape under `model`,
@@ -465,7 +473,7 @@ geometry needs physical review even when the street packs are unchanged.
 
 **Concourse and galleries**: keep the T1 passage above.
 Edit the plaza, planted caps, signs and repeated gallery members in
-[Jewel](jewel.json), not `drawings.atriumDetails`.
+[Jewel](changi/jewel.json), not `drawings.atriumDetails`.
 - `plaza` → `model.groups`: each bowl moves its edge, soil and tree rows
   together. Keep the central 16 m free; do not overlap the floor or a
   neighbouring bowl. Tree slots 6 and 1 are the small and central plants.
@@ -498,20 +506,20 @@ Edit the plaza, planted caps, signs and repeated gallery members in
   sweep. Keep water and seat paints on the part.
   Geometry, including the spray pattern, needs physical review.
 
-**Skytrain crossing**: edit the `trestle` part. [Drawing](drawings.json)
+**Skytrain crossing**: edit the `trestle` part. [Drawing](art/drawings.json)
 profile 4 keeps only the flower details.
 - The decks at z = −4.3 and 0.45 m share a span, level and rail section.
   Keep the decks and their camera margins clear of the water curtain.
   Only the four pier loops block the floor. Move each pier with its
   braces, outside the central aisle and the 6 m pool orbit.
 - The car row centres on deck 1. `load.bounds` must match the Skytrain
-  [detail](details.json); 9 cm of window trim projects beyond each side
+  [detail](art/details.json); 9 cm of window trim projects beyond each side
   of the body camera box. Move the row via `load.at`, not the model.
   Placement and clearance changes require physical review. No riding
   or walking on these decks.
 
 **Roof and skywalks**: keep drawing profile 4.
-- `roof` rings run from the oculus to the eave. Edit the [section](jewel.json)
+- `roof` rings run from the oculus to the eave. Edit the [section](changi/jewel.json)
   with the pane schedule. Move `spring` with the zero-based gallery join
   if adding or removing rings. Keep this ring centred over the inner wall,
   the eave at the walking-floor boundary and the opening on the fall.
@@ -520,28 +528,28 @@ profile 4 keeps only the flower details.
   densities within 6,144 quads each. Review both entrances at both distances.
 - `detail` → `mounts.at`: translate the crystal link by [x,y,z] in metres
   before mirroring x by the fourth value (−1 west, +1 east). Match
-  `bounds` to the [model](details.json). Keep the links overhead, off the
+  `bounds` to the [model](art/details.json). Keep the links overhead, off the
   central aisle. No new walking surface. Geometry changes need physical review.
 
-The three quay stages in [Marina Bay](marina-bay.json) choose their songs by
+The three quay stages in [Marina Bay](marina-bay/layout.json) choose their songs by
 ID. Climate, score order and place captions live under city → visit.
 
 ## Edit a mounted model
 
-[Local details](details.json) contains our original Skytrain car, crystal
+[Local details](art/details.json) contains our original Skytrain car, crystal
 link, departure seats, copper drops and blossoms. Change the car once for
 all three positions. For example, change the depth of a stripe rim from
 0.26 to 0.32 m. The guideway and the camera box do not move. The terminal
-ceiling, wall and pendant arrays are composed in [airport.json](airport.json);
+ceiling, wall and pendant arrays are composed in [changi/airport.json](changi/airport.json);
 the apron remains closed.
 
 The same file owns the seven Fullerton dormers, roof lantern and twenty
 Marina Barrage lights. Edit the shared drawing, not the placements in
-[waterfront.json](waterfront.json). For example, change the lantern’s final
+[marina-bay/waterfront.json](marina-bay/waterfront.json). For example, change the lantern’s final
 tip height from 46 to 46.4 m. Detail 2 supports textured drums and separate
 lids. Keep the version, bounds and surface budget fixed for preview.
 
-Use [drawings](drawings.json) for regional visual profiles and the matching
+Use [drawings](art/drawings.json) for regional visual profiles and the matching
 palettes in [city.json](city.json) for finishes. Keep rail and lifebuoy
 dimensions separate from mapped access and shore joins. City-side
 Promontory and Apex finishes do not change standalone walk identities.
@@ -562,7 +570,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.66 CLI from outside the proposed checkout:
+Run the trusted World dev.67 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

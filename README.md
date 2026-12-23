@@ -3,19 +3,28 @@
 Community-authored world source for Singapore, part of
 [Ālaya World](https://github.com/abird-ai/alaya-world).
 
-**Status: island street network and two Solo walks.** The [first source studies](districts/GEOGRAPHY.md)
-cover a waterfront loop at The Promontory, Marina Bay, and four residential
-exteriors at Toa Payoh Apex. The application combines selected snapshots
-in one Solo island at `/sg`. Source edits do not change a running visit,
-publish content or enable automatic arrivals. [Rain Court](districts/rain-court/court.json) is a separate,
-fictional exercise for testing the authoring tools.
+**Local authoring, not a live distribution.** [Singapore](districts/singapore/README.md)
+combines an island street network, 68 named places, architecture, journeys
+and two surveyed walks. Source edits do not publish content or change a visit.
 
-## Contents
+## Where to edit
+
+| Work | Source |
+| --- | --- |
+| Guides, entrances, routes and areas | [Places](districts/singapore/places.json), [layout](districts/singapore/layout.json) and [city](districts/singapore/city.json) |
+| Changi and Jewel | [Hall surveys](districts/singapore/changi/airport.json), [interiors](districts/singapore/changi/fitout.json) and [Jewel](districts/singapore/changi/jewel.json) |
+| Waterfront, bridges, Sands and Shoppes | [Marina Bay](districts/singapore/marina-bay/) |
+| Gardens, Fort Canning and lakes | [Inland](districts/singapore/inland/) |
+| East Coast and central streets | [Coast](districts/singapore/coast.json) and [downtown](districts/singapore/downtown.json) |
+| Models and finishes | [City art](districts/singapore/art/) and [Monsoon family](library/monsoon/) |
+| Walks | [Promontory](districts/promontory/) and [Toa Payoh Apex](districts/toa-payoh-apex/) |
+| Fictional studies | [Lantern Terrace](districts/lantern-terrace/README.md) and [Rain Court](districts/rain-court/court.json) |
+
+## Geography and contribution
 
 - [region.json](region.json): logical source identity and development owner.
 - [sources.json](sources.json): remaining research candidates only.
 - [Geography](districts/GEOGRAPHY.md): map inputs, local frames, rights and limits.
-- [City selection](districts/singapore/README.md): places, guide, map and landmark inputs.
 - [Street network](streets/README.md): national OSM transport, building and tree selections, compiler and binary layout.
 - [Bus candidates](streets/README.md#bus-candidates): ordered platforms and lane alternatives for physical review.
 - [PLAN.md](PLAN.md): ordered regional work and qualification.
@@ -25,11 +34,16 @@ fictional exercise for testing the authoring tools.
 
 ## Development
 
-With the local development tool `@alaya/world` 0.1.0-dev.66 and Bun 1.4.5,
+With the local development tool `@alaya/world` 0.1.0-dev.67 and Bun 1.4.5,
 set `tool` to the trusted standalone `alaya-world.js` and `region` to this
 checkout's absolute path. No package has been published.
 
+[Assemble a city](districts/singapore/README.md#assemble-a-local-city)
+with approved packs and captures. For source checks and court previews:
+
 ```sh
+bun --no-install --no-env-file "$tool" --workspace "$region" city singapore
+bun --no-install --no-env-file "$tool" --workspace "$region" city lantern-terrace
 bun --no-install --no-env-file "$tool" --workspace "$region" inspect promontory
 bun --no-install --no-env-file "$tool" --workspace "$region" build promontory
 bun --no-install --no-env-file "$tool" --workspace "$region" inspect toa-payoh-apex

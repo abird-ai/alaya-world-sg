@@ -31,8 +31,8 @@ from original assets and image permissions.
 
 ## First complete assembly
 
-Start at the [Terminal 1 approach](../../../districts/singapore/airport.json)
-and follow the covered link into [Jewel](../../../districts/singapore/jewel.json).
+Start at the [Terminal 1 approach](../../../districts/singapore/changi/airport.json)
+and follow the covered link into [Jewel](../../../districts/singapore/changi/jewel.json).
 Own the roof profile and pane pattern, rings, galleries, terraces, planters,
 columns, fountain, glazing, elevated details and scenery timing. Preserve the
 surveyed cuts, floor and public entrances. Upper galleries and display transit

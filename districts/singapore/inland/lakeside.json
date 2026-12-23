@@ -1,0 +1,66 @@
+{
+  "assembly": {
+    "schema": 1,
+    "design": {
+      "pavilion": {"floor":5.78,"posts":5.32,"angle":-0.35,"gate":5,"deck":[3.12,3.48],"base":0.24,"rails":[0.14,0.97],"bars":14,"beams":[3.31,3.59]},
+      "crest": {"strips":5,"markers":[[0.47,0.36],[0.36,1.22],[0.43,1.36],[0.31,1.52]],"walls":[-7.2,-3.6,0,3.6,7.2],"posts":[0.5,3,6,8.8]},
+      "tower": [[4.65,0.43,0.58],[4.41,0.59,0.17],[3.72,4.68,4.1],[4,5,0.34]],
+      "pier": {"reach":17,"width":4,"span":[-19,25],"fingers":[-19,1,21],"length":17,"boats":[3,7,11],"pitch":4},
+      "lodge": {"bays":[0.8,8.2,15.6,23],"racks":[0.48,1.1,1.72,2.34],"overhang":1.064},
+      "shed": [3.9,4.08,6.14,1.055],
+      "shelter": [1.15,2.13],
+      "bunker": [5,9,0.22],
+      "wood": {"seed":701,"palm":[0.065,0.31],"forest":[1.25,1.28,14],"lawn":[0.85,0.67,6],"border":[0.23,11,9]}
+    }
+  },
+  "fairways": [
+    {"tee":{"x":-2795,"z":1323},"green":{"x":-2841,"z":1170},"width":24,"bend":8},
+    {"tee":{"x":-2781,"z":1210},"green":{"x":-2555,"z":1332},"width":26,"bend":10},
+    {"tee":{"x":-2497,"z":1405},"green":{"x":-2748,"z":1294},"width":31,"bend":-13},
+    {"tee":{"x":-2731,"z":1370},"green":{"x":-2381,"z":1481},"width":34,"bend":22},
+    {"tee":{"x":-2424,"z":1542},"green":{"x":-2662,"z":1530},"width":31,"bend":-12},
+    {"tee":{"x":-2967,"z":1340},"green":{"x":-2944,"z":1187},"width":31,"bend":0},
+    {"tee":{"x":-2890,"z":1184},"green":{"x":-2921,"z":1331},"width":21,"bend":3},
+    {"tee":{"x":-2636,"z":1105},"green":{"x":-2729,"z":1169},"width":21,"bend":2},
+    {"tee":{"x":-2700,"z":1179},"green":{"x":-2584,"z":1172},"width":18,"bend":-7}
+  ],
+  "crestBoards": [
+    {"place":"macritchie-dam","along":62,"offset":3.36,"bearing":218,"width":2.6},
+    {"place":"macritchie-reservoir","along":199,"offset":3.36,"bearing":84,"width":3.12}
+  ],
+  "boards": [
+    {"text":"Paddle Lodge","at":{"x":179.4,"z":1681.5},"bearing":182,"width":2.28},
+    {"text":"Prunus Trail","at":{"x":299,"z":1572.6},"bearing":125,"width":2.28},
+    {"text":"Petai Trail","at":{"x":-93.5,"z":1245},"bearing":110,"width":2.28},
+    {"text":"Nature Trail","at":{"x":-1178,"z":866.4},"bearing":103,"width":2.28},
+    {"text":"Golf Link","at":{"x":-2844,"z":1138.3},"bearing":266,"width":1.94},
+    {"text":"Bukit Course","at":{"x":-2541,"z":1298.6},"bearing":307,"width":2.28},
+    {"text":"Chemperai Trail","at":{"x":-538,"z":1915.2},"bearing":100,"width":2.28},
+    {"text":"Jering Trail","at":{"x":-1673,"z":2276},"bearing":205,"width":2.28}
+  ],
+  "drawOff": {"foot":{"x":-41.85,"z":1927.64,"count":7},"center":{"x":-37.86,"z":1925.16}},
+  "lodge": {"x":181.99,"z":1721.42,"count":4},
+  "sheds": [
+    {"x":261.3,"z":1827.4,"count":4},{"x":294.31,"z":1844.41,"count":4},
+    {"x":263.21,"z":1871.59,"count":4},{"x":231.15,"z":1928.36,"count":4},{"x":216.53,"z":1914.42,"count":4}
+  ],
+  "shelter": {"foot":{"x":-307.49,"z":1858.09,"count":5},"center":{"x":-305.3,"z":1860.2}},
+  "lilies": {
+    "pond":{"west":-196,"north":2029,"east":-144,"south":2043},"count":145,
+    "channel":{"start":{"x":-199,"z":2054},"end":{"x":-211,"z":2039},"radius":7}
+  },
+  "launch": {
+    "focus":{"x":63,"z":1760},
+    "jetty":{"center":{"x":164,"z":1688},"axis":{"x":-0.948,"z":0.318}},
+    "palms":{"start":{"x":189,"z":1703},"step":{"x":2.55,"z":2.49},"count":11},
+    "lanes":{"start":{"x":169,"z":1775},"spacing":27,"interval":14,"rows":3,"buoys":25},
+    "kayaks":[
+      {"center":{"x":125,"z":1740},"angle":0.4,"tint":"#f44b29"},
+      {"center":{"x":108,"z":1744},"angle":0.18,"tint":"#ffcf18"},
+      {"center":{"x":45,"z":1820},"angle":2.5,"tint":"#1e98b9"},
+      {"center":{"x":66,"z":1847},"angle":2.86,"tint":"#ffcf18"},
+      {"center":{"x":-58,"z":1770},"angle":0.12,"tint":"#f74b15"},
+      {"center":{"x":-78,"z":1782},"angle":-0.12,"tint":"#ffb600"}
+    ]
+  }
+}

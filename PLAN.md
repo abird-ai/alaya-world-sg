@@ -80,7 +80,7 @@ preserved geometry, crew motion and team colour assignments.
 World dev.56: Promontory strip, rails and furniture plus Apex façade and
 garden finishes. Separate Toa Payoh area. Original court roots unchanged.
 
-World dev.54: [Inland drawings](districts/singapore/drawings.json) paired with
+World dev.54: [Inland drawings](districts/singapore/art/drawings.json) paired with
 the MacRitchie, Botanic Gardens and Fort Canning layouts in separate areas.
 
 World dev.53: Airframe sections, terminal and Jewel fittings, vessels,
@@ -89,52 +89,52 @@ park and market details, MRT exits, shophouses and shelter trim.
 World dev.52: Quay details, bank shelters, the Shoppes and path trim.
 Keep shore drawings and surveyed banks together in the Kallang area.
 
-World dev.51: [Boardwalk and seawall](districts/singapore/drawings.json)
+World dev.51: [Boardwalk and seawall](districts/singapore/art/drawings.json)
 profiles and finishes. Marina Bay, Promontory, boardwalk and Bedok Jetty
 geometry and contacts matched the previous selection.
 
-World dev.50: [Red Dot](districts/singapore/marina-bay.json) façade, entrance,
+World dev.50: [Red Dot](districts/singapore/marina-bay/layout.json) façade, entrance,
 solar roof and café. City review input 546,451 bytes; shared root 231,023
 and Marina Bay 182,989. Full geometry and contacts matched at 19 views.
 
-World dev.49: [Promontory](districts/singapore/marina-bay.json) canopies,
+World dev.49: [Promontory](districts/singapore/marina-bay/layout.json) canopies,
 rotors, planters and stall. Mirror, door and hatch use bounded
-[details](districts/singapore/details.json). The Marina Bay area is
+[details](districts/singapore/art/details.json). The Marina Bay area is
 149,941 bytes. All 19 checked views matched.
 
-World dev.48: [Merlion Park](districts/singapore/marina-bay.json).
+World dev.48: [Merlion Park](districts/singapore/marina-bay/layout.json).
 The carving, jet and lookout now use local measurements. The river
 part fits 56,028 bytes. All 17 views matched including the pier.
 
-World dev.47: [crown and Skyway](districts/singapore/waterfront.json),
-[court and plaza](districts/singapore/marina-bay.json). All 17 checked
+World dev.47: [crown and Skyway](districts/singapore/marina-bay/waterfront.json),
+[court and plaza](districts/singapore/marina-bay/layout.json). All 17 checked
 views matched; the Gardens part is 39,491 bytes.
 
 World dev.46: [area ownership](districts/singapore/city.json) for
 Changi, East Coast, Gardens by the Bay, Marina Bay and Singapore River.
 All parts fit 512 KiB; reassembly preserved the prior city and walk data.
 
-World dev.45: [SkyPark and museum](districts/singapore/skypark.json)
+World dev.45: [SkyPark and museum](districts/singapore/marina-bay/skypark.json)
 drawings moved to a dedicated component. Seven visits matched the
 previous meshes. Longer balconies and more flare changed only the
 intended vertices; fixtures and 6,489 ground samples matched. A radial
 cut crossing the centre failed compilation. City 1: 502,975 bytes.
 
-World dev.44: all 31 [waterfront fronts](districts/singapore/waterfront.json)
-and the [gallery vault](districts/singapore/shoppes.json) use shared drawings.
+World dev.44: all 31 [waterfront fronts](districts/singapore/marina-bay/waterfront.json)
+and the [gallery vault](districts/singapore/marina-bay/shoppes.json) use shared drawings.
 Three distances per front and six full visits matched previous geometry
 and fixtures. Edited conservatory and Link Mall paint reached Solo online
 and offline. A bow and fan edit changed geometry without moving contacts.
 City 1: 490,235 of 524,288 bytes. No district split needed.
 
-World dev.43: the [river arcade and six shore fronts](districts/singapore/waterfront.json)
+World dev.43: the [river arcade and six shore fronts](districts/singapore/marina-bay/waterfront.json)
 use shared drawings. Fifteen views matched previous geometry and fixtures,
 including the 240 m post cutoff. A draft roof edit changed the mesh, not
 the surveyed contacts. A paint preview reopened offline and staging rolled
 back locally. City 1: 397,062 of 524,288 bytes. If it outgrows this limit,
 partition delivery by district, keeping one city and continuous routes.
 
-World dev.42: the [roof and crest drawings](districts/singapore/details.json)
+World dev.42: the [roof and crest drawings](districts/singapore/art/details.json)
 moved to Detail 2. All seven dormers and twenty lamps followed edits;
 the lantern reached 46.4 m in a local draft. Both visits reopened offline.
 Unchanged contacts and cameras. Repeated gatehouse surveys remain separate.
@@ -145,14 +145,14 @@ local source. City 1: 390,046 bytes; 3,170 free. All 58 original facade
 textures matched on the local GPU. A Jewel label edit changed only that
 tile and reopened offline. Local staging and rollback passed.
 
-World dev.40: five [local models](districts/singapore/details.json) and
+World dev.40: five [local models](districts/singapore/art/details.json) and
 composable terminal features. All eight airport views matched prior meshes
 and contacts. Added trim in an isolated source copy: different train mesh,
 same contacts and camera bounds. Jewel opened online and offline in portable
 Solo. Local preparation and rollback passed. No publication.
 
 World dev.39 assembles the local guide captures, packs and both walks.
-[Jewel](districts/singapore/jewel.json) owns the glass roof, fountain,
+[Jewel](districts/singapore/changi/jewel.json) owns the glass roof, fountain,
 galleries, planting and people mover. Eight Changi window comparisons
 matched the previous meshes and contacts. The isolated city reached the
 Rain Vortex online and offline in local Chromium. Not a new Live grant.
@@ -170,7 +170,7 @@ including directed planting ways, the garden court and both pads. All
 and camera samples. Four GPU visits, three offline. City 1: 377,635
 bytes; 15,581 free. No new walking surface or publication.
 
-SDK dev.35 binds [Changi and Jewel](districts/singapore/airport.json),
+SDK dev.35 binds [Changi and Jewel](districts/singapore/changi/airport.json),
 three downtown exteriors, ION’s upper volume, the Customs House arcade
 and five MRT portals. All 68 destinations and 65 extra windows matched
 previous meshes, contacts and camera samples. Overlapping T1 walls,
@@ -179,7 +179,7 @@ Structure 3 left 16,787 bytes free in City 1. Keep previous layouts
 with their matching compiler and shell.
 
 SDK dev.34 binds [Fort Canning, the Botanic Gardens, MacRitchie and
-Bukit](districts/singapore/inland.json). All 68 destinations and 63
+Bukit](districts/singapore/inland/survey.json). All 68 destinations and 63
 extra windows matched prior meshes, contacts and camera samples. The
 dam, Tree Tunnel, pavilion spur and fairway exclusions passed. Rejected
 1 cm changes to the lake or circuit and a wrong spur junction. Coast 2
