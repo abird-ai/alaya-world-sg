@@ -27,6 +27,12 @@ enter the hall from the front. The [marquee](marquees.json) fixes two
 solid posts, the panel and the crest’s camera box. Revise the text,
 paint or [silk lantern](details.json) inside that mount, not its pose.
 
+At `/lantern/bloom`, look west between the coral and saffron flowers
+of [Coral Walk](borders.json). The `bloom` area tints the existing path
+and sets two rows of shrubs 3.04 m from its centre. Keep the four
+survey points and both junctions clear. Only the five colors can
+change in place. No new contact, trail or access.
+
 From `/lantern/turn`, follow Queen Elizabeth Walk between palms and
 broadleaf trees. [Parkland](parkland.json) places two belts on the
 mapped park, with a sparser canopy to the north. Keep the approach
@@ -52,24 +58,26 @@ They add no entries or walking surfaces. Keep the bounds and selection
 rules fixed for paint edits.
 
 - Original layout, finishes, lanterns, gate, inlay, fair sign, cart,
-  skiffs, lotus, pennants, names and text: Ālaya contributors, MIT. The [hall lantern](details.json)
-  repeats at the [front piers](layout.json).
+  skiffs, lotus, flowers, pennants, names and text: Ālaya contributors,
+  MIT. The [hall lantern](details.json) repeats at the [front piers](layout.json).
   Keep the approach and clearances when changing either.
 - [Grid and pack identities](city.json): `sg-streets-v1`, metres east/south.
   Design height zero at street level. No bus or court walk input.
   From `/lantern/turn` choose **Wander**. Follow the four mapped nodes
   on Queen Elizabeth Walk (way 465146572, pack nodes 110555 → 110470).
-  The path guides movement only.
+  The path guides movement only. Its border survey uses the same ODbL data.
   [Source and terms](../../streets/README.md): roads, context and
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.76 and the approved pack directory:
+- At the regional root, use World dev.77 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 
 Local check: sector rejoin matched direct assembly. Desktop Solo verified
-Lotus Court, Jade Gate, the mapped turn, walk in, lift both ways and
-bench. Revised petals and pennants and the restored design reopened
-offline on one client. The separate river canopy edit and rollback
-restored the entry meshes offline. No mobile, Live or public qualification.
+Coral Walk, Lotus Court, Jade Gate, the mapped turn, walk in, lift both
+ways and bench. All 1,197 walking samples along the flower rows stayed
+clear; contacts, trees and guidance matched the unplanted version.
+Separate edits to flower colors, petals and pennants, and river canopies
+reopened offline with their respective rollbacks. No mobile, Live or
+public qualification.

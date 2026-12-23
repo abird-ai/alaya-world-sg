@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "sites": [{
+    "focus": {"x":2220,"z":7870}, "range": 320,
+    "pitch": 1.82, "offset": 3.04, "clear": 2.84, "margin": 0.8,
+    "shrub": 0.8, "spread": 0.4, "bloom": 0.17,
+    "paint": {"tint":"#d6b58d","leaf":"#245642","hedge":"#439361","rose":"#ff5465","lilac":"#ffbf44"},
+    "survey": {
+      "way":465146572, "kind":"pedestrian", "flags":0, "grade":0, "half":2,
+      "line":[[2258.01,7851.24],[2244.37,7856.9],[2186.8,7865.27],[2197.65,7888.58]]
+    }
+  }]
+}
