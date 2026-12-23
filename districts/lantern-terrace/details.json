@@ -1,4 +1,26 @@
 {
+  "silk-crest": {
+    "place":"lantern-fair",
+    "model":{
+      "schema":3, "bounds":[-2.5,5.5,-0.98,2.5,8.6,0.98], "budget":208,
+      "slots":["frame","gold","silk","light"],
+      "parts":[
+        {"kind":"rod","a":[-2.32,5.64,0],"b":[0,7.36,0],"radius":0.077,"color":"frame"},
+        {"kind":"rod","a":[2.32,5.64,0],"b":[0,7.36,0],"radius":0.077,"color":"frame"},
+        {"kind":"rod","a":[-1.04,5.65,0],"b":[0,7.44,0],"radius":0.052,"color":"gold"},
+        {"kind":"rod","a":[1.04,5.65,0],"b":[0,7.44,0],"radius":0.052,"color":"gold"},
+        {"kind":"drum","a":[0,5.61,0],"b":[0,5.87,0],"radius":0.54,"top":0.43,"sides":12,"cap":true,"color":"gold"},
+        {"kind":"drum","a":[0,5.87,0],"b":[0,6.35,0],"radius":0.45,"top":0.95,"sides":16,"cap":false,"color":"silk"},
+        {"kind":"drum","a":[0,6.35,0],"b":[0,7.43,0],"radius":0.95,"top":0.95,"finish":"glow","sides":16,"cap":false,"color":"light"},
+        {"count":5,"step":[0,0.252,0],"members":[
+          {"kind":"drum","a":[0,6.35,0],"b":[0,6.405,0],"radius":0.97,"top":0.97,"sides":16,"cap":false,"color":"silk"}
+        ]},
+        {"kind":"drum","a":[0,7.43,0],"b":[0,7.93,0],"radius":0.95,"top":0.43,"sides":16,"cap":false,"color":"silk"},
+        {"kind":"drum","a":[0,7.93,0],"b":[0,8.1,0],"radius":0.53,"top":0.53,"sides":12,"cap":true,"color":"gold"},
+        {"kind":"rod","a":[0,8.06,0],"b":[0,8.46,0],"radius":0.104,"color":"gold"}
+      ]
+    }
+  },
   "light-cart": {
     "place":"lantern-cart",
     "model":{

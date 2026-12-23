@@ -9,6 +9,12 @@ benches face the entrance. Three planted banks flank the hall.
 From `/lantern/front`, walk straight to the lift; visit the garden roof,
 return and choose a bench. `/lantern/alcove` enters beside one seat.
 
+At `/lantern/fair`, walk under the glowing ribbed lantern and five
+strings of pennants. The aisle ends before the existing lift shaft;
+enter the hall from the front. The [marquee](marquees.json) fixes two
+solid posts, the panel and the crest’s camera box. Revise the text,
+paint or [silk lantern](details.json) inside that mount, not its pose.
+
 From `/lantern/turn`, follow Queen Elizabeth Walk between palms and
 broadleaf trees. [Parkland](parkland.json) places two belts on the
 mapped park, with a sparser canopy to the north. Keep the approach
@@ -33,7 +39,7 @@ awnings; a second block uses awnings only. The façades are fictional.
 They add no entries or walking surfaces. Keep the bounds and selection
 rules fixed for paint edits.
 
-- Original layout, finishes, lanterns, cart, skiffs, names and text: Ālaya contributors,
+- Original layout, finishes, lanterns, fair sign, cart, skiffs, names and text: Ālaya contributors,
   MIT. The [model](details.json) repeats at the [front piers](layout.json).
   Keep the approach and clearances when changing either.
 - [Grid and pack identities](city.json): `sg-streets-v1`, metres east/south.
@@ -45,7 +51,7 @@ rules fixed for paint edits.
   detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.73 and the approved pack directory:
+- At the regional root, use World dev.74 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 

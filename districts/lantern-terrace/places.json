@@ -4,6 +4,7 @@
   {"id":"lantern-seat","name":"Lantern alcove","path":"/alcove","start":{"view":{"lat":1.2892668,"lon":103.85261026},"heading":180},"icon":"leaf","caption":"Sit inside the gallery"},
   {"id":"lantern-turn","name":"South turn","path":"/turn","start":{"view":{"lat":1.2889291,"lon":103.85360773},"heading":247},"icon":"leaf","caption":"Follow the path past the hall"},
   {"id":"lantern-print","name":"Print row","path":"/print","start":{"view":{"lat":1.28814224,"lon":103.85188225},"heading":292},"camera":{"pitch":-0.07,"lift":0.34,"distance":5},"icon":"landmark","caption":"A paper sun above the painted waves"},
+  {"id":"lantern-fair","name":"Lantern Fair","path":"/fair","start":{"view":{"lat":1.28884085,"lon":103.85265518},"heading":0},"camera":{"pitch":0.135,"lift":0.36,"distance":5.1,"fov":1.04},"icon":"landmark","caption":"Follow the pennants under a ribbed silk lantern"},
   {"id":"lantern-cart","name":"Light cart","path":"/cart","start":{"view":{"lat":1.28943773,"lon":103.85247548},"heading":149},"camera":{"pitch":0.12,"lift":0.33,"distance":4,"fov":0.89},"icon":"landmark","caption":"Six silk lights on a handcart by the hall"},
   {"id":"lantern-river","name":"Lantern flotilla","path":"/river","start":{"view":{"lat":1.28866901,"lon":103.85343691},"heading":126},"camera":{"pitch":0.16,"lift":0.38,"distance":5,"fov":1.05},"icon":"water","caption":"Three silk canopies off the river walk"}
 ]

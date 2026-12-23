@@ -1,0 +1,16 @@
+{
+  "schema":1,
+  "sites":[{
+    "text":"LANTERN FAIR", "center":{"x":2152,"z":7844}, "angle":0, "range":440,
+    "width":8.25, "bottom":3.5, "post":0.15,
+    "paint":{"board":"#fec76b","pole":"#aa3027","cap":"#ffbc4c"},
+    "bunting":{
+      "count":5,"pitch":4,"half":4.125,"pennants":10,"height":3.43,"rope":0.026,"width":0.88,"tip":2.66,
+      "colors":["#d63b2b","#ffa73e","#f5e9ac","#187873"]
+    },
+    "crest":{
+      "model":"silk-crest", "box":[-0.95,6.35,-0.95,0.95,7.43,0.95],
+      "paint":{"frame":"#17605b","gold":"#ffbc4c","silk":"#b52725","light":"#ff9635"}
+    }
+  }]
+}
