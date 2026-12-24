@@ -305,13 +305,20 @@ selection; preserve routes, frame and the single owner of each crossing.
   roof from Merlion Park, the western skyline from the opposite bank.
   The first three zones extend the view from the Promontory, Kallang
   and MacRitchie. The last two thin fog near Sands and the lawn.
-  Keep `marina.water.coverage` for streaming and panoramas even if you
-  remove `art.waterscape`. Neither changes the shore or walking limits.
+  Keep `marina.water.coverage` for streaming even if you remove
+  `art.waterscape`. Neither changes the shore or walking limits.
 - [Places](places.json): 68 named entrances including the city. Put alternate
   spellings and terminal abbreviations in `search`, old URLs in `aliases`. Keep the
   waterfront and estate walk sources in their own districts.
-- `city.json` → `visit`: bay panorama and water, scenic loop,
-  coast, bridge framing and public gallery entrance. Put floor cues\n  and connector captions beside the corresponding layout measurements.
+- [Panorama 1](city.json): open the 1,900 m view on the Promontory
+  layer, in windows with trails or within 855 m of the basin box.
+  The estate uses the local view. In a Solo copy, add `apex` to
+  `visit.panorama.walks` and set `visit.range` to 2,200. Enter and
+  leave the estate overview; the long street view should return.
+  Keep `waters:"none"`: reflections and boats have their own inputs.
+- Keep the scenic loop, coast, bridge framing and public gallery entrance
+  in `visit`. Floor cues and connector captions belong beside their
+  layout measurements.
 - Helix: 18 ordered SGR1 positions and four lookout ways, joints and
   far endpoints from the [street source](../../streets/README.md).
   Way 162525603 continues to the adjacent cycleway. Use only its
@@ -564,7 +571,7 @@ For still scenery omit all three paths and `art.fleet`, not the views.
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.100 and its client, work on a copy with the same licence,
+with World dev.101 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -594,7 +601,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.100 CLI from outside the proposed checkout:
+Run the trusted World dev.101 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

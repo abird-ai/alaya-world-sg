@@ -42,9 +42,12 @@
   },
   "visit": {
     "range": 1900,
-    "panorama": "basin",
+    "panorama": {
+      "schema": 1, "walks": ["promontory"], "trails": true,
+      "zones": [{"bounds":{"west":3405,"north":6260,"east":4335,"south":8420},"reach":855}]
+    },
     "trails": "promenade",
-    "waters": "basin",
+    "waters": "none",
     "coast": "east-coast-park",
     "crossing": "helix-bridge",
     "arrivalCaption": "red-dot-design-museum",
