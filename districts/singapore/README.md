@@ -568,10 +568,22 @@ with Kallang. Each lap owns its hull (stern to bow), paint, range and
 speed. One team per colour. To omit a lap, remove it and its area path.
 For still scenery omit all three paths and `art.fleet`, not the views.
 
+### Marina Loop
+
+At `/sg/marina-loop`, choose **Cycle → Wander**. [City](city.json)
+selects `visit.cycle` independently of the guide. It follows the first
+[Marina path](layout.json), not the Gardens branch. On cycleways use
+5.5 m/s; elsewhere use 2.75 m/s at ground level and 2.2 m/s on decks.
+Keep the four alignment offsets. Check the Helix turns in both directions.
+
+For walking only on the gold line, omit `visit.cycle` in a Solo copy.
+This removes automatic lap guidance, not the bicycle, local riders,
+walking route or access checks. Do not restore the old split pace fields.
+
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.101 and its client, work on a copy with the same licence,
+with World dev.102 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -601,7 +613,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.101 CLI from outside the proposed checkout:
+Run the trusted World dev.102 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

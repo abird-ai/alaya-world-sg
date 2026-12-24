@@ -51,7 +51,8 @@
     "coast": "east-coast-park",
     "crossing": "helix-bridge",
     "arrivalCaption": "red-dot-design-museum",
-    "promenade": {"guide": "promontory", "circuit": "marina-loop"},
+    "promenade": {"guide": "promontory"},
+    "cycle": {"schema":1,"place":"marina-loop","route":"promenade","pace":{"cycle":5.5,"shared":2.75,"raised":2.2}},
     "levels": "the-shoppes",
     "climate": {"cloud": [0.53, -0.26], "mist": [0.18, -0.11], "warm": 0.4, "evergreen": 0.74},
     "playlist": [
