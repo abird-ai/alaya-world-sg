@@ -91,10 +91,11 @@ def roads(pbf, country, dest):
     nodes, ways, refs = bytearray(), bytearray(), bytearray()
     classes, omitted, lengths, counts = Counter(), Counter(), Counter(), Counter()
     styles, crossings, stops, paint = {}, {}, [], bytearray()
+    public_foot = []
     for n in osm.FileProcessor(pbf, osm.osm.NODE).with_filter(osm.filter.KeyFilter('highway', 'barrier')):
-        hw = n.tags.get('highway')
+        hw, barrier = n.tags.get('highway'), n.tags.get('barrier')
         flags = (hw == 'traffic_signals' or n.tags.get('crossing') == 'traffic_signals') | (
-            (hw == 'crossing') << 1) | (active(n.tags.get('barrier')) << 2)
+            (hw == 'crossing') << 1) | (active(barrier) << 2)
         if flags:
             marks[n.id] = flags
         if hw == 'bus_stop':
@@ -110,6 +111,8 @@ def roads(pbf, country, dest):
             crossings[n.id] = 16
         elif pattern in ('dots', 'dashes', 'lines'):
             crossings[n.id] = 32
+        if barrier == 'kerb':
+            crossings[n.id] = crossings.get(n.id, 0) | 128
     for w in osm.FileProcessor(pbf).with_locations().with_filter(osm.filter.EntityFilter(osm.osm.WAY)).with_filter(osm.filter.KeyFilter('highway')):
         t = dict(w.tags)
         kind = t['highway']
@@ -140,6 +143,9 @@ def roads(pbf, country, dest):
         grade = int(layer) if layer.lstrip('-').isdigit() else 0
         flags = sum(int(flag) << i for i, flag in enumerate((forward, reverse, closed, foot, motor,
                      bridge, tunnel, t.get('footway') == 'crossing')))
+        # The SGR1 foot bit alone cannot distinguish missing and explicit grants.
+        grant = (closed and not (foot or grade or bridge or tunnel) and
+                 'foot' in t and 'foot:conditional' not in t)
         name = t.get('name', t.get('ref', ''))
         lanes = number(t.get('lanes', ''), maximum=15) + 16 * number(t.get('lanes:forward', ''), maximum=15)
         width = number(t.get('width', ''), 10)
@@ -160,6 +166,8 @@ def roads(pbf, country, dest):
             if not inside[i] or i == len(points)-1:
                 end = len(refs) // 4
                 if end-start >= 2:
+                    if grant:
+                        public_foot.append(len(ways) // 20)
                     ways.extend(struct.pack('<IIHHHBBbBBB', w.id, start, end-start, w.version,
                                 names.setdefault(name, len(names)), KINDS.index(kind), flags,
                                 grade, lanes, speed, width))
@@ -181,7 +189,7 @@ def roads(pbf, country, dest):
          refs=len(refs)//4, metres=round(sum(lengths.values()))), ways, refs, nodes)
     patterns = bytes(crossings.get(node, 0) for node in ids)
     info = dict(roads=sha256((dest/'roads.bin').read_bytes()).hexdigest(), ways=len(ways)//20,
-                nodes=len(ids), styles=[dict(s) for s in styles], stops=len(stops))
+                nodes=len(ids), styles=[dict(s) for s in styles], stops=len(stops), publicFoot=public_foot)
     print('styles', len(styles), 'crossings', Counter(patterns), 'bus stops', len(stops))
     save(dest/'detail.bin', b'SGD1', info, paint, patterns,
          json.dumps(stops, separators=(',', ':'), ensure_ascii=False).encode())
