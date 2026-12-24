@@ -554,8 +554,27 @@ palettes in [city.json](city.json) for finishes. Keep rail and lifebuoy
 dimensions separate from mapped access and shore joins. City-side
 Promontory and Apex finishes do not change standalone walk identities.
 Group `launch` with Marina Bay and `regatta` with Kallang. Their hulls run
-stern to bow; the circuit still sets team colours. Keep `coach` in the
-shared root: the same bus can cross several areas.
+stern to bow; the circuit still sets team colours.
+
+### Bus selection
+
+Keep the full network in the shared root. For a **local Solo** alternative
+with World dev.98 and its client, work on a copy with the same licence,
+street databases, guides and courts:
+
+- For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
+  `coach` to `paint` and `drawing` in `service.json`. Convert hex colors to
+  integer RGB. Set `schema:1` and `runs:[[2349854,967530661,967530660,410467385]]`.
+  Link `service:"service.json"` from Layout 1 and keep the timetable
+  and SGB1 pack. From **Walk → Bus stops**, choose **03381 · The Sail**.
+  Request **03391** or continue to **03331**. Simulation only.
+- For no departures omit both coach entries, `layout.service`, `layout.bus`
+  and `packs.buses`. Do not edit street markings, stops or shelter placement.
+- The relation and platform IDs above follow the [street database terms](../../streets/README.md)
+  (© OpenStreetMap contributors, ODbL 1.0), not the design licence.
+  Reselect the whole district for either change. Neither is a paint edit.
+
+### Finish edits
 
 For finish edits, use an Airport 9 compiler and a portable Solo host
 already built with the matching physical selection:
