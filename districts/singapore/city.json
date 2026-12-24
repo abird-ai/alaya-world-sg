@@ -22,12 +22,10 @@
       "art.palettes.mallFront", "art.drawings.balcony", "art.palettes.balcony", "art.drawings.canalDetails",
       "art.palettes.canalDetails", "art.drawings.lobby", "art.palettes.lobby", "art.drawings.rainOculus",
       "art.palettes.rainOculus", "art.drawings.escalator", "art.palettes.escalator",
-      "art.drawings.promontoryWalk", "art.palettes.promontoryWalk", "layout.marina.water.launches",
-      "art.drawings.launch", "art.palettes.launch"],
+      "art.drawings.promontoryWalk", "art.palettes.promontoryWalk", "art.fleet.launches"],
     "singapore-river": ["layout.marina.fronts.river", "layout.marina.riverfront", "art.palettes.riverfront"],
     "kallang": ["layout.marina.shore", "art.palettes.marinaShores", "art.palettes.kallang",
-      "art.drawings.shoreDetails", "art.palettes.shoreDetails", "layout.marina.water.crews",
-      "layout.marina.water.dinghies", "art.drawings.regatta", "art.palettes.regatta"],
+      "art.drawings.shoreDetails", "art.palettes.shoreDetails", "art.fleet.crews", "art.fleet.dinghies"],
     "downtown": ["art.palettes.downtown", "layout.downtown", "art.drawings.station", "art.palettes.station",
       "art.drawings.retail", "art.palettes.retail"],
     "macritchie": ["layout.reservoir", "layout.lakeside", "layout.bandstand", "layout.inland.course",
@@ -278,6 +276,7 @@
     },
     "details": "art/details.json",
     "waterfront": "marina-bay/waterfront.json",
+    "fleet": "marina-bay/fleet.json",
     "palettes": {
       "coach": {
         "body":"#9cca40","dark":"#19242b","rubber":"#14191c","silver":"#c8d4d1","roof":"#e1e3d5",
@@ -288,17 +287,6 @@
         "pane":"#4e6c70","kick":"#929a90","handle":"#ffc14a","entry":"#ffedc2","step":"#fcc453",
         "slider":"#375560","bar":"#dab651","windscreen":"#253f4d","bumper":"#374343","plate":"#ffdd76",
         "back":"#284756","shadow":"#111923","panel":"#0d1416","led":"#ffbf45"
-      },
-      "regatta": {
-        "navy":"#172e40","ivory":"#fff6d8","gold":"#ffbf36","red":"#de3622","deck":"#bacace",
-        "timber":"#583527","foam":"#81bebd","crest":"#d0ede2","wake":"#9bd1ce","sailor":"#b86a46",
-        "bronze":"#d99265","umber":"#99553a","ochre":"#e4ac80","copper":"#bd7249","black":"#242130",
-        "spray":"#d3f6eb","sweep":"#be7546","oar":"#a56532","caller":"#c3825b"
-      },
-      "launch": {
-        "cream":"#ffe5ac","wood":"#8f4425","brass":"#e6ac54","black":"#202228","keel":"#2d3839",
-        "stripe":"#e87b26","green":"#217368","light":"#ffdb84","window":"#527078","red":"#c73924",
-        "tile":"#e34a21","wake":"#9acec6","foam":"#72aba8","gable":"#e65d26"
       },
       "estate": {
         "roof":"#aaa79d","glow":"#ead1a1","garden":"#92ab67","shadow":"#728f59","edge":"#d3c6ac",

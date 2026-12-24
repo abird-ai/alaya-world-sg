@@ -298,10 +298,10 @@ selection; preserve routes, frame and the single owner of each crossing.
 - `marina.riverfront.merlion` supplies the plinth, mirrored sculpture parts,
   palette and jet. Local metres run along the jet, across the face, then up.
   `marina.terrace.stages` places performers and their audience on the quay.
-- `marina.water`: illustrative launch, dragon boat and sailing circuits;
-  not navigation lanes. Keep the crews between Merdeka and Sheares,
-  the sails east of the Flyer channel and the launches inside the bay.
-  Check the Sands and western skyline reflections from opposite banks.
+- [Fleet 1](marina-bay/fleet.json): illustrative circuits, not navigation
+  lanes. Keep crews between Merdeka and Sheares, sails east of the Flyer
+  channel and launches inside the bay. Check each turn on the water.
+- `marina.water`: check the Sands and western skyline reflections from opposite banks.
   The basin bounds and MacRitchie `reservoir.view` line are sight
   controls, not shorelines or walkable limits.
 - [Places](places.json): 68 named entrances including the city. Put alternate
@@ -553,13 +553,15 @@ Use [drawings](art/drawings.json) for regional visual profiles and the matching
 palettes in [city.json](city.json) for finishes. Keep rail and lifebuoy
 dimensions separate from mapped access and shore joins. City-side
 Promontory and Apex finishes do not change standalone walk identities.
-Group `launch` with Marina Bay and `regatta` with Kallang. Their hulls run
-stern to bow; the circuit still sets team colours.
+Keep `art.fleet.launches` with Marina Bay and `crews` and `dinghies`
+with Kallang. Each lap owns its hull (stern to bow), paint, range and
+speed. One team per colour. To omit a lap, remove it and its area path.
+For still scenery omit all three paths and `art.fleet`, not the views.
 
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.98 and its client, work on a copy with the same licence,
+with World dev.99 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -589,7 +591,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.67 CLI from outside the proposed checkout:
+Run the trusted World dev.99 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 
