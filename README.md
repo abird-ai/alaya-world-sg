@@ -14,6 +14,7 @@ and two surveyed walks. Source edits do not publish content or change a visit.
 | Guides, entrances, routes and areas | [Places](districts/singapore/places.json), [layout](districts/singapore/layout.json) and [city](districts/singapore/city.json) |
 | Changi and Jewel | [Hall surveys](districts/singapore/changi/airport.json), [interiors](districts/singapore/changi/fitout.json) and [Jewel](districts/singapore/changi/jewel.json) |
 | Waterfront, bridges, Sands and Shoppes | [Marina Bay](districts/singapore/marina-bay/) |
+| Water views and reflections | [Waterscape](districts/singapore/waterscape.json) |
 | Launches, paddlers and sails | [Marina and Kallang circuits](districts/singapore/marina-bay/fleet.json) |
 | Gardens, Fort Canning and lakes | [Inland](districts/singapore/inland/) |
 | East Coast and central streets | [Coast](districts/singapore/coast.json) and [downtown](districts/singapore/downtown.json) |
@@ -35,7 +36,7 @@ and two surveyed walks. Source edits do not publish content or change a visit.
 
 ## Development
 
-With the local development tool `@alaya/world` 0.1.0-dev.99 and Bun 1.4.5,
+With the local development tool `@alaya/world` 0.1.0-dev.100 and Bun 1.4.5,
 set `tool` to the trusted standalone `alaya-world.js` and `region` to this
 checkout's absolute path. No package has been published.
 

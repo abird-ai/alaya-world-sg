@@ -1,20 +1,8 @@
 {
-  "water": {
-    "reflection": {
-      "center":{"x":3040,"z":8430}, "normal":{"x":0.8944,"z":0.4472},
-      "skyline":{"x":2180,"north":7750,"start":8187.5,"end":8875,"south":9187.5}
-    },
-    "view": {
-      "bay":{"full":800,"end":1500,"range":1650},
-      "basin":{
-        "bounds":{"west":3405,"north":6260,"east":4335,"south":8420},
-        "full":215,"end":750,"range":855,
-        "clarity":{"full":240,"end":660}
-      },
-      "lawn":{"full":152,"end":400},
-      "sands":{"center":{"x":2830,"z":8110},"full":350,"end":580}
-    }
-  },
+  "water": {"coverage":{
+    "bounds":{"west":3405,"north":6260,"east":4335,"south":8420},
+    "range":855,"bayRange":1650
+  }},
   "parkway": "marina-bay/east-coast-parkway.json",
   "helix": {
     "approach": {"range":570,"width":13,"rails":[0.41,0.78,1.08],"pitch":3.5,"pad":13,"rings":[10,12]},

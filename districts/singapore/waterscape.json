@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "visibility": {
+    "far": 275,
+    "zones": [
+      {"at":"visitor","box":[2320,8670,2320,8670],"reach":[800,1500,875]},
+      {"at":"visitor","box":[3405,6260,4335,8420],"reach":[215,750,1000],"clarity":[240,660]},
+      {"at":"visitor","box":[-2370,1610,-10,1610],"reach":[395,805,560]},
+      {"at":"eye","box":[2830,8110,2830,8110],"clarity":[350,580]},
+      {"at":"eye","box":[2320,8670,2320,8670],"clarity":[152,400]}
+    ]
+  },
+  "reflection": {
+    "surface": "bay",
+    "screen": {
+      "center":[3040,8430], "normal":[0.8944,0.4472], "range":1160,
+      "panels":[
+        {"finish":"shade","rect":[0,0,280,18],"feather":[80,22]},
+        {"finish":"rim","rect":[-122,0,25,190],"feather":[8,8]},
+        {"finish":"rim","rect":[0,0,25,190],"feather":[8,8]},
+        {"finish":"rim","rect":[106,0,20,190],"feather":[8,8]},
+        {"finish":"light","rect":[8,201,155,6],"feather":[20,7]}
+      ]
+    },
+    "strip": {
+      "center":[2180,0], "normal":[-1,0], "fade":[7750,8187.5,8875,9187.5],
+      "spacing":62.5, "heights":[75,247]
+    }
+  }
+}

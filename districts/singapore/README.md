@@ -301,9 +301,12 @@ selection; preserve routes, frame and the single owner of each crossing.
 - [Fleet 1](marina-bay/fleet.json): illustrative circuits, not navigation
   lanes. Keep crews between Merdeka and Sheares, sails east of the Flyer
   channel and launches inside the bay. Check each turn on the water.
-- `marina.water`: check the Sands and western skyline reflections from opposite banks.
-  The basin bounds and MacRitchie `reservoir.view` line are sight
-  controls, not shorelines or walkable limits.
+- [Waterscape](waterscape.json): check the three Sands towers and lit
+  roof from Merlion Park, the western skyline from the opposite bank.
+  The first three zones extend the view from the Promontory, Kallang
+  and MacRitchie. The last two thin fog near Sands and the lawn.
+  Keep `marina.water.coverage` for streaming and panoramas even if you
+  remove `art.waterscape`. Neither changes the shore or walking limits.
 - [Places](places.json): 68 named entrances including the city. Put alternate
   spellings and terminal abbreviations in `search`, old URLs in `aliases`. Keep the
   waterfront and estate walk sources in their own districts.
@@ -561,7 +564,7 @@ For still scenery omit all three paths and `art.fleet`, not the views.
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.99 and its client, work on a copy with the same licence,
+with World dev.100 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -591,7 +594,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.99 CLI from outside the proposed checkout:
+Run the trusted World dev.100 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

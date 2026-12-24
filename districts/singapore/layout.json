@@ -193,7 +193,6 @@
     ]
   },
   "reservoir": {
-    "view": {"west":-2370,"east":-10,"z":1610,"full":395,"end":805},
     "bounds": {"west":-3340,"north":230,"east":400,"south":2440},
     "park": {"x":-435.48,"z":1899.4,"count":150},
     "lake": {"x":-2437.36,"z":1344,"count":599},

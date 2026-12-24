@@ -277,6 +277,7 @@
     "details": "art/details.json",
     "waterfront": "marina-bay/waterfront.json",
     "fleet": "marina-bay/fleet.json",
+    "waterscape": "waterscape.json",
     "palettes": {
       "coach": {
         "body":"#9cca40","dark":"#19242b","rubber":"#14191c","silver":"#c8d4d1","roof":"#e1e3d5",
