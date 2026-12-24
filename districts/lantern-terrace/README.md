@@ -63,24 +63,33 @@ awnings; a second block uses awnings only. The façades are fictional.
 They add no entries or walking surfaces. Keep the bounds and selection
 rules fixed for paint edits.
 
-- Original layout, finishes, lanterns, gate, inlay, fair sign, cart,
+Tap **Walk → Bus stops**, then search for **02061 · The Esplanade**.
+[Two simulated services](service.json) leave this stop: 647 to After
+Esplanade Station Exit D, or 961M via After Raffles Hotel to Opposite
+The Gateway. Skip the wait, board and request a stop. These are short
+sections, not real timetables. Repaint the teal and gold coach in place;
+reselect to change trim, timing or route.
+
+- Original layout, finishes, coach design, lanterns, gate, inlay, fair sign, cart,
   skiffs, lotus, flowers, pennants, names and text: Ālaya contributors,
   MIT. The [hall lantern](details.json) repeats at the [front piers](layout.json).
   Keep the approach and clearances when changing either.
 - [Grid and pack identities](city.json): `sg-streets-v1`, metres east/south.
-  Design height zero at street level. No bus or court walk input.
+  Design height zero at street level. No court walk input.
   From `/lantern/turn` choose **Wander**. Follow the four mapped nodes
   on Queen Elizabeth Walk (way 465146572, pack nodes 110555 → 110470).
   The path guides movement only. Its border survey uses the same ODbL data.
-  [Source and terms](../../streets/README.md): roads, context and
-  detail © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
+  [Source and terms](../../streets/README.md): roads, context, detail,
+  bus database and relation/platform IDs in `runs` © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
-  Retain attribution and offer all three databases under the same terms.
-- At the regional root, use World dev.78 and the approved pack directory:
+  Retain attribution and offer all four databases under the same terms.
+- At the regional root, use World dev.97 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 
 Local check: sector rejoin matched direct assembly. Desktop Solo verified
+647 to Exit D and both departures after an offline restart at the stop.
+Earlier checks covered
 Kiln Court, Coral Walk, Lotus Court, Jade Gate, the mapped turn, walk in,
 lift both ways and bench. Walking and height matched at 7,296 samples
 around Kiln Court. All 1,197 walking samples along the flower rows stayed

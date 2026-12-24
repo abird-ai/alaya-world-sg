@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "runs": [
+    [20713480,410472667,9370423134],
+    [2353791,410472667,410460740,410460737]
+  ],
+  "paint": {
+    "body":812145,"dark":1647659,"rubber":1317148,"silver":13161681,
+    "roof":15068639,"unit":12568509,"vent":6648689,"stripe":16761966,
+    "rail":11697731,"glass":2704466,"sky":3427930,"post":14068825,
+    "sill":2045764,"seat":3105652,"rest":16754539,"marker":16758853,
+    "louver":1593952,"tyre":2435371,"spoke":6320247,"hub":10398119,
+    "lamp":16774354,"rear":8858914,"turn":16753458,"stop":15944496,
+    "door":2571845,"pane":5139568,"kick":9607824,"handle":16761162,
+    "entry":16772546,"step":16565331,"slider":3626336,"bar":14333521,
+    "windscreen":2441037,"bumper":3621699,"plate":16768374,"back":2639702,
+    "shadow":1120547,"panel":857110,"led":16760645
+  },
+  "drawing": {
+    "vents":9,"spacing":0.28,"slit":0.075,"width":1.55,"stripe":0.086,"rail":0.048,
+    "windows":8,"first":4.83,"pitch":1.385,"glass":1.32,"height":1.36,"post":0.56,"sill":1.3,
+    "louvers":7,"step":0.058,"slat":0.028,"headlight":0.91,"lamp":0.33,"tail":0.99,
+    "plate":0.52,"grille":6,"gap":0.047,"grilleWidth":1.63
+  }
+}

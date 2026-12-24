@@ -3,6 +3,8 @@
   "frame": "sg-streets-v1",
   "ways": {},
   "groups": {},
+  "bus": {"dwell":10,"headway":90,"cruise":12},
+  "service": "service.json",
   "parkland": "parkland.json",
   "borders": "borders.json",
   "trails": {
