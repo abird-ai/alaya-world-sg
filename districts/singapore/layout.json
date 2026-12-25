@@ -1,6 +1,14 @@
 {
   "schema": 1,
   "frame": "sg-streets-v1",
+  "parkland": {
+    "schema":1,"seed":3654,"step":10,"jitter":4,"range":285,"detail":82,"minBoundsArea":180,
+    "zones":[
+      {"boxes":[{"west":11100,"north":-7500,"east":17900,"south":-4060}],"height":14,"variation":6,"forms":[0,2,0,1],"threshold":-0.96},
+      {"boxes":[{"west":16600,"north":-3800,"east":18200,"south":-2950}],"height":11,"variation":4,"forms":[1,2,0],"threshold":-0.66}
+    ],
+    "clearings":[{"center":{"x":15284,"z":-4665},"halfWidth":6,"halfDepth":7}]
+  },
   "estate": "apex",
   "estuary": {
     "walks": {"promontory":"sg-promontory","apex":"sg-toa-payoh-apex"},

@@ -14,6 +14,12 @@ and each area within 512 KiB of compact UTF-8 including metadata. Split
 by neighborhood, never by array index. Review ownership changes as a new
 selection; preserve routes, frame and the single owner of each crossing.
 
+- [Changi Point and Pulau Ubin](city.json): `/sg/changi-point` and
+  `/sg/pulau-ubin` open at opposite jetties. Use the nearby action to sail.
+  `/sg/ubin-village`, `/sg/pekan-quarry` and `/sg/chek-jawa` are on foot.
+  Mapped shores, paths and footprints; interpreted decks, trees, boats
+  and kampong fronts. The crossing is scenic, not a timetable or navigation
+  chart. Keep the channel clear of the sandbar west of Changi Beach.
 - [Christmas at Bayfront](places.json): `/sg/christmas` looks northeast
   from the Red Dot end of the event ground towards The Shoppes. This is
   an original December fair, not a survey of any one year's installations.
@@ -596,7 +602,7 @@ walking route or access checks. Do not restore the old split pace fields.
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.104 and its client, work on a copy with the same licence,
+with World dev.105 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -626,7 +632,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.104 CLI from outside the proposed checkout:
+Run the trusted World dev.105 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

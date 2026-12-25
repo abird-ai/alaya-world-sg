@@ -53,6 +53,14 @@
     "arrivalCaption": "red-dot-design-museum",
     "promenade": {"guide": "promontory"},
     "cycle": {"schema":1,"place":"marina-loop","route":"promenade","pace":{"cycle":5.5,"shared":2.75,"raised":2.2}},
+    "ferry": {
+      "schema": 1,
+      "ports": [
+        {"place":"changi-point","shore":[17163,-3443],"head":[17187.42,-3466.7]},
+        {"place":"pulau-ubin","shore":[15285.69,-4666.49],"head":[15239.19,-4602.25]}
+      ],
+      "course": [[17156,-3508],[17056,-3567],[16960,-3622],[16860,-3690],[16770,-3723],[16560,-3820],[16160,-4103],[15850,-4370],[15550,-4464],[15332,-4532],[15273,-4569]]
+    },
     "winterFair": {"schema":2,"gate":"bayfront-christmas","walk":"christmas-walk","stalls":["rings","snowballs","cocoa","waffles","gifts","chestnuts"]},
     "levels": "the-shoppes",
     "climate": {"cloud": [0.53, -0.26], "mist": [0.18, -0.11], "warm": 0.4, "evergreen": 0.74},
@@ -70,7 +78,7 @@
   "id": "singapore",
   "region": "earth/sg",
   "key": "sg",
-  "walkFrame": "sg/svy21-28000-38000-walk-v26",
+  "walkFrame": "sg/svy21-28000-38000-walk-v27",
   "timeZone": "Asia/Singapore",
   "arrival": "marina-bay",
   "chart": {"x":1600,"z":2800,"width":61000,"height":40100,"shore":"marina-bay"},
@@ -165,6 +173,8 @@
   "featured": [
     "bayfront-christmas",
     "christmas-walk",
+    "changi-point",
+    "pulau-ubin",
     "orchard",
     "marina-bay",
     "apex",
