@@ -4,7 +4,7 @@ Community-authored world source for Singapore, part of
 [Ālaya World](https://github.com/abird-ai/alaya-world).
 
 **Local authoring, not a live distribution.** [Singapore](districts/singapore/README.md)
-combines an island street network, 68 named places, architecture, journeys
+combines an island street network, 70 named places, architecture, journeys
 and two surveyed walks. Source edits do not publish content or change a visit.
 
 ## Where to edit
@@ -36,7 +36,7 @@ and two surveyed walks. Source edits do not publish content or change a visit.
 
 ## Development
 
-With the local development tool `@alaya/world` 0.1.0-dev.102 and Bun 1.4.5,
+With the local development tool `@alaya/world` 0.1.0-dev.104 and Bun 1.4.5,
 set `tool` to the trusted standalone `alaya-world.js` and `region` to this
 checkout's absolute path. No package has been published.
 

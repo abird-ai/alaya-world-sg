@@ -14,6 +14,19 @@ and each area within 512 KiB of compact UTF-8 including metadata. Split
 by neighborhood, never by array index. Review ownership changes as a new
 selection; preserve routes, frame and the single owner of each crossing.
 
+- [Christmas at Bayfront](places.json): `/sg/christmas` looks northeast
+  from the Red Dot end of the event ground towards The Shoppes. This is
+  an original December fair, not a survey of any one year's installations.
+  `visit.winterFair` in [city.json](city.json) selects the whole Solo edition.
+  `/sg/christmas-walk` faces the light tunnel from Olympic Walk. Follow
+  five gold stars past Gift Stack and Reindeer Rally to the market. The
+  second, green route passes between the wheel and rink. Keep both spurs,
+  the central lot and the entire public deck open for pedestrians. The
+  fair changes contact. Use walk-v26, never the pre-fair v25 room.
+  Use **E** or the action prompt to play at the booths (also ring toss and
+  snowball alley in the main aisle) or skate inside the rink. The choir is
+  visual. Omit the field, both places and their featured references together
+  for a non-festival selection. Do not switch on a date boundary.
 - [Red Dot](marina-bay/layout.json): `quay.museum` follows the first-to-last
   outline edge. Keep the door pair clear, the frit inside the frontage,
   and each solar inset within its crease. Check pleats and café parasols
@@ -307,7 +320,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   and MacRitchie. The last two thin fog near Sands and the lawn.
   Keep `marina.water.coverage` for streaming even if you remove
   `art.waterscape`. Neither changes the shore or walking limits.
-- [Places](places.json): 68 named entrances including the city. Put alternate
+- [Places](places.json): 70 named entrances including the city. Put alternate
   spellings and terminal abbreviations in `search`, old URLs in `aliases`. Keep the
   waterfront and estate walk sources in their own districts.
 - [Panorama 1](city.json): open the 1,900 m view on the Promontory
@@ -583,7 +596,7 @@ walking route or access checks. Do not restore the old split pace fields.
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.102 and its client, work on a copy with the same licence,
+with World dev.104 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -613,7 +626,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.102 CLI from outside the proposed checkout:
+Run the trusted World dev.104 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

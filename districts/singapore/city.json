@@ -53,6 +53,7 @@
     "arrivalCaption": "red-dot-design-museum",
     "promenade": {"guide": "promontory"},
     "cycle": {"schema":1,"place":"marina-loop","route":"promenade","pace":{"cycle":5.5,"shared":2.75,"raised":2.2}},
+    "winterFair": {"schema":2,"gate":"bayfront-christmas","walk":"christmas-walk","stalls":["rings","snowballs","cocoa","waffles","gifts","chestnuts"]},
     "levels": "the-shoppes",
     "climate": {"cloud": [0.53, -0.26], "mist": [0.18, -0.11], "warm": 0.4, "evergreen": 0.74},
     "playlist": [
@@ -69,7 +70,7 @@
   "id": "singapore",
   "region": "earth/sg",
   "key": "sg",
-  "walkFrame": "sg/svy21-28000-38000-walk-v25",
+  "walkFrame": "sg/svy21-28000-38000-walk-v26",
   "timeZone": "Asia/Singapore",
   "arrival": "marina-bay",
   "chart": {"x":1600,"z":2800,"width":61000,"height":40100,"shore":"marina-bay"},
@@ -162,6 +163,8 @@
     "apex"
   ],
   "featured": [
+    "bayfront-christmas",
+    "christmas-walk",
     "orchard",
     "marina-bay",
     "apex",
