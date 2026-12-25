@@ -14,6 +14,23 @@ and each area within 512 KiB of compact UTF-8 including metadata. Split
 by neighborhood, never by array index. Review ownership changes as a new
 selection; preserve routes, frame and the single owner of each crossing.
 
+- [Monk’s Brew Club](katong/monks-brew-club.json) · `monks-brew-club`,
+  57 East Coast Road, Katong 428773. Approach on foot from
+  `/at/1.30506,103.903412?heading=326&solo=1`. The double doors open
+  on approach; follow the aisle between the espresso bar and tables.
+  Local `east-coast` candidate: walk-v28 and the Shopfront 1 reader.
+  Do not mix the open shop with the previous solid block's walk.
+  - [Building 310644605](https://www.openstreetmap.org/way/310644605),
+    © OpenStreetMap contributors, [ODbL 1.0](../../streets/README.md).
+    Use the exact four corners and 6.2 m pack height in `sg-streets-v1`
+    (metres east/south). One mapped unit, about 4.85 × 24.25 m. Not a
+    measured tenancy or a surveyed roof.
+  - [Club](https://monksbrew.club/) and [gallery](https://monksbrew.club/gallery)
+    for levels, finishes, furniture and lighting; [Eatbook](https://eatbook.sg/monks-brew-club/)
+    for the screen, glazing and street seating. No measured plan located.
+    Level 1 only: door swing, ceiling, fittings and rear extent are
+    estimates. No access to the upstairs workspace. Original model and
+    labels under the repository MIT licence; no photographs included.
 - [Changi Point and Pulau Ubin](city.json): `/sg/changi-point` and
   `/sg/pulau-ubin` open at opposite jetties. Use the nearby action to sail.
   `/sg/ubin-village`, `/sg/pekan-quarry` and `/sg/chek-jawa` are on foot.
@@ -28,7 +45,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   five gold stars past Gift Stack and Reindeer Rally to the market. The
   second, green route passes between the wheel and rink. Keep both spurs,
   the central lot and the entire public deck open for pedestrians. The
-  fair changes contact. Use walk-v26, never the pre-fair v25 room.
+  fair changes contact. Use walk-v26 or the matching later walk, never v25.
   Use **E** or the action prompt to play at the booths (also ring toss and
   snowball alley in the main aisle) or skate inside the rink. The choir is
   visual. Omit the field, both places and their featured references together

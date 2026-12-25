@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "frame": "sg-streets-v1",
+  "shopfront": "katong/monks-brew-club.json",
   "parkland": {
     "schema":1,"seed":3654,"step":10,"jitter":4,"range":285,"detail":82,"minBoundsArea":180,
     "zones":[
