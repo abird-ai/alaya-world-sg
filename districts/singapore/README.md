@@ -14,12 +14,32 @@ and each area within 512 KiB of compact UTF-8 including metadata. Split
 by neighborhood, never by array index. Review ownership changes as a new
 selection; preserve routes, frame and the single owner of each crossing.
 
+- [Podi & Poriyal](little-india/podi-poriyal.json) · `podi-poriyal`,
+  486 Serangoon Road, Singapore 218151. Walk straight from
+  `/at/1.313921,103.85717?heading=128&solo=1`. The long verandah and
+  open bar face Sturdee Road North. Local `little-india` candidate:
+  walk-v29, keyed Shopfront inventory and matching client.
+  - [Building 871541907](https://www.openstreetmap.org/way/871541907),
+    © OpenStreetMap contributors, [ODbL 1.0](../../streets/README.md).
+    Exact pack corners in `sg-streets-v1` (metres east/south). Frontage
+    ~6.58 m, left edge ~26.75 m. Pack height 0 means unknown. Use
+    the separate estimated 8.85 m crown, not a corrected pack height.
+  - [Restaurant](https://podiandporiyal.com/) for the brick corner,
+    upper storey, evening lanterns and banana-leaf service.
+    [Indoor Area](https://www.tagvenue.com/sg/rooms/singapore/97828/podi-poriyal/indoor-area)
+    and [venue gallery](https://www.tagvenue.com/sg/venues/singapore/58347/podi-poriyal)
+    for the turned timber arcade, blinds, banquette, brass display,
+    tables and bar. No measured plan found. Inferred ground floor,
+    doors, fittings, tile design and lighting; no upstairs event-room
+    or kitchen access. Original model under the repository MIT licence;
+    photographs are references only, not distributed.
 - [Monk’s Brew Club](katong/monks-brew-club.json) · `monks-brew-club`,
   57 East Coast Road, Katong 428773. Approach on foot from
   `/at/1.30506,103.903412?heading=326&solo=1`. The double doors open
   on approach; follow the aisle between the espresso bar and tables.
-  Local `east-coast` candidate: walk-v28 and the Shopfront 1 reader.
-  Do not mix the open shop with the previous solid block's walk.
+  First selected in walk-v28 as a single Shopfront 1. In v29 the same
+  model belongs to `east-coast` by ID. Do not mix either selection
+  with the previous solid block's walk.
   - [Building 310644605](https://www.openstreetmap.org/way/310644605),
     © OpenStreetMap contributors, [ODbL 1.0](../../streets/README.md).
     Use the exact four corners and 6.2 m pack height in `sg-streets-v1`

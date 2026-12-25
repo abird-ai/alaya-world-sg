@@ -1,7 +1,10 @@
 {
   "schema": 1,
   "frame": "sg-streets-v1",
-  "shopfront": "katong/monks-brew-club.json",
+  "shopfronts": {
+    "monks-brew-club": "katong/monks-brew-club.json",
+    "podi-poriyal": "little-india/podi-poriyal.json"
+  },
   "parkland": {
     "schema":1,"seed":3654,"step":10,"jitter":4,"range":285,"detail":82,"minBoundsArea":180,
     "zones":[
