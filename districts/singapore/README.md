@@ -51,6 +51,16 @@ selection; preserve routes, frame and the single owner of each crossing.
     Level 1 only: door swing, ceiling, fittings and rear extent are
     estimates. No access to the upstairs workspace. Original model and
     labels under the repository MIT licence; no photographs included.
+  - Explicit Solo visit (2026-12-27): include adjoining [59](https://www.openstreetmap.org/way/310644621)
+    for a roughly 10.62 × 24.25 m combined outline. [Front](https://laptopfriendly.co/images/places/singapore/monks-brew-club/monks-brew-club--singapore.jpg),
+    [left lounge](https://ordinarypatrons.com/wp-content/uploads/2025/02/Monks-Brew-1.jpg),
+    [right aisle](https://ordinarypatrons.com/wp-content/uploads/2024/07/Cafe-East-Coast-Road-Monks-Brew-Club-1.jpg)
+    and [planted island](https://girleatworld.net/wp-content/uploads/2025/06/monks-brew-club-3.jpg)
+    inform the joined room, not a surveyed tenancy. The [Roxy span](https://www.openstreetmap.org/way/45066511)
+    is east of both units. Elevated approaches are scenery, not through routes.
+    No change to the selected single-unit shared walk.
+- [Marina Bay circuit](marina-bay/bay-tour.md) · Solo ride from Merlion Park.
+  Shared visitors rejoin on foot after the tour.
 - [Changi Point and Pulau Ubin](city.json): `/sg/changi-point` and
   `/sg/pulau-ubin` open at opposite jetties. Use the nearby action to sail.
   `/sg/ubin-village`, `/sg/pekan-quarry` and `/sg/chek-jawa` are on foot.
