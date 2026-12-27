@@ -54,6 +54,11 @@
     "arrivalCaption": "red-dot-design-museum",
     "promenade": {"guide": "promontory"},
     "cycle": {"schema":1,"place":"marina-loop","route":"promenade","pace":{"cycle":5.5,"shared":2.75,"raised":2.2}},
+    "riders": {
+      "schema":1,"lanes":[{"step":93,"speed":4.3},{"step":112,"speed":5.1}],
+      "loop":{"route":"promenade","offset":0.82},
+      "track":{"route":"coast","offset":0.6}
+    },
     "ferry": {
       "schema": 1,
       "ports": [

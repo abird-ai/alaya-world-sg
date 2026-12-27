@@ -172,7 +172,7 @@ selection; preserve routes, frame and the single owner of each crossing.
   Check sails, both ship types and the view from the hammerhead.
 - `scene: estuary`: [Estuary 1](layout.json) pairs local stop IDs and
   both reviewed walk destinations with window ranges, path widths, road
-  finishes, cycling lanes, audience offsets and telescope limits.
+  finishes, audience offsets and telescope limits.
   `walks` selects court destinations; `guides` selects the local place
   shown on the map and shared for each walk, not the area entrance.
   Keep the trail suffix decorative and never infer access from paint.
@@ -642,6 +642,10 @@ selects `visit.cycle` independently of the guide. It follows the first
 5.5 m/s; elsewhere use 2.75 m/s at ground level and 2.2 m/s on decks.
 Keep the four alignment offsets. Check the Helix turns in both directions.
 
+`visit.riders` selects the Marina `promenade` loop and East Coast `coast`
+track independently of `visit.cycle`. Riders keep left. Set the spacing
+between riders (`step`) and route offsets in metres, speeds in m/s.
+
 For walking only on the gold line, omit `visit.cycle` in a Solo copy.
 This removes automatic lap guidance, not the bicycle, local riders,
 walking route or access checks. Do not restore the old split pace fields.
@@ -649,7 +653,7 @@ walking route or access checks. Do not restore the old split pace fields.
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.105 and its client, work on a copy with the same licence,
+with World dev.106 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -679,7 +683,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.105 CLI from outside the proposed checkout:
+Run the trusted World dev.106 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

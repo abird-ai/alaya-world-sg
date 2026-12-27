@@ -40,7 +40,6 @@
           {"axis":"z","half":0,"look":1.9,"legs":[{"way":485669225,"reverse":false}]}
         ]
       },
-      "riders":{"loop":0.82,"track":0.6,"lanes":[{"step":93,"speed":4.3},{"step":112,"speed":5.1}]},
       "audience":[[0,0],[-1.94,1.77],[1.61,2.12],[-0.82,2.91],[0.72,3.04]],
       "scope":{"reach":0.4,"height":1.59,"pan":[-125,65],"tilt":[-16,62],"zoom":24}
     }
