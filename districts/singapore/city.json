@@ -4,7 +4,7 @@
     "changi": ["layout.airport", "art.palettes.changi", "art.palettes.apron", "art.palettes.jewel",
       "art.drawings.airframe", "art.drawings.airside", "art.palettes.airside", "art.drawings.atriumDetails",
       "art.palettes.atriumDetails", "art.drawings.terminal", "art.palettes.terminal"],
-    "east-coast": ["layout.coast", "layout.shopfronts.monks-brew-club", "art.palettes.coastBeach", "art.palettes.coastPark",
+    "east-coast": ["layout.coast", "layout.shopfronts.monks-brew-club", "art.overpass", "art.parade", "art.palettes.coastBeach", "art.palettes.coastPark",
       "art.palettes.coastVillage", "art.drawings.strand", "art.palettes.strand", "art.drawings.parkDetails",
       "art.palettes.parkDetails", "art.drawings.hawker", "art.palettes.hawker"],
     "gardens-by-the-bay": ["layout.marina.gardens", "layout.marina.grove", "layout.marina.fronts.park",
@@ -274,6 +274,9 @@
     }
   ],
   "art": {
+    "overpass": "katong/roxy.json",
+    "parade": "katong/parade.json",
+    "bayTour": "marina-bay/bay-tour.json",
     "drawings": "art/drawings.json",
     "lettering": {
       "hotel": ["THE FULLERTON HOTEL"],

@@ -37,9 +37,11 @@ selection; preserve routes, frame and the single owner of each crossing.
   57 East Coast Road, Katong 428773. Approach on foot from
   `/at/1.30506,103.903412?heading=326&solo=1`. The double doors open
   on approach; follow the aisle between the espresso bar and tables.
-  First selected in walk-v28 as a single Shopfront 1. In v29 the same
-  model belongs to `east-coast` by ID. Do not mix either selection
-  with the previous solid block's walk.
+  First selected in walk-v28 as a single Shopfront 1. The dev.108
+  draft selects Shopfront 3 in `east-coast` and joins 57 and 59.
+  Edit the repeated groups and [fixed fittings](katong/club-fittings.json)
+  with the doorway, occupants, lights, signs and solids. Keep the two
+  directed lots, shared wall and original pack heights intact.
   - [Building 310644605](https://www.openstreetmap.org/way/310644605),
     © OpenStreetMap contributors, [ODbL 1.0](../../streets/README.md).
     Use the exact four corners and 6.2 m pack height in `sg-streets-v1`
@@ -51,16 +53,37 @@ selection; preserve routes, frame and the single owner of each crossing.
     Level 1 only: door swing, ceiling, fittings and rear extent are
     estimates. No access to the upstairs workspace. Original model and
     labels under the repository MIT licence; no photographs included.
-  - Explicit Solo visit (2026-12-27): include adjoining [59](https://www.openstreetmap.org/way/310644621)
+  - The joined room includes adjoining [59](https://www.openstreetmap.org/way/310644621)
     for a roughly 10.62 × 24.25 m combined outline. [Front](https://laptopfriendly.co/images/places/singapore/monks-brew-club/monks-brew-club--singapore.jpg),
     [left lounge](https://ordinarypatrons.com/wp-content/uploads/2025/02/Monks-Brew-1.jpg),
     [right aisle](https://ordinarypatrons.com/wp-content/uploads/2024/07/Cafe-East-Coast-Road-Monks-Brew-Club-1.jpg)
     and [planted island](https://girleatworld.net/wp-content/uploads/2025/06/monks-brew-club-3.jpg)
-    inform the joined room, not a surveyed tenancy. The [Roxy span](https://www.openstreetmap.org/way/45066511)
-    is east of both units. Elevated approaches are scenery, not through routes.
-    No change to the selected single-unit shared walk.
-- [Marina Bay circuit](marina-bay/bay-tour.md) · Solo ride from Merlion Park.
-  Shared visitors rejoin on foot after the tour.
+    inform the joined room, not a surveyed tenancy.
+- [East Coast Road](katong/parade.json) · Parade 1 in World dev.109.
+  The same two lots locate the whole street, even with the café closed.
+  `fronts` follows the party walls; the fourth entry only supplies the roof
+  above the joined shop. `elevations` covers the mall, Red House and rear
+  extension. Edit the permanent frontage with its contact; only close trim
+  may disappear at distance. Check both pavements, the turn gaps, cycleway
+  and approach to the footbridge before proposing a selection.
+  - [Looking west](https://commons.wikimedia.org/wiki/File:East_Coast_Road,_Singapore_%282025%29_-_img_01.jpg),
+    [east](https://commons.wikimedia.org/wiki/File:East_Coast_Road,_Singapore_%282025%29_-_img_02.jpg),
+    [corner](https://eatbook.sg/328-katong-laksa/) and
+    [mall](https://asianprimeproperties.sg/property/roxy-square-shopping-centre-5/)
+    guide this reconstruction; no photographs included. Fronts and fixtures
+    are illustrative. Parcel geography © OpenStreetMap contributors,
+    [ODbL 1.0](../../streets/README.md).
+- [Roxy Square footbridge](katong/roxy.json) · `art.overpass`, independent
+  of the café. The [span](https://www.openstreetmap.org/way/45066511)
+  and connected stair and landing ways are © OpenStreetMap contributors
+  (ODbL 1.0). Rises, treads, glazing and roof are estimates. Two street
+  stairs meet above the cycleway, then cross East Coast Road to a folded
+  descent. The east stair is the street-level sharing entrance. The
+  published client retains its reviewed fit. Changed contacts need a
+  new reviewed walk and matching relay; test variants in private Solo.
+- [Marina Bay circuit](marina-bay/bay-tour.md) · `art.bayTour` in World
+  dev.107+ selects the Solo ride from Merlion Park. Requires the launch
+  fleet. Shared visitors rejoin on foot after the tour.
 - [Changi Point and Pulau Ubin](city.json): `/sg/changi-point` and
   `/sg/pulau-ubin` open at opposite jetties. Use the nearby action to sail.
   `/sg/ubin-village`, `/sg/pekan-quarry` and `/sg/chek-jawa` are on foot.
@@ -653,7 +676,7 @@ walking route or access checks. Do not restore the old split pace fields.
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.106 and its client, work on a copy with the same licence,
+with World dev.109 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -683,7 +706,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.106 CLI from outside the proposed checkout:
+Run the trusted World dev.109 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

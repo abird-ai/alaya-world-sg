@@ -9,6 +9,22 @@ surveys, layouts, finishes and drawings. [Monsoon](../../../library/monsoon/fami
 serves four Apex blocks. Existing choices still depend on specialized
 construction in the consumer. Preserve the established walks and stable IDs.
 
+The [Marina launch circuit](../../../districts/singapore/marina-bay/bay-tour.md)
+now selects boarding, path, timing and sight lines through `art.bayTour`
+(World dev.107). Local Solo boarding and return passed. The published
+selection still uses the previous walk-bound route.
+
+World dev.108: [joined shop](../../../districts/singapore/katong/monks-brew-club.json)
+and [Roxy overpass](../../../districts/singapore/katong/roxy.json).
+The two stairs and the higher single glass approach ran on identical
+Solo code with distinct support. Original mesh triangles and contacts
+matched at three sample windows. Keep the shared selection unchanged.
+
+World dev.109: [East Coast Road](../../../districts/singapore/katong/parade.json)
+selects both frontages, paving, fixtures and contacts without opening
+a shop. Tested a second frontage with two closed bays and a relocated
+board. Both editions compiled twice using only regional and World inputs.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Inventory.** Trace the Jewel and T1 references, original
@@ -21,7 +37,7 @@ construction in the consumer. Preserve the established walks and stable IDs.
 - [ ] **OW10.3 — Changi and the bay.** Complete terminals, airside and
   transit scenery; then promenade, Merlion, museum, bridges, Sands,
   Shoppes and Gardens. Preserve landings, vertical travel, routes and exits.
-- [ ] **OW10.3 — Remaining districts.** Move East Coast, Apex and inland
+- [ ] **OW10.3 — Remaining districts.** Move the rest of East Coast, Apex and inland
   assemblies with their planting, furniture and supports. Reuse local
   families rather than copying buildings. Retain existing physical limits.
 - [ ] **OW10.4 — Local experiences.** Bind guide captions, entrances,
