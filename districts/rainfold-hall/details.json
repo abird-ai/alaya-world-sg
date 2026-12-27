@@ -1,0 +1,12 @@
+{
+  "pleat": {
+    "place": "rainfold-door",
+    "model": "library/rainfold/pleat.json",
+    "instances": [
+      {"x":2145,"y":0,"z":7809,"angle":0,"range":360},
+      {"x":2149,"y":0,"z":7809,"angle":0,"range":360},
+      {"x":2155,"y":0,"z":7809,"angle":0,"range":360},
+      {"x":2159,"y":0,"z":7809,"angle":0,"range":360}
+    ]
+  }
+}

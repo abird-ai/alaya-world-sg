@@ -1,0 +1,6 @@
+[
+  {"id":"rainfold-hall","name":"Rainfold Hall","path":"","entry":"rainfold-door","icon":"leaf","caption":"An imagined shelter for the monsoon, folded like a fan of indigo and celadon leaves"},
+  {"id":"rainfold-door","name":"Rainfold portico","path":"/front","start":{"view":{"lat":1.28943773,"lon":103.85265519},"heading":180},"camera":{"pitch":0.15,"lift":0.35,"distance":6},"icon":"landmark","caption":"Pass between the two middle columns and walk straight to the roof lift"},
+  {"id":"rainfold-seat","name":"West alcove","path":"/alcove","start":{"view":{"lat":1.2892668,"lon":103.85261026},"heading":180},"icon":"leaf","caption":"Take the west bench and look back through the coral-edged columns"},
+  {"id":"rainfold-turn","name":"Monsoon bend","path":"/turn","start":{"view":{"lat":1.2889291,"lon":103.85360773},"heading":247},"icon":"leaf","search":["Queen Elizabeth Walk"],"caption":"Choose Wander to follow the bend. Look right for the folded leaves of Rainfold Hall"}
+]

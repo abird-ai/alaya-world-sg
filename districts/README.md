@@ -22,5 +22,6 @@ WGS84 vector layers. Keep corrections and original art separate.
 and stepped screen test repetition and a walk to a quiet seat. Local metres
 only, no surveyed features, imported data, selected district or Earth anchor.
 
-[Lantern Terrace](lantern-terrace/README.md) is a fictional walk-in hall
-and roof lift on the Singapore street grid. Local study only.
+[Lantern Terrace](lantern-terrace/README.md) and
+[Rainfold Hall](rainfold-hall/README.md) are alternative walk-in halls
+on the same Singapore site. Select one at a time. Local studies only.

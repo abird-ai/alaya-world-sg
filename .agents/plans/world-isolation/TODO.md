@@ -31,6 +31,14 @@ without performers omitted the three recordings. Lantern Terrace
 changed seats and lift height on one installed Solo client. Verified
 offline reopen and restoration. No change to the shared selection.
 
+[Rainfold Hall](../../../districts/rainfold-hall/README.md) compiled in
+isolation with World dev.120 and no new SDK or application provider.
+One folded canopy, four mounts and a separate trail on retained
+geography. Both versions passed the approach, lift both ways
+(6.4 or 7.3 m) and west seat on desktop GPU Solo.
+Same executable files before and after removing one pier and drawing.
+No new survey, shared-room or publication approval.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Inventory.** Trace the Jewel and T1 references, original

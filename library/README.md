@@ -13,6 +13,10 @@ Prefer one reusable building family plus text parameters over thousands of
 nearly identical Blender files. Promote cross-region components into the
 central library only when reuse justifies it.
 
+[Pleated canopy](rainfold/pleat.json) is the editable Detail 4 drawing
+for the four piers at [Rainfold Hall](../districts/rainfold-hall/README.md).
+Original Ālaya art, MIT. The district owns the mounting points and walls.
+
 [Monsoon](monsoon/family.json) is the first text-defined family (original
 design, Ālaya contributors, MIT). Edit its floor pitch, bay sequence or
 palette and rebuild [Toa Payoh Apex](../districts/toa-payoh-apex/court.json).

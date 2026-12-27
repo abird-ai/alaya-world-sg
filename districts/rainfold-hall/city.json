@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "id": "rainfold-hall",
+  "key": "rainfold",
+  "region": "earth/sg",
+  "canonical": "/sg/rainfold-hall",
+  "timeZone": "Asia/Singapore",
+  "grid": {"frame":"sg-streets-v1","projection":"svy21","x":28000,"z":38000},
+  "center": {"lat":1.28925685,"lon":103.85265519},
+  "bounds": {"south":1.28725685,"north":1.2996,"west":103.85065519,"east":103.859},
+  "chart": {"x":2395,"z":7350,"width":1060,"height":1500},
+  "traffic": "left",
+  "speed": "km/h",
+  "packs": {
+    "roads": {"bytes":20734550,"sha256":"d89516ffc06f3208d03f3ec2f9b7fda650f44f943f85bc12f367bec8274244f9"},
+    "context": {"bytes":13740363,"sha256":"f1d8215da4923d8d0def2c6a27e487e411748ef600ac8844d199256a3fd2735e"},
+    "detail": {"bytes":1746540,"sha256":"ca39c86c3a63cae44204f544cc922e3c10ac86e760266130a1367227586eb03f"}
+  },
+  "arrival": "rainfold-door",
+  "walkFrame": "rainfold/walk-v1",
+  "walks": [],
+  "highlights": ["rainfold-door","rainfold-turn"],
+  "prominent": [],
+  "featured": [],
+  "roadLabels": [],
+  "labelScale": 1,
+  "scene": "streets",
+  "visit": {"range":1900,"panorama":"open","waters":"none","trails":"follow","levels":"rainfold-door"},
+  "layout": "layout.json",
+  "areas": {"hall":["layout.landing"]},
+  "art": {"details":"details.json","leisure":"leisure.json"}
+}

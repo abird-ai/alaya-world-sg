@@ -20,7 +20,7 @@ and two surveyed walks. Source edits do not publish content or change a visit.
 | East Coast and central streets | [Coast](districts/singapore/coast.json) and [downtown](districts/singapore/downtown.json) |
 | Models and finishes | [City art](districts/singapore/art/) and [Monsoon family](library/monsoon/) |
 | Walks | [Promontory](districts/promontory/) and [Toa Payoh Apex](districts/toa-payoh-apex/) |
-| Fictional studies | [Lantern Terrace](districts/lantern-terrace/README.md) and [Rain Court](districts/rain-court/court.json) |
+| Fictional studies | [Rainfold Hall](districts/rainfold-hall/README.md), [Lantern Terrace](districts/lantern-terrace/README.md) and [Rain Court](districts/rain-court/court.json) |
 
 ## Geography and contribution
 
