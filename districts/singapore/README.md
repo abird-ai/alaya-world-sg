@@ -365,7 +365,14 @@ selection; preserve routes, frame and the single owner of each crossing.
   The Promontory walk follows indices 8 to 0 in reverse. Preserve the
   finer walk coordinates. Merlion Park uses 389–397; leave the jet clear.
 - `shore.styles`: shelter roof, seat offset, tree rows and bloom colours
-  for eight paths. `terrace.section`: positive offsets face the water.
+  for eight paths. Each bank’s `shelter` selects cover, benches and
+  cycle racks in local metres. Keep all five profiles, the signed way
+  stations and the tree clearances. For a private open stop, set
+  `stadium.shelter` to `{"schema":1,"covered":false,"benchX":[-1.24],"rackX":[]}`.
+  Check way 358462369 at −696 m: the left bench stays solid on the
+  same pad; the posts, second bench and racks leave no contacts.
+  Reselect the complete district with a compatible worker, not a finish edit.
+- `terrace.section`: positive offsets face the water.
   Keep the four telescope approaches and seven bench stops clear of the
   steps. Canopies, stalls, furniture and planting are illustrative.
 - `marina.shoppes`: preserve all 65 shell, 11 podium, 76 Rain Oculus and
@@ -681,7 +688,7 @@ walking route or access checks. Do not restore the old split pace fields.
 ### Bus selection
 
 Keep the full network in the shared root. For a **local Solo** alternative
-with World dev.109 and its client, work on a copy with the same licence,
+with World dev.121 and its client, work on a copy with the same licence,
 street databases, guides and courts:
 
 - For a short 400, move `art.palettes.coach` and `art/drawings.json`’s
@@ -698,7 +705,7 @@ street databases, guides and courts:
 
 ### Finish edits
 
-For finish edits, use an Airport 9 compiler and a portable Solo host
+For finish edits, use the same dev.121 compiler and a portable Solo host
 already built with the matching physical selection:
 
     alaya-world --workspace ../alaya-world-sg package singapore > "$work/sg.bin"
@@ -711,7 +718,7 @@ and physical changes need a new selection.
 
 ## Assemble a local city
 
-Run the trusted World dev.109 CLI from outside the proposed checkout:
+Run the trusted World dev.121 CLI from outside the proposed checkout:
 
     alaya-world --workspace ../alaya-world-sg assemble singapore "$inputs" "$new"
 

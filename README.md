@@ -36,7 +36,7 @@ and two surveyed walks. Source edits do not publish content or change a visit.
 
 ## Development
 
-With the local development tool `@alaya/world` 0.1.0-dev.109 and Bun 1.4.5,
+With the local development tool `@alaya/world` 0.1.0-dev.121 and Bun 1.4.5,
 set `tool` to the trusted standalone `alaya-world.js` and `region` to this
 checkout's absolute path. No package has been published.
 

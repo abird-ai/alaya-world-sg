@@ -39,6 +39,12 @@ geography. Both versions passed the approach, lift both ways
 Same executable files before and after removing one pier and drawing.
 No new survey, shared-room or publication approval.
 
+World dev.121: [Kallang shelter profiles](../../../districts/singapore/marina-bay/layout.json).
+The eight shade stations retain their chainages. Default equipment
+matched the previous Stadium window. The open variant removed eight
+contacts and one roof there; planting matched. Installed desktop Solo
+and offline reversal passed. No new walking or Live grant.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Inventory.** Trace the Jewel and T1 references, original

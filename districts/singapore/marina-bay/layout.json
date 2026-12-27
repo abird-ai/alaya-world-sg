@@ -105,11 +105,16 @@
     "courses":{"stone":1.26,"grass":3.2},
     "spacing":{"bench":128,"first":76,"gap":52,"shelter":12,"grove":13},
     "styles":{
-      "east":{"hip":false,"accent":"jade","seat":8,"rows":4,"canopy":0.42,"palms":"grove","bed":6.9,"bloom":["#ff7250","#f44990"]},
-      "rhu":{"hip":true,"accent":"jade","seat":-7.7,"rows":2,"canopy":0.42,"palms":"mixed","bed":7.25,"bloom":["#d86094"]},
-      "stadium":{"hip":false,"accent":"clay","seat":8,"rows":3,"canopy":0.42,"palms":"all","bed":7.25,"bloom":["#f25039"]},
-      "river":{"hip":true,"accent":"#39604c","seat":8,"rows":3,"canopy":0.75,"palms":"none","bed":7.25,"bloom":["#ffc941"]},
-      "promenade":{"hip":false,"accent":"jade","seat":-7.7,"rows":2,"canopy":0.42,"palms":"none","bed":7.25,"bloom":["#d86094"]}
+      "east":{"hip":false,"accent":"jade","seat":8,"rows":4,"canopy":0.42,"palms":"grove","bed":6.9,"bloom":["#ff7250","#f44990"],
+        "shelter":{"schema":1,"covered":true,"benchX":[-1.24,1.24],"rackX":[3.08,3.66,4.24]}},
+      "rhu":{"hip":true,"accent":"jade","seat":-7.7,"rows":2,"canopy":0.42,"palms":"mixed","bed":7.25,"bloom":["#d86094"],
+        "shelter":{"schema":1,"covered":true,"benchX":[-1.24,1.24],"rackX":[3.08,3.66,4.24]}},
+      "stadium":{"hip":false,"accent":"clay","seat":8,"rows":3,"canopy":0.42,"palms":"all","bed":7.25,"bloom":["#f25039"],
+        "shelter":{"schema":1,"covered":true,"benchX":[-1.24,1.24],"rackX":[3.08,3.66,4.24]}},
+      "river":{"hip":true,"accent":"#39604c","seat":8,"rows":3,"canopy":0.75,"palms":"none","bed":7.25,"bloom":["#ffc941"],
+        "shelter":{"schema":1,"covered":true,"benchX":[-1.24,1.24],"rackX":[3.08,3.66,4.24]}},
+      "promenade":{"hip":false,"accent":"jade","seat":-7.7,"rows":2,"canopy":0.42,"palms":"none","bed":7.25,"bloom":["#d86094"],
+        "shelter":{"schema":1,"covered":true,"benchX":[-1.24,1.24],"rackX":[3.08,3.66,4.24]}}
     },
     "paths": [
       {"way":416026985,"bank":"east","inland":1,"shade":[]},
