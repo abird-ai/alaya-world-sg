@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "frame": "sg-streets-v1",
+  "walk": "sg/svy21-28000-38000-walk-v29",
+  "dogs": {"players":2,"throws":["wide","wide","short","short"]},
+  "performers": [
+    {"stage":52.6,"audience":[1,2,3,4],"pause":18},
+    {"stage":137,"audience":[2,1],"pause":32},
+    {"stage":235.8,"audience":[1,4,2],"pause":24}
+  ],
+  "seating": {"guide":"promontory","deck":[57,100,125,143,155,181,226]},
+  "telescopes": [
+    {"station":46,"sights":[0,1,2]},
+    {"station":80,"sights":[1,0]},
+    {"station":116,"sights":[2,1]},
+    {"station":165,"sights":[2,0,1]}
+  ]
+}

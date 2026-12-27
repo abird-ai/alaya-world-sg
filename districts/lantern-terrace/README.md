@@ -5,7 +5,8 @@ access claim. Local Solo selection only. Keep it separate from the
 overlapping Singapore selection.
 
 Six hanging lanterns mark a colonnade with two open side doors. Twin
-benches face the entrance. Three planted banks flank the hall.
+benches face the entrance. [Seating](leisure.json) uses their exact local
+positions. Move the cue with the bench; a third number assigns a guest. Three planted banks flank the hall.
 From `/lantern/front`, walk straight to the lift; visit the garden roof,
 return and choose a bench. `/lantern/alcove` enters beside one seat.
 
@@ -83,7 +84,7 @@ reselect to change trim, timing or route.
   bus database and relation/platform IDs in `runs` © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright),
   [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), not MIT.
   Retain attribution and offer all four databases under the same terms.
-- At the regional root, use World dev.97 and the approved pack directory:
+- At the regional root, use World dev.119 and the approved pack directory:
   `alaya-world --workspace . assemble lantern-terrace "$inputs" "$new"`.
   This does not register a destination or authorize publication.
 

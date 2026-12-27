@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "frame": "sg-streets-v1",
+  "walk": "lantern/walk-v1",
+  "seating": {"hall":[[-5,6],[5,6]]}
+}

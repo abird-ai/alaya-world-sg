@@ -277,6 +277,7 @@
     "overpass": "katong/roxy.json",
     "parade": "katong/parade.json",
     "bayTour": "marina-bay/bay-tour.json",
+    "leisure": "leisure.json",
     "drawings": "art/drawings.json",
     "lettering": {
       "hotel": ["THE FULLERTON HOTEL"],

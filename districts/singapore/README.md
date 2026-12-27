@@ -8,6 +8,11 @@ for waterfront architecture and [inland](inland/) for the shared survey,
 and [lakeside](inland/lakeside.json). Shared drawings and models live
 in [art](art/). Source folders do not define delivery boundaries.
 
+[Leisure 1](leisure.json) (World dev.119) selects the park dogs, stage
+and audience slots, benches and telescope sights. Keep stations aligned
+with the quay. Omit performers to leave the waterfront without music.
+This does not transfer rights to any recording.
+
 [Area 1](city.json): `areas` assigns whole groups to stable
 `<city-key>/<lowercase-hyphenated-place>` names. Keep the shared root
 and each area within 512 KiB of compact UTF-8 including metadata. Split

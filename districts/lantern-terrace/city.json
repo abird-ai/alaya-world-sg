@@ -30,5 +30,5 @@
     "fair":["art.marquees","art.details.silk-crest"],
     "parkland":["layout.parkland"],"cart":["art.stands","art.details.light-cart"]},
   "art": {"details":"details.json","rows":"rows.json","stands":"stands.json","marquees":"marquees.json","gateways":"gateways.json",
-    "squares":"squares.json","masonry":"masonry.json"}
+    "squares":"squares.json","masonry":"masonry.json","leisure":"leisure.json"}
 }

@@ -25,6 +25,12 @@ selects both frontages, paving, fixtures and contacts without opening
 a shop. Tested a second frontage with two closed bays and a relocated
 board. Both editions compiled twice using only regional and World inputs.
 
+World dev.119: [Leisure 1](../../../districts/singapore/leisure.json)
+selects park play, performances, seating and telescopes. A promenade
+without performers omitted the three recordings. Lantern Terrace
+changed seats and lift height on one installed Solo client. Verified
+offline reopen and restoration. No change to the shared selection.
+
 ## Remaining work
 
 - [ ] **OW10.0 — Inventory.** Trace the Jewel and T1 references, original
