@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "frame": "sg-streets-v1",
+  "walk": "sg/svy21-28000-38000-walk-v29",
+  "nets": [],
+  "people": [
+    {"id": "katong-lian", "name": "Lian", "look": 4, "pace": 1.14},
+    {"id": "neighbour-suri", "name": "Suri", "look": 1, "pace": 1.26, "partner": "katong-kit"},
+    {"id": "katong-kit", "name": "Kit", "look": 3, "pace": 1.32, "partner": "neighbour-suri"},
+    {"id": "tiong-uma", "name": "Uma", "look": 2, "pace": 1.18},
+    {"id": "tiong-han", "name": "Han", "look": 5, "pace": 1.09}
+  ],
+  "routines": [
+    {
+      "id": "katong-bakery-knock", "name": "Katong · The Bakery Knock",
+      "description": "Baker Lian steps out on her break. Suri and Kit used to live above the bakery on East Coast Road. Do they still remember her signal?",
+      "x": 7903.98, "z": 6037.15, "angle": 1.019596,
+      "cast": ["katong-kit", "katong-lian", "neighbour-suri"],
+      "days": [0, 1, 2, 3, 4, 5, 6], "hours": [8, 13],
+      "spots": [
+        {"id": "front-walk", "u": 0, "v": -1.6, "capacity": 3},
+        {"id": "window-side", "u": 3.9, "v": 0.6, "capacity": 3},
+        {"id": "step-aside", "u": 2.7, "v": 1.5, "capacity": 3},
+        {"id": "upstairs", "u": 4.8, "v": 3.9, "capacity": 1},
+        {"id": "along-the-row", "u": 0.5, "v": 6.2, "capacity": 3}
+      ],
+      "steps": [
+        {"do": "meet", "at": "front-walk", "seconds": 5, "line": "For once, the smell of toasted coconut has brought them both back on the same morning."},
+        {"do": "greet", "who": "katong-lian", "seconds": 5, "line": "You two! Let's see what you remember."},
+        {"do": "walk", "at": "window-side", "alternate": "step-aside", "seconds": 5.5},
+        {"do": "watch", "at": "upstairs", "seconds": 4, "line": "They look up to where a bamboo pole used to stick out over the five-foot way."},
+        {"do": "clap", "who": "katong-lian", "seconds": 2, "line": "Remember my broom handle on the ceiling? Knock, knock."},
+        {"do": "wave", "who": "katong-kit", "when": "partner", "seconds": 4, "line": "Coconut buns! Race you down the stairs."},
+        {"do": "wait", "seconds": 2.5, "line": "Lian holds the pause just a little longer."},
+        {"do": "clap", "who": "katong-lian", "seconds": 1.5, "line": "Knock!"},
+        {"do": "greet", "who": "neighbour-suri", "seconds": 5, "line": "Three! One had split open. We got half each."},
+        {"do": "rest", "who": "katong-kit", "seconds": 5, "line": "Funny how there was always one split bun on a school day."},
+        {"do": "wave", "who": "katong-lian", "when": "visitor", "otherwise": "rest", "seconds": 4, "line": "You didn't hear that from me."},
+        {"do": "leave", "at": "along-the-row", "seconds": 9, "line": "Halfway down the row, Kit works out who used to split the bun."}
+      ]
+    },
+    {
+      "id": "tiong-bahru-book-exchange", "name": "Tiong Bahru · The Book Exchange",
+      "description": "Bookseller Uma meets Suri and Han on Kim Cheng Street to swap paperbacks. A mystery set in the market has picked up a few extra lines.",
+      "x": -152.55, "z": 8356.26, "angle": -0.4924,
+      "cast": ["tiong-han", "tiong-uma", "neighbour-suri"],
+      "days": [0, 1, 2, 3, 4, 5, 6], "hours": [13, 18],
+      "spots": [
+        {"id": "kim-cheng", "u": -1.6, "v": -0.9, "capacity": 3},
+        {"id": "market-bend", "u": 4.2, "v": 1.7, "capacity": 3},
+        {"id": "round-end", "u": 4.8, "v": 6.5, "capacity": 1},
+        {"id": "back-a-pace", "u": 1.4, "v": 0.5, "capacity": 3},
+        {"id": "towards-the-flats", "u": -4.6, "v": 4.8, "capacity": 3}
+      ],
+      "steps": [
+        {"do": "meet", "at": "kim-cheng", "seconds": 5, "line": "Han passes Suri a book of ghost stories. In return he gets The Missing Pomfret."},
+        {"do": "greet", "who": "tiong-han", "seconds": 5, "line": "Someone left a shopping list in here. Chye sim, six eggs, a lime."},
+        {"do": "greet", "who": "tiong-uma", "seconds": 5, "line": "Turn it over. Everyone who reads up to that page writes down a suspect."},
+        {"do": "rest", "who": "neighbour-suri", "seconds": 4, "line": "Don't read our guesses yet. Come and see the getaway route."},
+        {"do": "walk", "at": "market-bend", "seconds": 7},
+        {"do": "watch", "at": "round-end", "seconds": 5, "line": "The line of stalls curves out of sight around the end of Tiong Bahru Market."},
+        {"do": "watch", "at": "round-end", "who": "tiong-han", "seconds": 5, "line": "One quick dash round that bend with the fish. I'd say the cat."},
+        {"do": "wave", "who": "neighbour-suri", "when": "visitor", "otherwise": "wait", "seconds": 4, "line": "There's still room for a guess in the margin."},
+        {"do": "walk", "at": "back-a-pace", "seconds": 4},
+        {"do": "greet", "who": "neighbour-suri", "seconds": 5, "line": "I put the cat too. Then I turned the page."},
+        {"do": "wait", "seconds": 3, "line": "Han turns the page."},
+        {"do": "rest", "who": "tiong-han", "seconds": 5, "line": "Hang on. How did the cat get away with the bicycle?"},
+        {"do": "leave", "at": "towards-the-flats", "seconds": 11, "line": "Uma walks between them, keeping the ending to herself."}
+      ]
+    }
+  ]
+}

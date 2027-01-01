@@ -1,0 +1,120 @@
+{
+  "schema": 1,
+  "frame": "sg-streets-v1",
+  "walk": "sg/svy21-28000-38000-walk-v29",
+  "sand": [
+    [
+      [-1279, 12259], [-1273, 12254], [-1263, 12249], [-1257, 12250],
+      [-1251, 12257], [-1246, 12269], [-1235, 12285], [-1230, 12296],
+      [-1220, 12308], [-1211, 12315], [-1194, 12324], [-1181, 12333],
+      [-1167, 12340], [-1158, 12346], [-1144, 12356], [-1142, 12361],
+      [-1149, 12369], [-1156, 12374], [-1164, 12371], [-1172, 12364],
+      [-1176, 12356], [-1181, 12353], [-1192, 12357], [-1203, 12356],
+      [-1217, 12349], [-1227, 12341], [-1240, 12335], [-1249, 12325],
+      [-1253, 12315], [-1254, 12304], [-1259, 12292], [-1272, 12278],
+      [-1279, 12266]
+    ]
+  ],
+  "nets": [
+    {
+      "id": "palawan-net-2", "name": "Palawan Beach · Net 2",
+      "x": -1201, "z": 12339, "angle": 2.08, "height": 2.35, "span": 9.6,
+      "program": {
+        "kind": "doubles", "seed": 2187,
+        "players": [
+          {"id": "palawan-iman", "name": "Iman", "look": 2, "skill": 0.86, "stamina": 0.74, "partner": "palawan-jia"},
+          {"id": "palawan-jia", "name": "Jia", "look": 0, "skill": 0.73, "stamina": 0.96, "partner": "palawan-iman"},
+          {"id": "palawan-kavi", "name": "Kavi", "look": 5, "skill": 0.91, "stamina": 0.68, "partner": "palawan-rin"},
+          {"id": "palawan-rin", "name": "Rin", "look": 3, "skill": 0.76, "stamina": 0.88},
+          {"id": "palawan-faris", "name": "Faris", "look": 1, "skill": 0.63, "stamina": 0.93, "partner": "palawan-rin"},
+          {"id": "palawan-xinyi", "name": "Xin Yi", "look": 4, "skill": 0.82, "stamina": 0.79}
+        ]
+      }
+    },
+    {
+      "id": "palawan-net-1", "name": "Palawan Beach · Net 1",
+      "x": -1159, "z": 12358, "angle": 2.18, "height": 2.24, "span": 9.2,
+      "program": {
+        "kind": "doubles", "seed": 4613,
+        "players": [
+          {"id": "palawan-mei", "name": "Mei Lin", "look": 4, "skill": 0.59, "stamina": 0.84, "partner": "palawan-noor"},
+          {"id": "palawan-noor", "name": "Noor", "look": 1, "skill": 0.77, "stamina": 0.62, "partner": "palawan-mei"},
+          {"id": "palawan-devi", "name": "Devi", "look": 0, "skill": 0.68, "stamina": 0.91},
+          {"id": "palawan-nico", "name": "Nico", "look": 5, "skill": 0.52, "stamina": 0.76, "partner": "palawan-devi"},
+          {"id": "palawan-liang", "name": "Liang", "look": 3, "skill": 0.74, "stamina": 0.66, "partner": "palawan-asha"},
+          {"id": "palawan-asha", "name": "Asha", "look": 2, "skill": 0.61, "stamina": 0.89}
+        ]
+      }
+    }
+  ],
+  "people": [
+    {"id": "sunset-leela", "name": "Leela", "look": 0, "pace": 1.42, "partner": "sunset-boon"},
+    {"id": "sunset-boon", "name": "Boon", "look": 5, "pace": 1.26, "partner": "sunset-leela"},
+    {"id": "sunset-nadia", "name": "Nadia", "look": 3, "pace": 1.18, "partner": "sunset-jo"},
+    {"id": "sunset-jo", "name": "Jo", "look": 1, "pace": 1.07, "partner": "sunset-nadia"},
+    {"id": "tide-elaine", "name": "Elaine", "look": 4, "pace": 1.23},
+    {"id": "tide-hani", "name": "Hani", "look": 2, "pace": 1.38},
+    {"id": "tide-ven", "name": "Ven", "look": 0, "pace": 1.16}
+  ],
+  "routines": [
+    {
+      "id": "palawan-sunset-walk", "name": "Palawan · Sunset Walk",
+      "description": "Four friends meet at Palawan to see what colour the cove will turn this evening.",
+      "x": -1237, "z": 12320, "angle": 0.92,
+      "cast": ["sunset-leela", "sunset-boon", "sunset-nadia", "sunset-jo"],
+      "hours": [17, 20], "days": [5, 6, 0],
+      "spots": [
+        {"id": "sand-loop-side", "u": -1.6, "v": -1.8, "capacity": 4},
+        {"id": "lookout", "u": -1.6, "v": 1.5, "capacity": 4},
+        {"id": "jo-end", "u": 0.2, "v": 1.5, "capacity": 1},
+        {"id": "leela-end", "u": -3.4, "v": 1.5, "capacity": 1},
+        {"id": "cove", "u": -1.6, "v": 6.5, "capacity": 4},
+        {"id": "alongshore", "u": 2, "v": 2, "capacity": 4},
+        {"id": "back-to-walk", "u": 3.5, "v": -4.8, "capacity": 4}
+      ],
+      "steps": [
+        {"do": "meet", "at": "sand-loop-side", "seconds": 6, "line": "The sand is still warm when Jo arrives."},
+        {"do": "greet", "when": "partner", "otherwise": "wave", "seconds": 3},
+        {"do": "walk", "at": "lookout", "when": "together", "otherwise": "wait", "seconds": 4},
+        {"do": "watch", "at": "jo-end", "seconds": 1.5},
+        {"do": "wave", "who": "sunset-jo", "seconds": 2, "line": "Still gold over there?"},
+        {"do": "watch", "at": "leela-end", "seconds": 1.5},
+        {"do": "wave", "who": "sunset-leela", "seconds": 2, "line": "Pink already."},
+        {"do": "clap", "when": "together", "otherwise": "rest", "seconds": 2},
+        {"do": "watch", "at": "cove", "seconds": 5, "line": "A little wind folds the two colours together."},
+        {"do": "walk", "at": "alongshore", "seconds": 5},
+        {"do": "watch", "at": "cove", "seconds": 3},
+        {"do": "leave", "at": "back-to-walk", "seconds": 9, "line": "By the time they turn back, the water is blue."}
+      ]
+    },
+    {
+      "id": "palawan-follow-the-tide", "name": "Palawan · Follow the Tide",
+      "description": "Hani, Ven and Elaine stretch on the sand. The sea keeps better time than any of them.",
+      "x": -1265, "z": 12264, "angle": -0.56,
+      "cast": ["tide-elaine", "tide-hani", "tide-ven"],
+      "hours": [0, 24], "days": [0, 1, 2, 3, 4, 5, 6],
+      "spots": [
+        {"id": "warm-up", "u": 0, "v": -2.4, "capacity": 3},
+        {"id": "front-row", "u": 0, "v": 1.2, "capacity": 3},
+        {"id": "side-row", "u": 3.4, "v": 0.6, "capacity": 3},
+        {"id": "cool-down", "u": 0, "v": 3.6, "capacity": 3},
+        {"id": "loop-side", "u": 2.6, "v": 6.3, "capacity": 3}
+      ],
+      "steps": [
+        {"do": "meet", "at": "warm-up", "seconds": 5},
+        {"do": "wave", "who": "tide-hani", "seconds": 2, "line": "There’s the breeze."},
+        {"do": "walk", "at": "front-row", "alternate": "side-row", "seconds": 5},
+        {"do": "clap", "who": "tide-hani", "seconds": 1.5},
+        {"do": "stretch", "seconds": 4, "repeat": 2},
+        {"do": "clap", "who": "tide-ven", "when": "together", "otherwise": "rest", "seconds": 2, "line": "One more?"},
+        {"do": "stretch", "seconds": 5, "line": "Six hands rise on one long breath."},
+        {"do": "clap", "who": "tide-elaine", "seconds": 1.5},
+        {"do": "walk", "at": "cool-down", "seconds": 5},
+        {"do": "rest", "seconds": 4, "line": "Their shoulders drop as the water draws back."},
+        {"do": "wave", "who": "tide-hani", "when": "visitor", "otherwise": "wait", "seconds": 2, "line": "Cooler here, isn’t it?"},
+        {"do": "wave", "seconds": 2},
+        {"do": "leave", "at": "loop-side", "seconds": 6}
+      ]
+    }
+  ]
+}

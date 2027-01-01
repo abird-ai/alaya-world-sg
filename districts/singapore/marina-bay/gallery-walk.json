@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "frame": "sg-streets-v1",
+  "walk": "sg/svy21-28000-38000-walk-v29",
+  "nets": [],
+  "people": [
+    {"id": "gallery-wen-an", "name": "Wen An", "look": 4, "pace": 1.24},
+    {"id": "gallery-pavi", "name": "Pavi", "look": 2, "pace": 1.12, "partner": "gallery-zhen"},
+    {"id": "gallery-zhen", "name": "Zhen", "look": 0, "pace": 1.31, "partner": "gallery-pavi"},
+    {"id": "gallery-nabil", "name": "Nabil", "look": 1, "pace": 1.18, "partner": "gallery-yan-ru"},
+    {"id": "gallery-yan-ru", "name": "Yan Ru", "look": 5, "pace": 1.27},
+    {"id": "gallery-inez", "name": "Inez", "look": 3, "pace": 1.09, "partner": "gallery-yan-ru"}
+  ],
+  "routines": [
+    {
+      "id": "gallery-red-fan", "name": "Marina · The Red Fan",
+      "description": "Wen An guides Pavi and Zhen along the museum forecourt. Three views of a red screen, from the width of a bus seat to the width of a doorway.",
+      "x": 2533.873, "z": 8816.04, "angle": -0.989521,
+      "cast": ["gallery-wen-an", "gallery-pavi", "gallery-zhen"],
+      "days": [0, 1, 2, 3, 4, 5, 6], "hours": [9, 12],
+      "spots": [
+        {"id": "wide-view", "u": -0.3, "v": 0, "capacity": 3},
+        {"id": "left-edge", "u": -3.55, "v": 5, "capacity": 3},
+        {"id": "side-view", "u": -2.2, "v": 3.8, "capacity": 3},
+        {"id": "step-back", "u": 1.55, "v": 0, "capacity": 3},
+        {"id": "promenade", "u": 3.4, "v": -4.4, "capacity": 3},
+        {"id": "folds", "u": -0.5, "v": 6.4, "capacity": 1},
+        {"id": "hem", "u": -3.45, "v": 6.5, "capacity": 1},
+        {"id": "gap", "u": 0.3, "v": 6.4, "capacity": 1}
+      ],
+      "steps": [
+        {"do": "meet", "at": "wide-view", "seconds": 5},
+        {"do": "greet", "who": "gallery-wen-an", "when": "rain", "otherwise": "wait", "seconds": 4, "line": "Rain already. One glimpse of that red fan, then back we go."},
+        {"do": "watch", "at": "folds", "seconds": 2},
+        {"do": "watch", "at": "folds", "who": "gallery-wen-an", "when": "together", "seconds": 5, "line": "What does the red mesh above the doors remind you of?"},
+        {"do": "greet", "who": "gallery-pavi", "when": "partner", "seconds": 6, "line": "My auntie's fan. On a crowded bus she opens it just that far."},
+        {"do": "walk", "at": "left-edge", "alternate": "side-view", "seconds": 6.5},
+        {"do": "watch", "at": "hem", "seconds": 2},
+        {"do": "watch", "at": "hem", "who": "gallery-wen-an", "seconds": 4, "line": "Follow the bottom edge out to this side. Still a fan?"},
+        {"do": "watch", "at": "hem", "who": "gallery-zhen", "when": "partner", "seconds": 5, "line": "More like a curtain. This end nearly brushes the paving."},
+        {"do": "wave", "who": "gallery-wen-an", "when": "rain", "otherwise": "rest", "seconds": 4, "line": "Here comes the rain. Let's head back together."},
+        {"do": "walk", "at": "step-back", "when": "clear", "otherwise": "leave", "seconds": 7.5},
+        {"do": "watch", "at": "gap", "seconds": 2},
+        {"do": "greet", "who": "gallery-wen-an", "when": "together", "seconds": 4, "line": "Now look at the bit they left out."},
+        {"do": "watch", "at": "gap", "who": "gallery-pavi", "when": "partner", "seconds": 5, "line": "A doorway! I can trace it without looking at the doors."},
+        {"do": "leave", "at": "promenade", "seconds": 12.5}
+      ]
+    },
+    {
+      "id": "gallery-three-letters", "name": "Marina · Three Letters",
+      "description": "At midday Wen An, Nabil and Yan Ru read the forecourt from the paving up. A stripe underfoot becomes a fork and then a pair of crossed braces.",
+      "x": 2542.768, "z": 8802.501, "angle": -0.989521,
+      "cast": ["gallery-wen-an", "gallery-nabil", "gallery-yan-ru"],
+      "days": [0, 1, 2, 3, 4, 5, 6], "hours": [12, 15],
+      "spots": [
+        {"id": "cross-band", "u": -3.4, "v": 0.8, "capacity": 3},
+        {"id": "post-view", "u": -0.75, "v": 4.3, "capacity": 3},
+        {"id": "roof-view", "u": 1.6, "v": -0.4, "capacity": 3},
+        {"id": "promenade", "u": 3, "v": -5, "capacity": 3},
+        {"id": "stripe", "u": -4.8, "v": 5.4, "capacity": 1},
+        {"id": "fork", "u": -1.95, "v": 6.5, "capacity": 1},
+        {"id": "crossing", "u": 0.45, "v": 6.5, "capacity": 1}
+      ],
+      "steps": [
+        {"do": "meet", "at": "cross-band", "seconds": 5},
+        {"do": "wave", "who": "gallery-wen-an", "when": "rain", "otherwise": "rest", "seconds": 4, "line": "Just the T in the paving today. It's raining. Let's turn back."},
+        {"do": "watch", "at": "stripe", "seconds": 2},
+        {"do": "watch", "at": "stripe", "who": "gallery-wen-an", "seconds": 5, "line": "See where the short dark strip of stone meets the long one?"},
+        {"do": "greet", "who": "gallery-nabil", "when": "partner", "seconds": 5, "line": "A little T. I mark hems like that in chalk."},
+        {"do": "walk", "at": "post-view", "seconds": 5},
+        {"do": "watch", "at": "fork", "seconds": 2},
+        {"do": "watch", "at": "fork", "who": "gallery-wen-an", "when": "together", "seconds": 4, "line": "Try following that silver post from its foot to the roof."},
+        {"do": "greet", "who": "gallery-yan-ru", "when": "partner", "seconds": 4, "line": "Which way? It splits in two. Now I've got a Y."},
+        {"do": "walk", "at": "roof-view", "when": "clear", "otherwise": "leave", "seconds": 5.5},
+        {"do": "watch", "at": "crossing", "seconds": 2, "repeat": 2},
+        {"do": "watch", "at": "crossing", "who": "gallery-nabil", "when": "partner", "seconds": 4, "line": "Put two of those side by side. What happens in the middle?"},
+        {"do": "watch", "at": "crossing", "who": "gallery-yan-ru", "when": "partner", "seconds": 5, "line": "An X. Just like the sticks on the back of my kite."},
+        {"do": "wave", "who": "gallery-wen-an", "when": "together", "seconds": 3, "line": "Keep that kite in mind for the corner."},
+        {"do": "leave", "at": "promenade", "seconds": 11}
+      ]
+    },
+    {
+      "id": "gallery-glass-kites", "name": "Marina · Glass Kites",
+      "description": "Yan Ru brings Inez to meet Wen An at the far end of the museum. Three sideways views of the coloured triangles on the glass and the spaces between them.",
+      "x": 2551.664, "z": 8788.961, "angle": -0.989521,
+      "cast": ["gallery-wen-an", "gallery-yan-ru", "gallery-inez"],
+      "days": [0, 1, 2, 3, 4, 5, 6], "hours": [15, 19],
+      "spots": [
+        {"id": "window-view", "u": -3.4, "v": 0.1, "capacity": 3},
+        {"id": "near-view", "u": -2.1, "v": 4.85, "capacity": 3},
+        {"id": "corner-view", "u": 2.3, "v": 1.4, "capacity": 3},
+        {"id": "promenade", "u": 3.6, "v": -4.3, "capacity": 3},
+        {"id": "row", "u": -3.75, "v": 6.5, "capacity": 1},
+        {"id": "tip", "u": -2.3, "v": 6.5, "capacity": 1},
+        {"id": "spaces", "u": -0.2, "v": 6.5, "capacity": 1}
+      ],
+      "steps": [
+        {"do": "meet", "at": "window-view", "seconds": 5},
+        {"do": "greet", "who": "gallery-wen-an", "when": "rain", "otherwise": "wait", "seconds": 4, "line": "Rain! Let's leave those little kites on the glass and head back."},
+        {"do": "watch", "at": "row", "seconds": 2},
+        {"do": "watch", "at": "row", "who": "gallery-wen-an", "seconds": 5, "line": "Start with one coloured triangle on the glass. Which way is it flying?"},
+        {"do": "greet", "who": "gallery-yan-ru", "when": "partner", "seconds": 5, "line": "Towards the corner. A whole row of little kites, Inez."},
+        {"do": "walk", "at": "near-view", "seconds": 5.5},
+        {"do": "watch", "at": "tip", "seconds": 2},
+        {"do": "watch", "at": "tip", "who": "gallery-inez", "when": "partner", "seconds": 5, "line": "The colour shifted as we came closer. How do I follow the same one?"},
+        {"do": "greet", "who": "gallery-wen-an", "when": "together", "seconds": 5, "line": "Keep the tip in sight. Now look at the clear space between rows."},
+        {"do": "walk", "at": "corner-view", "when": "clear", "otherwise": "leave", "seconds": 6},
+        {"do": "watch", "at": "spaces", "seconds": 3},
+        {"do": "watch", "at": "spaces", "who": "gallery-inez", "when": "partner", "seconds": 5, "line": "Another triangle, pointing back the way we came!"},
+        {"do": "greet", "who": "gallery-yan-ru", "when": "partner", "seconds": 5, "line": "We'd need two winds at Marina Barrage to fly them like that."},
+        {"do": "leave", "at": "promenade", "seconds": 12}
+      ]
+    }
+  ]
+}

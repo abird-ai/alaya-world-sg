@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "frame": "sg-streets-v1",
+  "walk": "sg/svy21-28000-38000-walk-v29",
+  "nets": [
+    {
+      "id": "kallang-riverside-net", "name": "Kallang · Riverside Sand",
+      "x": 4364.45, "z": 6386.42, "angle": 0.655, "height": 2.43, "span": 9.5,
+      "program": {
+        "kind": "doubles", "seed": 7079,
+        "players": [
+          {"id": "kallang-adil", "name": "Adil", "look": 3, "skill": 0.93, "stamina": 0.82, "partner": "kallang-yun"},
+          {"id": "kallang-yun", "name": "Yun", "look": 5, "skill": 0.87, "stamina": 0.95, "partner": "kallang-adil"},
+          {"id": "kallang-sonia", "name": "Sonia", "look": 2, "skill": 0.89, "stamina": 0.87, "partner": "kallang-teck"},
+          {"id": "kallang-teck", "name": "Teck", "look": 4, "skill": 0.95, "stamina": 0.78, "partner": "kallang-sonia"},
+          {"id": "kallang-divya", "name": "Divya", "look": 0, "skill": 0.81, "stamina": 0.98, "partner": "kallang-yun"},
+          {"id": "kallang-rafi", "name": "Rafi", "look": 1, "skill": 0.84, "stamina": 0.85}
+        ]
+      }
+    }
+  ],
+  "people": [
+    {"id": "basin-zaki", "name": "Zaki", "look": 1, "pace": 1.34, "partner": "basin-yilin"},
+    {"id": "basin-yilin", "name": "Yi Lin", "look": 3, "pace": 1.13, "partner": "basin-zaki"}
+  ],
+  "routines": [
+    {
+      "id": "kallang-paddle-watch", "name": "Kallang · Paddle Watch",
+      "description": "On the bank at Kallang, Zaki and Yi Lin imagine a dragon boat coming round the bend.",
+      "x": 4338, "z": 6344, "angle": 1.36,
+      "cast": ["basin-zaki", "basin-yilin"],
+      "hours": [6, 19], "days": [0, 1, 2, 3, 4, 5, 6],
+      "spots": [
+        {"id": "riverside", "u": -2, "v": -2, "capacity": 2},
+        {"id": "bend", "u": 0, "v": 1.4, "capacity": 2},
+        {"id": "upstream", "u": -4.5, "v": 6.4, "capacity": 2},
+        {"id": "downstream", "u": 4.5, "v": 6.4, "capacity": 2},
+        {"id": "return", "u": 3.6, "v": -4, "capacity": 2}
+      ],
+      "steps": [
+        {"do": "meet", "at": "riverside", "seconds": 5},
+        {"do": "greet", "when": "partner", "otherwise": "wait", "seconds": 2},
+        {"do": "walk", "at": "bend", "seconds": 5},
+        {"do": "watch", "at": "upstream", "seconds": 4, "line": "They can almost hear the paddles dip as one."},
+        {"do": "clap", "when": "together", "otherwise": "wave", "seconds": 3, "line": "A clap for each stroke."},
+        {"do": "watch", "at": "downstream", "seconds": 5, "line": "They trace the wake all the way to the far bank."},
+        {"do": "leave", "at": "return", "seconds": 8, "line": "Their feet keep the rhythm on the walk home."}
+      ]
+    }
+  ]
+}

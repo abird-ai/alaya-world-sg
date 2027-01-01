@@ -13,6 +13,24 @@ and audience slots, benches and telescope sights. Keep stations aligned
 with the quay. Omit performers to leave the waterfront without music.
 This does not transfer rights to any recording.
 
+**Activities 1 · unselected proposals.** For a local review with matching
+tools, add this member inside `art` in a **copy** of `city.json`:
+
+```json
+{
+  "activities": ["sentosa/palawan.json", "kallang/activities.json",
+                 "marina-bay/gallery-walk.json", "neighbours/activities.json"]
+}
+```
+
+[Palawan](sentosa/palawan.md), [Kallang](kallang/SOURCES.md),
+[Marina Bay](marina-bay/gallery-walk.md) and the
+[neighbourhood walks](neighbours/SOURCES.md) own their respective sources,
+placements and rights. The ordered list resolves to three courts, eight
+routines and twenty friends. Edit the owning file, not a combined export;
+recheck the full list. These are fictional Solo activities, not Live events
+or changes to public access. Keep the selected walk and contacts intact.
+
 [Area 1](city.json): `areas` assigns whole groups to stable
 `<city-key>/<lowercase-hyphenated-place>` names. Keep the shared root
 and each area within 512 KiB of compact UTF-8 including metadata. Split
